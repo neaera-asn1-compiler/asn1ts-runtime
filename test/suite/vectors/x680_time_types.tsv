@@ -1,0 +1,99 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitTimeTypes	Bloom-Date	near-future-year	uper	414E20	"2026-04-18"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	near-future-year	aper	40053880	"2026-04-18"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	near-future-year	oer	0207EA0412	"2026-04-18"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	near-future-year	der	1F1F083230323630343138	"2026-04-18"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	immediate-year	uper	1C78	"2012-02-29"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	immediate-year	aper	1C78	"2012-02-29"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	immediate-year	oer	0207DC021D	"2012-02-29"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	immediate-year	der	1F1F083230313230323239	"2012-02-29"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	near-past-year	uper	BEAFC0	"1999-12-31"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	near-past-year	aper	80FABF00	"1999-12-31"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	near-past-year	oer	0207CF0C1F	"1999-12-31"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Bloom-Date	near-past-year	der	1F1F083139393931323331	"1999-12-31"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40
+main	FruitTimeTypes	Market-Opens	morning	uper	380000	"07:00:00"	X.691 32.1.2, 32.3.7; X.696 29.1.3, 29.3.5; X.690 8.26.3; X.697 40
+main	FruitTimeTypes	Market-Opens	morning	aper	380000	"07:00:00"	X.691 32.1.2, 32.3.7; X.696 29.1.3, 29.3.5; X.690 8.26.3; X.697 40
+main	FruitTimeTypes	Market-Opens	morning	oer	070000	"07:00:00"	X.691 32.1.2, 32.3.7; X.696 29.1.3, 29.3.5; X.690 8.26.3; X.697 40
+main	FruitTimeTypes	Market-Opens	morning	der	1F2006303730303030	"07:00:00"	X.691 32.1.2, 32.3.7; X.696 29.1.3, 29.3.5; X.690 8.26.3; X.697 40
+main	FruitTimeTypes	Market-Opens	leap-second	uper	BF7E00	"23:59:60"	X.691 32.1.2, 32.3.7; X.696 29.1.3, 29.3.5; X.690 8.26.3; X.697 40
+main	FruitTimeTypes	Market-Opens	leap-second	aper	BF7E00	"23:59:60"	X.691 32.1.2, 32.3.7; X.696 29.1.3, 29.3.5; X.690 8.26.3; X.697 40
+main	FruitTimeTypes	Market-Opens	leap-second	oer	173B3C	"23:59:60"	X.691 32.1.2, 32.3.7; X.696 29.1.3, 29.3.5; X.690 8.26.3; X.697 40
+main	FruitTimeTypes	Market-Opens	leap-second	der	1F2006323335393630	"23:59:60"	X.691 32.1.2, 32.3.7; X.696 29.1.3, 29.3.5; X.690 8.26.3; X.697 40
+main	FruitTimeTypes	Truck-Departs	local	uper	415884B400	"2026-07-05T04:45:00"	X.691 32.1.2, 32.4; X.696 29.1.5; X.690 8.26.4; X.697 40
+main	FruitTimeTypes	Truck-Departs	local	aper	40056212D000	"2026-07-05T04:45:00"	X.691 32.1.2, 32.4; X.696 29.1.5; X.690 8.26.4; X.697 40
+main	FruitTimeTypes	Truck-Departs	local	oer	0207EA0705042D00	"2026-07-05T04:45:00"	X.691 32.1.2, 32.4; X.696 29.1.5; X.690 8.26.4; X.697 40
+main	FruitTimeTypes	Truck-Departs	local	der	1F210E3230323630373035303434353030	"2026-07-05T04:45:00"	X.691 32.1.2, 32.4; X.696 29.1.5; X.690 8.26.4; X.697 40
+main	FruitTimeTypes	Ripening-Period	days	uper	1028	"P10D"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40
+main	FruitTimeTypes	Ripening-Period	days	aper	1028	"P10D"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40
+main	FruitTimeTypes	Ripening-Period	days	oer	10010A	"P10D"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40
+main	FruitTimeTypes	Ripening-Period	days	der	1F2203313044	"P10D"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40
+main	FruitTimeTypes	Ripening-Period	weeks	uper	2006	"P3W"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40; X.691 32.6.2; X.696 29.4.3
+main	FruitTimeTypes	Ripening-Period	weeks	aper	2006	"P3W"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40; X.691 32.6.2; X.696 29.4.3
+main	FruitTimeTypes	Ripening-Period	weeks	oer	200103	"P3W"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40; X.691 32.6.2; X.696 29.4.3
+main	FruitTimeTypes	Ripening-Period	weeks	der	1F22023357	"P3W"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40; X.691 32.6.2; X.696 29.4.3
+main	FruitTimeTypes	Ripening-Period	days-and-hours	uper	180830	"P2DT3H"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40
+main	FruitTimeTypes	Ripening-Period	days-and-hours	aper	180830	"P2DT3H"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40
+main	FruitTimeTypes	Ripening-Period	days-and-hours	oer	1801020103	"P2DT3H"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40
+main	FruitTimeTypes	Ripening-Period	days-and-hours	der	1F22053244543348	"P2DT3H"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40
+main	FruitTimeTypes	Utc-Minute	minutes	uper	41E0	"08:15Z"	X.680 51.10; X.691 10.3.13, 32.3.5; X.696 8.2.1 d, 29.3.3; X.690 8.26.1
+main	FruitTimeTypes	Utc-Minute	minutes	aper	41E0	"08:15Z"	X.680 51.10; X.691 10.3.13, 32.3.5; X.696 8.2.1 d, 29.3.3; X.690 8.26.1
+main	FruitTimeTypes	Utc-Minute	minutes	oer	080F	"08:15Z"	X.680 51.10; X.691 10.3.13, 32.3.5; X.696 8.2.1 d, 29.3.3; X.690 8.26.1
+main	FruitTimeTypes	Utc-Minute	minutes	der	0E0630383A31355A	"08:15Z"	X.680 51.10; X.691 10.3.13, 32.3.5; X.696 8.2.1 d, 29.3.3; X.690 8.26.1
+main	FruitTimeTypes	Local-Second	seconds	uper	90AF00	"18:05:30"	X.680 51.10; X.691 10.3.13, 32.3.7; X.696 29.3.5; X.690 8.26.1
+main	FruitTimeTypes	Local-Second	seconds	aper	90AF00	"18:05:30"	X.680 51.10; X.691 10.3.13, 32.3.7; X.696 29.3.5; X.690 8.26.1
+main	FruitTimeTypes	Local-Second	seconds	oer	12051E	"18:05:30"	X.680 51.10; X.691 10.3.13, 32.3.7; X.696 29.3.5; X.690 8.26.1
+main	FruitTimeTypes	Local-Second	seconds	der	0E0831383A30353A3330	"18:05:30"	X.680 51.10; X.691 10.3.13, 32.3.7; X.696 29.3.5; X.690 8.26.1
+main	FruitTimeTypes	Year-Month	month	uper	4158	"2026-07"	X.680 51.10; X.691 32.2.5; X.696 29.2.2; X.690 8.26.1
+main	FruitTimeTypes	Year-Month	month	aper	400560	"2026-07"	X.680 51.10; X.691 32.2.5; X.696 29.2.2; X.690 8.26.1
+main	FruitTimeTypes	Year-Month	month	oer	0207EA07	"2026-07"	X.680 51.10; X.691 32.2.5; X.696 29.2.2; X.690 8.26.1
+main	FruitTimeTypes	Year-Month	month	der	0E07323032362D3037	"2026-07"	X.680 51.10; X.691 32.2.5; X.696 29.2.2; X.690 8.26.1
+main	FruitTimeTypes	Week-Day	week-and-day	uper	415A40	"2026-W27-3"	X.680 51.10; X.691 32.2.13; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Week-Day	week-and-day	aper	40056900	"2026-W27-3"	X.680 51.10; X.691 32.2.13; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Week-Day	week-and-day	oer	0A323032362D5732372D33	"2026-W27-3"	X.680 51.10; X.691 32.2.13; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Week-Day	week-and-day	der	0E0A323032362D5732372D33	"2026-W27-3"	X.680 51.10; X.691 32.2.13; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Day-Of-Year	day	uper	415700	"2026-185"	X.680 51.10; X.691 32.2.9, 11.5.7.3; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Day-Of-Year	day	aper	400500B8	"2026-185"	X.680 51.10; X.691 32.2.9, 11.5.7.3; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Day-Of-Year	day	oer	08323032362D313835	"2026-185"	X.680 51.10; X.691 32.2.9, 11.5.7.3; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Day-Of-Year	day	der	0E08323032362D313835	"2026-185"	X.680 51.10; X.691 32.2.9, 11.5.7.3; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Proleptic-Date	before-1749	uper	02062D9700	"1581-10-15"	X.680 51.10; X.691 32.2.8, 32.2.4, 11.8; X.696 29.2.3; X.690 8.26.1
+main	FruitTimeTypes	Proleptic-Date	before-1749	aper	02062D9700	"1581-10-15"	X.680 51.10; X.691 32.2.8, 32.2.4, 11.8; X.696 29.2.3; X.690 8.26.1
+main	FruitTimeTypes	Proleptic-Date	before-1749	oer	02062D0A0F	"1581-10-15"	X.680 51.10; X.691 32.2.8, 32.2.4, 11.8; X.696 29.2.3; X.690 8.26.1
+main	FruitTimeTypes	Proleptic-Date	before-1749	der	0E0A313538312D31302D3135	"1581-10-15"	X.680 51.10; X.691 32.2.8, 32.2.4, 11.8; X.696 29.2.3; X.690 8.26.1
+main	FruitTimeTypes	Picking-Window	start-and-end	uper	415C082C38	"2026-08-01/2026-09-15"	X.680 51.10; X.691 32.5.1; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Picking-Window	start-and-end	aper	40057020058700	"2026-08-01/2026-09-15"	X.680 51.10; X.691 32.5.1; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Picking-Window	start-and-end	oer	15323032362D30382D30312F323032362D30392D3135	"2026-08-01/2026-09-15"	X.680 51.10; X.691 32.5.1; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Picking-Window	start-and-end	der	0E15323032362D30382D30312F323032362D30392D3135	"2026-08-01/2026-09-15"	X.680 51.10; X.691 32.5.1; X.696 29.1.6; X.690 8.26.1
+main	FruitTimeTypes	Harvest-Season	in-range	uper	4161C0	"2026-09-15"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40; X.680 51.12; X.691 10.3.13
+main	FruitTimeTypes	Harvest-Season	in-range	aper	40058700	"2026-09-15"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40; X.680 51.12; X.691 10.3.13
+main	FruitTimeTypes	Harvest-Season	in-range	oer	0207EA090F	"2026-09-15"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40; X.680 51.12; X.691 10.3.13
+main	FruitTimeTypes	Harvest-Season	in-range	der	1F1F083230323630393135	"2026-09-15"	X.691 32.1.2, 32.2.3, 32.2.7; X.696 29.1.2, 29.2.3; X.690 8.26.2; X.697 40; X.680 51.12; X.691 10.3.13
+main	FruitTimeTypes	Short-Rest	in-range	uper	0810	"PT4H"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40; X.680 51.11
+main	FruitTimeTypes	Short-Rest	in-range	aper	0810	"PT4H"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40; X.680 51.11
+main	FruitTimeTypes	Short-Rest	in-range	oer	080104	"PT4H"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40; X.680 51.11
+main	FruitTimeTypes	Short-Rest	in-range	der	1F2203543448	"PT4H"	X.691 32.1.2, 32.6; X.696 29.1.4, 29.4; X.690 8.26.5, 11.9; X.697 40; X.680 51.11
+main	FruitTimeTypes	Orchard-Moment	date	uper	19056180	"2026-07-04"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.2.7
+main	FruitTimeTypes	Orchard-Moment	date	aper	19056180	"2026-07-04"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.2.7
+main	FruitTimeTypes	Orchard-Moment	date	oer	0A323032362D30372D3034	"2026-07-04"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.2.7
+main	FruitTimeTypes	Orchard-Moment	date	der	0E0A323032362D30372D3034	"2026-07-04"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.2.7
+main	FruitTimeTypes	Orchard-Moment	time	uper	51EF00	"15:30:00"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.3.7
+main	FruitTimeTypes	Orchard-Moment	time	aper	51EF00	"15:30:00"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.3.7
+main	FruitTimeTypes	Orchard-Moment	time	oer	0831353A33303A3030	"15:30:00"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.3.7
+main	FruitTimeTypes	Orchard-Moment	time	der	0E0831353A33303A3030	"15:30:00"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.3.7
+main	FruitTimeTypes	Orchard-Moment	duration	uper	906020C0	"P2DT3H"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.6.1
+main	FruitTimeTypes	Orchard-Moment	duration	aper	906020C0	"P2DT3H"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.6.1
+main	FruitTimeTypes	Orchard-Moment	duration	oer	06503244543348	"P2DT3H"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.6.1
+main	FruitTimeTypes	Orchard-Moment	duration	der	0E06503244543348	"P2DT3H"	X.691 32.11.5; X.696 29.1.6; X.690 8.26.1; X.697 40; X.691 32.6.1
+main	FruitTimeTypes	Orchard-Moment	date-time	oer	14323032362D30372D30345431353A33303A30305A	"2026-07-04T15:30:00Z"	X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeTypes	Orchard-Moment	date-time	der	0E14323032362D30372D30345431353A33303A30305A	"2026-07-04T15:30:00Z"	X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeTypes	Picking-Plan	required-only	uper	0414E20283C0	{"bloom":"2026-04-18","checks":["08:15Z"]}	X.691 19, 20, 32; X.696 16, 17, 29; X.690 8.9, 8.26
+main	FruitTimeTypes	Picking-Plan	required-only	aper	040538800141E0	{"bloom":"2026-04-18","checks":["08:15Z"]}	X.691 19, 20, 32; X.696 16, 17, 29; X.690 8.9, 8.26
+main	FruitTimeTypes	Picking-Plan	required-only	oer	000207EA04120101080F	{"bloom":"2026-04-18","checks":["08:15Z"]}	X.691 19, 20, 32; X.696 16, 17, 29; X.690 8.9, 8.26
+main	FruitTimeTypes	Picking-Plan	required-only	der	301480083230323630343138A5080E0630383A31355A	{"bloom":"2026-04-18","checks":["08:15Z"]}	X.691 19, 20, 32; X.696 16, 17, 29; X.690 8.9, 8.26
+main	FruitTimeTypes	Picking-Plan	default-given	uper	0414E200	{"bloom":"2026-04-18","opens":"06:00:00","checks":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitTimeTypes	Picking-Plan	default-given	aper	0405388000	{"bloom":"2026-04-18","opens":"06:00:00","checks":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitTimeTypes	Picking-Plan	default-given	oer	000207EA04120100	{"bloom":"2026-04-18","opens":"06:00:00","checks":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitTimeTypes	Picking-Plan	default-given	der	300C80083230323630343138A500	{"bloom":"2026-04-18","opens":"06:00:00","checks":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitTimeTypes	Picking-Plan	every-component	uper	F414E25780415884B401029057020B0E00	{"bloom":"2026-04-18","opens":"05:30:00","departs":"2026-07-05T04:45:00","period":"P10D","window":"2026-08-01/2026-09-15","checks":[]}	X.691 19, 32; X.696 16, 29; X.690 8.9, 8.26
+main	FruitTimeTypes	Picking-Plan	every-component	aper	F4053895E010056212D0040A4005702005870000	{"bloom":"2026-04-18","opens":"05:30:00","departs":"2026-07-05T04:45:00","period":"P10D","window":"2026-08-01/2026-09-15","checks":[]}	X.691 19, 32; X.696 16, 29; X.690 8.9, 8.26
+main	FruitTimeTypes	Picking-Plan	every-component	oer	F00207EA0412051E000207EA0705042D0010010A15323032362D30382D30312F323032362D30392D31350100	{"bloom":"2026-04-18","opens":"05:30:00","departs":"2026-07-05T04:45:00","period":"P10D","window":"2026-08-01/2026-09-15","checks":[]}	X.691 19, 32; X.696 16, 29; X.690 8.9, 8.26
+main	FruitTimeTypes	Picking-Plan	every-component	der	3040800832303236303431388106303533303030820E323032363037303530343435303083033130448415323032362D30382D30312F323032362D30392D3135A500	{"bloom":"2026-04-18","opens":"05:30:00","departs":"2026-07-05T04:45:00","period":"P10D","window":"2026-08-01/2026-09-15","checks":[]}	X.691 19, 32; X.696 16, 29; X.690 8.9, 8.26

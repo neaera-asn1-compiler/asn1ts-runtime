@@ -1,0 +1,25 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitJerBase64	Peel-Scan	two-pad-characters	uper	0584	"YQ=="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	two-pad-characters	aper	0461	"YQ=="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	two-pad-characters	oer	0161	"YQ=="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	two-pad-characters	der	040161	"YQ=="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	one-pad-character	uper	0BC3C4	"8PE="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	one-pad-character	aper	08F0F1	"8PE="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	one-pad-character	oer	02F0F1	"8PE="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	one-pad-character	der	0402F0F1	"8PE="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	no-pad-character	uper	0FC3C7C8	"8PHy"	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	no-pad-character	aper	0CF0F1F2	"8PHy"	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	no-pad-character	oer	03F0F1F2	"8PHy"	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	no-pad-character	der	0403F0F1F2	"8PHy"	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	empty	uper	00	""	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	empty	aper	00	""	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	empty	oer	00	""	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	empty	der	0400	""	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	longest	uper	A3EFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEFEC	"+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+w=="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	longest	aper	A0FBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFB	"+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+w=="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	longest	oer	28FBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFB	"+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+w=="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Peel-Scan	longest	der	0428FBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFBFB	"+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+w=="	X.697 15, 25.2; X.691 10.6.4, 17.8, 11.9.4.1; X.696 8.4.3, 14; X.690 8.7
+main	FruitJerBase64	Scan-Record	three-octets	uper	20FC3C7C80	{"tray":3,"scan":"8PHy"}	X.697 9.9, 15, 25.2, 27.3; X.691 10.6.4, 19, 13.2.5, 17.8; X.696 8.4.3, 16, 10, 14; X.690 8.9, 8.7
+main	FruitJerBase64	Scan-Record	three-octets	aper	20C0F0F1F2	{"tray":3,"scan":"8PHy"}	X.697 9.9, 15, 25.2, 27.3; X.691 10.6.4, 19, 13.2.5, 17.8; X.696 8.4.3, 16, 10, 14; X.690 8.9, 8.7
+main	FruitJerBase64	Scan-Record	three-octets	oer	0303F0F1F2	{"tray":3,"scan":"8PHy"}	X.697 9.9, 15, 25.2, 27.3; X.691 10.6.4, 19, 13.2.5, 17.8; X.696 8.4.3, 16, 10, 14; X.690 8.9, 8.7
+main	FruitJerBase64	Scan-Record	three-octets	der	30088001038103F0F1F2	{"tray":3,"scan":"8PHy"}	X.697 9.9, 15, 25.2, 27.3; X.691 10.6.4, 19, 13.2.5, 17.8; X.696 8.4.3, 16, 10, 14; X.690 8.9, 8.7

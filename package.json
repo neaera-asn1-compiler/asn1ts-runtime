@@ -1,0 +1,32 @@
+{
+  "name": "@neaeraconsulting/asn1ts-runtime",
+  "version": "0.1.0",
+  "description": "The runtime of the TypeScript target of asn1jvm: what generated types and their UPER, aligned PER, OER, BER, DER and JER codecs call",
+  "license": "Apache-2.0 WITH LLVM-exception",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": {
+      "development": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "NOTICE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --conditions=development --test \"test/**/*.test.ts\"",
+    "coverage": "node --conditions=development --test --experimental-test-coverage --test-coverage-include=\"src/**/*.ts\" --test-coverage-lines=90 \"test/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  }
+}

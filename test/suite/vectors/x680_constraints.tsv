@@ -1,0 +1,431 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitConstraints	Union-Count	low-part	uper	10	2	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Count	low-part	aper	10	2	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Count	low-part	oer	02	2	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Count	low-part	der	020102	2	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Count	high-part	uper	90	10	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Count	high-part	aper	90	10	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Count	high-part	oer	0A	10	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Count	high-part	der	02010A	10	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Words	last	uper	C0	7	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Words	last	aper	C0	7	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Words	last	oer	07	7	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Words	last	der	020107	7	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Words	middle	uper	60	4	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Words	middle	aper	60	4	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Words	middle	oer	04	4	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Words	middle	der	020104	4	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Overlap-Count	lower-bound	uper	00	10	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Overlap-Count	lower-bound	aper	00	10	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Overlap-Count	lower-bound	oer	0A	10	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Overlap-Count	lower-bound	der	02010A	10	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Overlap-Count	upper-bound	uper	A0	20	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Overlap-Count	upper-bound	aper	A0	20	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Overlap-Count	upper-bound	oer	14	20	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Overlap-Count	upper-bound	der	020114	20	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	single-value	uper	FA	300	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	single-value	aper	FA	300	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	single-value	oer	012C	300	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	single-value	der	0202012C	300	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	lower-bound	uper	00	50	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	lower-bound	aper	00	50	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	lower-bound	oer	0032	50	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	lower-bound	der	020132	50	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	end-of-intersection	uper	32	100	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	end-of-intersection	aper	32	100	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	end-of-intersection	oer	0064	100	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Mixed-Count	end-of-intersection	der	020164	100	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Grouped-Count	upper-bound	uper	C8	100	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Grouped-Count	upper-bound	aper	C8	100	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Grouped-Count	upper-bound	oer	64	100	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Grouped-Count	upper-bound	der	020164	100	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Grouped-Count	lower-bound	uper	00	50	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Grouped-Count	lower-bound	aper	00	50	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Grouped-Count	lower-bound	oer	32	50	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Grouped-Count	lower-bound	der	020132	50	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Holes	after-the-hole	uper	80	8	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Holes	after-the-hole	aper	80	8	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Holes	after-the-hole	oer	08	8	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Holes	after-the-hole	der	020108	8	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Holes	upper-bound	uper	F0	15	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Holes	upper-bound	aper	F0	15	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Holes	upper-bound	oer	0F	15	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Holes	upper-bound	der	02010F	15	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Sparse-Count	single-value	uper	A0	40	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Sparse-Count	single-value	aper	A0	40	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Sparse-Count	single-value	oer	28	40	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Sparse-Count	single-value	der	020128	40	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Sparse-Count	upper-part	uper	64	25	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Sparse-Count	upper-part	aper	64	25	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Sparse-Count	upper-part	oer	19	25	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Sparse-Count	upper-part	der	020119	25	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Not-Zero	positive	uper	0105	5	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	positive	aper	0105	5	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	positive	oer	0105	5	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	positive	der	020105	5	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	negative	uper	01FF	-1	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	negative	aper	01FF	-1	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	negative	oer	01FF	-1	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	negative	der	0201FF	-1	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	two-octets	uper	0203E8	1000	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	two-octets	aper	0203E8	1000	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	two-octets	oer	0203E8	1000	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Not-Zero	two-octets	der	020203E8	1000	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+main	FruitConstraints	Growing-Count	root-single-value	uper	40	9	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	root-single-value	aper	40	9	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	root-single-value	oer	0109	9	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	root-single-value	der	020109	9	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	root-range	uper	20	5	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	root-range	aper	20	5	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	root-range	oer	0105	5	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	root-range	der	020105	5	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	extension-addition	uper	808C80	25	X.680 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	extension-addition	aper	800119	25	X.680 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	extension-addition	oer	0119	25	X.680 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Growing-Count	extension-addition	der	020119	25	X.680 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Crate-Size	root-upper-bound	uper	50	12	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Crate-Size	root-upper-bound	aper	50	12	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Crate-Size	root-upper-bound	oer	010C	12	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Crate-Size	root-upper-bound	der	02010C	12	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Crate-Size	extension-addition	uper	808A00	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Crate-Size	extension-addition	aper	800114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Crate-Size	extension-addition	oer	0114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Crate-Size	extension-addition	der	020114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Fixed-Crate	upper-bound	uper	A0	12	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+main	FruitConstraints	Fixed-Crate	upper-bound	aper	A0	12	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+main	FruitConstraints	Fixed-Crate	upper-bound	der	02010C	12	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+main	FruitConstraints	Fixed-Crate	lower-bound	uper	00	2	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+main	FruitConstraints	Fixed-Crate	lower-bound	aper	00	2	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+main	FruitConstraints	Fixed-Crate	lower-bound	der	020102	2	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+main	FruitConstraints	Open-Crate	root-upper-bound	uper	50	12	X.680 52.4; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Open-Crate	root-upper-bound	aper	50	12	X.680 52.4; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Open-Crate	root-upper-bound	oer	010C	12	X.680 52.4; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Open-Crate	root-upper-bound	der	02010C	12	X.680 52.4; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Small-Crate	upper-bound	uper	80	6	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Small-Crate	upper-bound	aper	80	6	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Small-Crate	upper-bound	oer	06	6	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Small-Crate	upper-bound	der	020106	6	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Small-Crate	lower-bound	uper	00	2	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Small-Crate	lower-bound	aper	00	2	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Small-Crate	lower-bound	oer	02	2	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Small-Crate	lower-bound	der	020102	2	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Narrow-Crate	upper-bound	uper	80	5	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Narrow-Crate	upper-bound	aper	80	5	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Narrow-Crate	upper-bound	oer	05	5	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Narrow-Crate	upper-bound	der	020105	5	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Narrow-Crate	lower-bound	uper	00	3	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Narrow-Crate	lower-bound	aper	00	3	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Narrow-Crate	lower-bound	oer	03	3	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Narrow-Crate	lower-bound	der	020103	3	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Same-Crate	extension-addition	uper	808A00	20	X.680 52.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Same-Crate	extension-addition	aper	800114	20	X.680 52.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Same-Crate	extension-addition	oer	0114	20	X.680 52.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Same-Crate	extension-addition	der	020114	20	X.680 52.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Between	lower-bound	uper	00	1	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Between	lower-bound	aper	00	1	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Between	lower-bound	oer	01	1	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Between	lower-bound	der	020101	1	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Between	upper-bound	uper	80	9	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Between	upper-bound	aper	80	9	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Between	upper-bound	oer	09	9	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Between	upper-bound	der	020109	9	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Below-Zero	upper-bound	uper	01FF	-1	X.680 51.4.3, 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+main	FruitConstraints	Below-Zero	upper-bound	aper	01FF	-1	X.680 51.4.3, 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+main	FruitConstraints	Below-Zero	upper-bound	oer	01FF	-1	X.680 51.4.3, 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+main	FruitConstraints	Below-Zero	upper-bound	der	0201FF	-1	X.680 51.4.3, 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+main	FruitConstraints	Below-Zero	two-octets	uper	02FED4	-300	X.680 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+main	FruitConstraints	Below-Zero	two-octets	aper	02FED4	-300	X.680 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+main	FruitConstraints	Below-Zero	two-octets	oer	02FED4	-300	X.680 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+main	FruitConstraints	Below-Zero	two-octets	der	0202FED4	-300	X.680 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+main	FruitConstraints	Above-Five	lower-bound	uper	0100	6	X.680 51.4.3, 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+main	FruitConstraints	Above-Five	lower-bound	aper	0100	6	X.680 51.4.3, 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+main	FruitConstraints	Above-Five	lower-bound	oer	0106	6	X.680 51.4.3, 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+main	FruitConstraints	Above-Five	lower-bound	der	020106	6	X.680 51.4.3, 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+main	FruitConstraints	Above-Five	two-octets	uper	020126	300	X.680 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+main	FruitConstraints	Above-Five	two-octets	aper	020126	300	X.680 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+main	FruitConstraints	Above-Five	two-octets	oer	02012C	300	X.680 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+main	FruitConstraints	Above-Five	two-octets	der	0202012C	300	X.680 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+main	FruitConstraints	Always-Ripe	single-value	uper	80	true	X.680 51.2; X.691 10.3.18, 12; X.696 9; X.690 8.2
+main	FruitConstraints	Always-Ripe	single-value	aper	80	true	X.680 51.2; X.691 10.3.18, 12; X.696 9; X.690 8.2
+main	FruitConstraints	Always-Ripe	single-value	oer	FF	true	X.680 51.2; X.691 10.3.18, 12; X.696 9; X.690 8.2
+main	FruitConstraints	Always-Ripe	single-value	der	0101FF	true	X.680 51.2; X.691 10.3.18, 12; X.696 9; X.690 8.2
+main	FruitConstraints	Ripe-Too	contained-subtype	uper	80	true	X.680 51.3; X.691 10.3.18, 12; X.696 9; X.690 8.2
+main	FruitConstraints	Ripe-Too	contained-subtype	aper	80	true	X.680 51.3; X.691 10.3.18, 12; X.696 9; X.690 8.2
+main	FruitConstraints	Ripe-Too	contained-subtype	oer	FF	true	X.680 51.3; X.691 10.3.18, 12; X.696 9; X.690 8.2
+main	FruitConstraints	Ripe-Too	contained-subtype	der	0101FF	true	X.680 51.3; X.691 10.3.18, 12; X.696 9; X.690 8.2
+main	FruitConstraints	Sweet-Only	single-value	uper	40	"sweet"	X.680 51.2; X.691 10.3.18, 14; X.696 11; X.690 8.4
+main	FruitConstraints	Sweet-Only	single-value	aper	40	"sweet"	X.680 51.2; X.691 10.3.18, 14; X.696 11; X.690 8.4
+main	FruitConstraints	Sweet-Only	single-value	oer	01	"sweet"	X.680 51.2; X.691 10.3.18, 14; X.696 11; X.690 8.4
+main	FruitConstraints	Sweet-Only	single-value	der	0A0101	"sweet"	X.680 51.2; X.691 10.3.18, 14; X.696 11; X.690 8.4
+main	FruitConstraints	Size-Choices	middle-size	uper	5579A02460	"ABCD0123"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Choices	middle-size	aper	40ABCD0123	"ABCD0123"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Choices	middle-size	oer	04ABCD0123	"ABCD0123"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Choices	middle-size	der	0404ABCD0123	"ABCD0123"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Choices	least-size	uper	17DDE0	"BEEF"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Choices	least-size	aper	00BEEF	"BEEF"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Choices	least-size	oer	02BEEF	"BEEF"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Choices	least-size	der	0402BEEF	"BEEF"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Pair	greatest-size	uper	C04080C10140	"0102030405"	X.680 51.5, 50.2 b; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Pair	greatest-size	aper	C00102030405	"0102030405"	X.680 51.5, 50.2 b; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Pair	greatest-size	oer	050102030405	"0102030405"	X.680 51.5, 50.2 b; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Pair	greatest-size	der	04050102030405	"0102030405"	X.680 51.5, 50.2 b; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Gap	below-the-gap	uper	37DDE0	"BEEF"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Gap	below-the-gap	aper	20BEEF	"BEEF"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Gap	below-the-gap	oer	02BEEF	"BEEF"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Gap	below-the-gap	der	0402BEEF	"BEEF"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Gap	above-the-gap	uper	E020406080A0C0E100	"0102030405060708"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Gap	above-the-gap	aper	E00102030405060708	"0102030405060708"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Gap	above-the-gap	oer	080102030405060708	"0102030405060708"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Size-Gap	above-the-gap	der	04080102030405060708	"0102030405060708"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+main	FruitConstraints	Seed-Codes	items-of-two	uper	02C38B1E40	["ab","cd"]	X.680 49.2; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Codes	items-of-two	aper	0261626364	["ab","cd"]	X.680 49.2; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Codes	items-of-two	oer	010261626364	["ab","cd"]	X.680 49.2; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Codes	items-of-two	der	30081A0261621A026364	["ab","cd"]	X.680 49.2; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Codes	empty	uper	00	[]	X.680 49.2; X.691 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Seed-Codes	empty	aper	00	[]	X.680 49.2; X.691 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Seed-Codes	empty	oer	0100	[]	X.680 49.2; X.691 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Seed-Codes	empty	der	3000	[]	X.680 49.2; X.691 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Seed-Pair	fixed-count	uper	02C3880718	["ab","c"]	X.680 49.5; X.691 20.6, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitConstraints	Seed-Pair	fixed-count	aper	0261620163	["ab","c"]	X.680 49.5; X.691 20.6, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitConstraints	Seed-Pair	fixed-count	oer	01020261620163	["ab","c"]	X.680 49.5; X.691 20.6, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitConstraints	Seed-Pair	fixed-count	der	30071A0261621A0163	["ab","c"]	X.680 49.5; X.691 20.6, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitConstraints	Seed-Few	one-item	uper	30E2	["ab"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Few	one-item	aper	185880	["ab"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Few	one-item	oer	01016162	["ab"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Few	one-item	der	30041A026162	["ab"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Few	three-items	uper	B0E2C7932E60	["ab","cd","ef"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Few	three-items	aper	985898D9195980	["ab","cd","ef"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Few	three-items	oer	0103616263646566	["ab","cd","ef"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Seed-Few	three-items	der	300C1A0261621A0263641A026566	["ab","cd","ef"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+main	FruitConstraints	Odd-Flags	three	uper	A8	[true,false,true]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Odd-Flags	three	aper	A8	[true,false,true]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Odd-Flags	three	oer	0103FF00FF	[true,false,true]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Odd-Flags	three	der	30090101FF0101000101FF	[true,false,true]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Odd-Flags	one	uper	00	[false]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Odd-Flags	one	aper	00	[false]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Odd-Flags	one	oer	010100	[false]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	Odd-Flags	one	der	3003010100	[false]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+main	FruitConstraints	No-Q-Letters	before-q	uper	045A1840	"lime"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+main	FruitConstraints	No-Q-Letters	before-q	aper	046C696D65	"lime"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+main	FruitConstraints	No-Q-Letters	before-q	oer	046C696D65	"lime"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+main	FruitConstraints	No-Q-Letters	before-q	der	16046C696D65	"lime"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+main	FruitConstraints	No-Q-Letters	last-before-q	uper	037B9E	"pop"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+main	FruitConstraints	No-Q-Letters	last-before-q	aper	03706F70	"pop"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+main	FruitConstraints	No-Q-Letters	last-before-q	oer	03706F70	"pop"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+main	FruitConstraints	No-Q-Letters	last-before-q	der	1603706F70	"pop"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+main	FruitConstraints	Crate-Label	empty	uper	00	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitConstraints	Crate-Label	empty	aper	00	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitConstraints	Crate-Label	empty	oer	00	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitConstraints	Crate-Label	empty	der	3000	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitConstraints	Crate-Label	every-component	uper	E09234ECD991	{"grower":"Hill","weight":200,"organic":true}	X.691 19, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9
+main	FruitConstraints	Crate-Label	every-component	aper	E00448696C6CC880	{"grower":"Hill","weight":200,"organic":true}	X.691 19, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9
+main	FruitConstraints	Crate-Label	every-component	oer	E00448696C6CC8FF	{"grower":"Hill","weight":200,"organic":true}	X.691 19, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9
+main	FruitConstraints	Crate-Label	every-component	der	300D800448696C6C810200C88201FF	{"grower":"Hill","weight":200,"organic":true}	X.691 19, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9
+main	FruitConstraints	Weighed-Label	weight-only	uper	4500	{"weight":40}	X.680 51.8.10.1; X.691 10.3.18, 19.2, 11.5.7.2; X.696 16.2; X.690 8.9
+main	FruitConstraints	Weighed-Label	weight-only	aper	4028	{"weight":40}	X.680 51.8.10.1; X.691 10.3.18, 19.2, 11.5.7.2; X.696 16.2; X.690 8.9
+main	FruitConstraints	Weighed-Label	weight-only	oer	4028	{"weight":40}	X.680 51.8.10.1; X.691 10.3.18, 19.2, 11.5.7.2; X.696 16.2; X.690 8.9
+main	FruitConstraints	Weighed-Label	weight-only	der	3003810128	{"weight":40}	X.680 51.8.10.1; X.691 10.3.18, 19.2, 11.5.7.2; X.696 16.2; X.690 8.9
+main	FruitConstraints	Strict-Label	full-specification	uper	C09234ECD8C6	{"grower":"Hill","weight":99}	X.680 51.8.7, 51.8.10.3 a; X.691 10.3.18, 19.2; X.696 16.2; X.690 8.9
+main	FruitConstraints	Strict-Label	full-specification	aper	C00448696C6C63	{"grower":"Hill","weight":99}	X.680 51.8.7, 51.8.10.3 a; X.691 10.3.18, 19.2; X.696 16.2; X.690 8.9
+main	FruitConstraints	Strict-Label	full-specification	oer	C00448696C6C63	{"grower":"Hill","weight":99}	X.680 51.8.7, 51.8.10.3 a; X.691 10.3.18, 19.2; X.696 16.2; X.690 8.9
+main	FruitConstraints	Strict-Label	full-specification	der	3009800448696C6C810163	{"grower":"Hill","weight":99}	X.680 51.8.7, 51.8.10.3 a; X.691 10.3.18, 19.2; X.696 16.2; X.690 8.9
+main	FruitConstraints	Fruit-Only	present-alternative	uper	00F369CE	{"fruit":"fig"}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+main	FruitConstraints	Fruit-Only	present-alternative	aper	0003666967	{"fruit":"fig"}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+main	FruitConstraints	Fruit-Only	present-alternative	oer	8003666967	{"fruit":"fig"}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+main	FruitConstraints	Fruit-Only	present-alternative	der	8003666967	{"fruit":"fig"}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+main	FruitConstraints	No-Seed	allowed-alternative	uper	5C	{"nut":7}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+main	FruitConstraints	No-Seed	allowed-alternative	aper	5C	{"nut":7}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+main	FruitConstraints	No-Seed	allowed-alternative	oer	8107	{"nut":7}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+main	FruitConstraints	No-Seed	allowed-alternative	der	810107	{"nut":7}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+main	FruitConstraints	Stall-Mark	matches	uper	0683098B266D00	"AB1234"	X.680 51.9; X.691 10.3.8, 30.5.7; X.696 8.2.2 k, 27; X.690 8.23
+main	FruitConstraints	Stall-Mark	matches	aper	06414231323334	"AB1234"	X.680 51.9; X.691 10.3.8, 30.5.7; X.696 8.2.2 k, 27; X.690 8.23
+main	FruitConstraints	Stall-Mark	matches	oer	06414231323334	"AB1234"	X.680 51.9; X.691 10.3.8, 30.5.7; X.696 8.2.2 k, 27; X.690 8.23
+main	FruitConstraints	Stall-Mark	matches	der	1A06414231323334	"AB1234"	X.680 51.9; X.691 10.3.8, 30.5.7; X.696 8.2.2 k, 27; X.690 8.23
+main	FruitConstraints	Stall-Mark-Sized	serial-size	uper	83098B266D00	"AB1234"	X.680 51.9; X.691 10.3.20, 30.5.6; X.696 8.2.3, 27.1; X.690 8.23
+main	FruitConstraints	Stall-Mark-Sized	serial-size	aper	414231323334	"AB1234"	X.680 51.9; X.691 10.3.20, 30.5.6; X.696 8.2.3, 27.1; X.690 8.23
+main	FruitConstraints	Stall-Mark-Sized	serial-size	oer	414231323334	"AB1234"	X.680 51.9; X.691 10.3.20, 30.5.6; X.696 8.2.3, 27.1; X.690 8.23
+main	FruitConstraints	Stall-Mark-Sized	serial-size	der	1A06414231323334	"AB1234"	X.680 51.9; X.691 10.3.20, 30.5.6; X.696 8.2.3, 27.1; X.690 8.23
+main	FruitConstraints	Stall-Mark-Both	intersected-size	uper	8711AB66EE00	"CD5678"	X.680 51.9, 50.2 c; X.691 10.3.21, 30.5.6; X.696 8.2.4, 27.1; X.690 8.23
+main	FruitConstraints	Stall-Mark-Both	intersected-size	aper	434435363738	"CD5678"	X.680 51.9, 50.2 c; X.691 10.3.21, 30.5.6; X.696 8.2.4, 27.1; X.690 8.23
+main	FruitConstraints	Stall-Mark-Both	intersected-size	oer	434435363738	"CD5678"	X.680 51.9, 50.2 c; X.691 10.3.21, 30.5.6; X.696 8.2.4, 27.1; X.690 8.23
+main	FruitConstraints	Stall-Mark-Both	intersected-size	der	1A06434435363738	"CD5678"	X.680 51.9, 50.2 c; X.691 10.3.21, 30.5.6; X.696 8.2.4, 27.1; X.690 8.23
+main	FruitConstraints	Shelf-Size	root-upper-bound	uper	4C	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Shelf-Size	root-upper-bound	aper	4C	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Shelf-Size	root-upper-bound	oer	0114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Shelf-Size	root-upper-bound	der	020114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Shelf-Size	extension-addition	uper	808A80	21	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Shelf-Size	extension-addition	aper	800115	21	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Shelf-Size	extension-addition	oer	0115	21	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Shelf-Size	extension-addition	der	020115	21	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+main	FruitConstraints	Shelf-Small	upper-bound	uper	90	10	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Shelf-Small	upper-bound	aper	90	10	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Shelf-Small	upper-bound	oer	0A	10	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Shelf-Small	upper-bound	der	02010A	10	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Shelf-Small	lower-bound	uper	00	1	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Shelf-Small	lower-bound	aper	00	1	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Shelf-Small	lower-bound	oer	01	1	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Shelf-Small	lower-bound	der	020101	1	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+main	FruitConstraints	Union-Count	sample-minimal	uper	00	1	confirmed by independent implementations
+main	FruitConstraints	Union-Count	sample-minimal	aper	00	1	confirmed by independent implementations
+main	FruitConstraints	Union-Count	sample-minimal	oer	01	1	confirmed by independent implementations
+main	FruitConstraints	Union-Count	sample-minimal	der	020101	1	confirmed by independent implementations
+main	FruitConstraints	Union-Words	sample-minimal	uper	00	1	confirmed by independent implementations
+main	FruitConstraints	Union-Words	sample-minimal	aper	00	1	confirmed by independent implementations
+main	FruitConstraints	Union-Words	sample-minimal	oer	01	1	confirmed by independent implementations
+main	FruitConstraints	Union-Words	sample-minimal	der	020101	1	confirmed by independent implementations
+main	FruitConstraints	Holes	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitConstraints	Holes	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitConstraints	Holes	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitConstraints	Holes	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitConstraints	Sparse-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitConstraints	Sparse-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitConstraints	Sparse-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitConstraints	Sparse-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitConstraints	Not-Zero	sample-minimal	uper	0101	1	confirmed by independent implementations
+main	FruitConstraints	Not-Zero	sample-minimal	aper	0101	1	confirmed by independent implementations
+main	FruitConstraints	Not-Zero	sample-minimal	oer	0101	1	confirmed by independent implementations
+main	FruitConstraints	Not-Zero	sample-minimal	der	020101	1	confirmed by independent implementations
+main	FruitConstraints	Not-Zero	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitConstraints	Not-Zero	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitConstraints	Not-Zero	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitConstraints	Not-Zero	sample-full	der	02012A	42	confirmed by independent implementations
+main	FruitConstraints	Growing-Count	sample-minimal	uper	00	1	confirmed by independent implementations
+main	FruitConstraints	Growing-Count	sample-minimal	aper	00	1	confirmed by independent implementations
+main	FruitConstraints	Growing-Count	sample-minimal	oer	0101	1	confirmed by independent implementations
+main	FruitConstraints	Growing-Count	sample-minimal	der	020101	1	confirmed by independent implementations
+main	FruitConstraints	Crate-Size	sample-minimal	uper	00	2	confirmed by independent implementations
+main	FruitConstraints	Crate-Size	sample-minimal	aper	00	2	confirmed by independent implementations
+main	FruitConstraints	Crate-Size	sample-minimal	oer	0102	2	confirmed by independent implementations
+main	FruitConstraints	Crate-Size	sample-minimal	der	020102	2	confirmed by independent implementations
+main	FruitConstraints	Open-Crate	sample-minimal	uper	00	2	confirmed by independent implementations
+main	FruitConstraints	Open-Crate	sample-minimal	aper	00	2	confirmed by independent implementations
+main	FruitConstraints	Open-Crate	sample-minimal	oer	0102	2	confirmed by independent implementations
+main	FruitConstraints	Open-Crate	sample-minimal	der	020102	2	confirmed by independent implementations
+main	FruitConstraints	Same-Crate	sample-minimal	uper	00	2	confirmed by independent implementations
+main	FruitConstraints	Same-Crate	sample-minimal	aper	00	2	confirmed by independent implementations
+main	FruitConstraints	Same-Crate	sample-minimal	oer	0102	2	confirmed by independent implementations
+main	FruitConstraints	Same-Crate	sample-minimal	der	020102	2	confirmed by independent implementations
+main	FruitConstraints	Same-Crate	sample-full	uper	50	12	confirmed by independent implementations
+main	FruitConstraints	Same-Crate	sample-full	aper	50	12	confirmed by independent implementations
+main	FruitConstraints	Same-Crate	sample-full	oer	010C	12	confirmed by independent implementations
+main	FruitConstraints	Same-Crate	sample-full	der	02010C	12	confirmed by independent implementations
+main	FruitConstraints	Above-Five	sample-full	uper	0124	42	confirmed by independent implementations
+main	FruitConstraints	Above-Five	sample-full	aper	0124	42	confirmed by independent implementations
+main	FruitConstraints	Above-Five	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitConstraints	Above-Five	sample-full	der	02012A	42	confirmed by independent implementations
+main	FruitConstraints	Taste	sample-minimal	uper	00	"sour"	confirmed by independent implementations
+main	FruitConstraints	Taste	sample-minimal	aper	00	"sour"	confirmed by independent implementations
+main	FruitConstraints	Taste	sample-minimal	oer	00	"sour"	confirmed by independent implementations
+main	FruitConstraints	Taste	sample-minimal	der	0A0100	"sour"	confirmed by independent implementations
+main	FruitConstraints	Taste	sample-full	uper	80	"bitter"	confirmed by independent implementations
+main	FruitConstraints	Taste	sample-full	aper	80	"bitter"	confirmed by independent implementations
+main	FruitConstraints	Taste	sample-full	oer	02	"bitter"	confirmed by independent implementations
+main	FruitConstraints	Taste	sample-full	der	0A0102	"bitter"	confirmed by independent implementations
+main	FruitConstraints	Size-Choices	sample-minimal	uper	000000	"0000"	confirmed by independent implementations
+main	FruitConstraints	Size-Choices	sample-minimal	aper	000000	"0000"	confirmed by independent implementations
+main	FruitConstraints	Size-Choices	sample-minimal	oer	020000	"0000"	confirmed by independent implementations
+main	FruitConstraints	Size-Choices	sample-minimal	der	04020000	"0000"	confirmed by independent implementations
+main	FruitConstraints	Size-Choices	sample-full	uper	8020406080A0C0	"010203040506"	confirmed by independent implementations
+main	FruitConstraints	Size-Choices	sample-full	aper	80010203040506	"010203040506"	confirmed by independent implementations
+main	FruitConstraints	Size-Choices	sample-full	oer	06010203040506	"010203040506"	confirmed by independent implementations
+main	FruitConstraints	Size-Choices	sample-full	der	0406010203040506	"010203040506"	confirmed by independent implementations
+main	FruitConstraints	Size-Pair	sample-minimal	uper	000000	"0000"	confirmed by independent implementations
+main	FruitConstraints	Size-Pair	sample-minimal	aper	000000	"0000"	confirmed by independent implementations
+main	FruitConstraints	Size-Pair	sample-minimal	oer	020000	"0000"	confirmed by independent implementations
+main	FruitConstraints	Size-Pair	sample-minimal	der	04020000	"0000"	confirmed by independent implementations
+main	FruitConstraints	Size-Gap	sample-minimal	uper	0000	"00"	confirmed by independent implementations
+main	FruitConstraints	Size-Gap	sample-minimal	aper	0000	"00"	confirmed by independent implementations
+main	FruitConstraints	Size-Gap	sample-minimal	oer	0100	"00"	confirmed by independent implementations
+main	FruitConstraints	Size-Gap	sample-minimal	der	040100	"00"	confirmed by independent implementations
+main	FruitConstraints	Seed-Codes	sample-full	uper	0360C583160C40	["01","01","01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Codes	sample-full	aper	03303130313031	["01","01","01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Codes	sample-full	oer	0103303130313031	["01","01","01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Codes	sample-full	der	300C1A0230311A0230311A023031	["01","01","01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Pair	sample-minimal	uper	0000	["",""]	confirmed by independent implementations
+main	FruitConstraints	Seed-Pair	sample-minimal	aper	0000	["",""]	confirmed by independent implementations
+main	FruitConstraints	Seed-Pair	sample-minimal	oer	01020000	["",""]	confirmed by independent implementations
+main	FruitConstraints	Seed-Pair	sample-minimal	der	30041A001A00	["",""]	confirmed by independent implementations
+main	FruitConstraints	Seed-Pair	sample-full	uper	0860C593368D5B370860C593368D5B37	["01234567","01234567"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Pair	sample-full	aper	083031323334353637083031323334353637	["01234567","01234567"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Pair	sample-full	oer	0102083031323334353637083031323334353637	["01234567","01234567"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Pair	sample-full	der	30141A0830313233343536371A083031323334353637	["01234567","01234567"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Few	sample-minimal	uper	1831	["01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Few	sample-minimal	aper	0C0C40	["01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Few	sample-minimal	oer	01013031	["01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Few	sample-minimal	der	30041A023031	["01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Few	sample-full	uper	983160C58310	["01","01","01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Few	sample-full	aper	8C0C4C0C4C0C40	["01","01","01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Few	sample-full	oer	0103303130313031	["01","01","01"]	confirmed by independent implementations
+main	FruitConstraints	Seed-Few	sample-full	der	300C1A0230311A0230311A023031	["01","01","01"]	confirmed by independent implementations
+main	FruitConstraints	Odd-Flags	sample-full	uper	B8	[true,true,true]	confirmed by independent implementations
+main	FruitConstraints	Odd-Flags	sample-full	aper	B8	[true,true,true]	confirmed by independent implementations
+main	FruitConstraints	Odd-Flags	sample-full	oer	0103FFFFFF	[true,true,true]	confirmed by independent implementations
+main	FruitConstraints	Odd-Flags	sample-full	der	30090101FF0101FF0101FF	[true,true,true]	confirmed by independent implementations
+main	FruitConstraints	Crate-Label	sample-full	uper	E10C18B266D1AB66FFF0	{"grower":"01234567","weight":255,"organic":true}	confirmed by independent implementations
+main	FruitConstraints	Crate-Label	sample-full	aper	E0083031323334353637FF80	{"grower":"01234567","weight":255,"organic":true}	confirmed by independent implementations
+main	FruitConstraints	Crate-Label	sample-full	oer	E0083031323334353637FFFF	{"grower":"01234567","weight":255,"organic":true}	confirmed by independent implementations
+main	FruitConstraints	Crate-Label	sample-full	der	301180083031323334353637810200FF8201FF	{"grower":"01234567","weight":255,"organic":true}	confirmed by independent implementations
+main	FruitConstraints	Weighed-Label	sample-minimal	uper	4000	{"weight":0}	confirmed by independent implementations
+main	FruitConstraints	Weighed-Label	sample-minimal	aper	4000	{"weight":0}	confirmed by independent implementations
+main	FruitConstraints	Weighed-Label	sample-minimal	oer	4000	{"weight":0}	confirmed by independent implementations
+main	FruitConstraints	Weighed-Label	sample-minimal	der	3003810100	{"weight":0}	confirmed by independent implementations
+main	FruitConstraints	Weighed-Label	sample-full	uper	C10C18B266D1AB66FFE0	{"grower":"01234567","weight":255}	confirmed by independent implementations
+main	FruitConstraints	Weighed-Label	sample-full	aper	C0083031323334353637FF	{"grower":"01234567","weight":255}	confirmed by independent implementations
+main	FruitConstraints	Weighed-Label	sample-full	oer	C0083031323334353637FF	{"grower":"01234567","weight":255}	confirmed by independent implementations
+main	FruitConstraints	Weighed-Label	sample-full	der	300E80083031323334353637810200FF	{"grower":"01234567","weight":255}	confirmed by independent implementations
+main	FruitConstraints	Strict-Label	sample-minimal	uper	C00000	{"grower":"","weight":0}	confirmed by independent implementations
+main	FruitConstraints	Strict-Label	sample-minimal	aper	C00000	{"grower":"","weight":0}	confirmed by independent implementations
+main	FruitConstraints	Strict-Label	sample-minimal	oer	C00000	{"grower":"","weight":0}	confirmed by independent implementations
+main	FruitConstraints	Strict-Label	sample-minimal	der	30058000810100	{"grower":"","weight":0}	confirmed by independent implementations
+main	FruitConstraints	Strict-Label	sample-full	uper	C10C18B266D1AB66EC80	{"grower":"01234567","weight":100}	confirmed by independent implementations
+main	FruitConstraints	Strict-Label	sample-full	aper	C008303132333435363764	{"grower":"01234567","weight":100}	confirmed by independent implementations
+main	FruitConstraints	Strict-Label	sample-full	oer	C008303132333435363764	{"grower":"01234567","weight":100}	confirmed by independent implementations
+main	FruitConstraints	Strict-Label	sample-full	der	300D80083031323334353637810164	{"grower":"01234567","weight":100}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Or-Nut	sample-minimal	uper	0000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Or-Nut	sample-minimal	aper	0000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Or-Nut	sample-minimal	oer	8000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Or-Nut	sample-minimal	der	8000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Or-Nut	sample-full	uper	02183164CDA356CDC0	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Or-Nut	sample-full	aper	00083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Or-Nut	sample-full	oer	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Or-Nut	sample-full	der	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Only	sample-minimal	uper	0000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Only	sample-minimal	aper	0000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Only	sample-minimal	oer	8000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Only	sample-minimal	der	8000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Only	sample-full	uper	02183164CDA356CDC0	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Only	sample-full	aper	00083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Only	sample-full	oer	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	Fruit-Only	sample-full	der	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	No-Seed	sample-minimal	uper	0000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	No-Seed	sample-minimal	aper	0000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	No-Seed	sample-minimal	oer	8000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	No-Seed	sample-minimal	der	8000	{"fruit":""}	confirmed by independent implementations
+main	FruitConstraints	No-Seed	sample-full	uper	02183164CDA356CDC0	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	No-Seed	sample-full	aper	00083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	No-Seed	sample-full	oer	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	No-Seed	sample-full	der	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark	sample-minimal	der	1A00	""	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark	sample-full	uper	0860C593368D5B37	"01234567"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark	sample-full	aper	083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark-Sized	sample-minimal	uper	60C593368D40	"012345"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark-Sized	sample-minimal	aper	303132333435	"012345"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark-Sized	sample-minimal	oer	303132333435	"012345"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark-Sized	sample-minimal	der	1A06303132333435	"012345"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark-Both	sample-minimal	uper	60C593368D40	"012345"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark-Both	sample-minimal	aper	303132333435	"012345"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark-Both	sample-minimal	oer	303132333435	"012345"	confirmed by independent implementations
+main	FruitConstraints	Stall-Mark-Both	sample-minimal	der	1A06303132333435	"012345"	confirmed by independent implementations
+main	FruitConstraints	Shelf-Size	sample-minimal	uper	00	1	confirmed by independent implementations
+main	FruitConstraints	Shelf-Size	sample-minimal	aper	00	1	confirmed by independent implementations
+main	FruitConstraints	Shelf-Size	sample-minimal	oer	0101	1	confirmed by independent implementations
+main	FruitConstraints	Shelf-Size	sample-minimal	der	020101	1	confirmed by independent implementations
+main	FruitConstraints	Fixed-Crate	lower-bound	oer	-	2	X.696 8.2.1 g sees a contained subtype whose type has an extensible constraint, which OER doesn't see (8.2.2 g)
+main	FruitConstraints	Fixed-Crate	sample-full	oer	-	12	X.696 8.2.1 g sees a contained subtype whose type has an extensible constraint, which OER doesn't see (8.2.2 g)
+main	FruitConstraints	Fixed-Crate	sample-minimal	oer	-	2	X.696 8.2.1 g sees a contained subtype whose type has an extensible constraint, which OER doesn't see (8.2.2 g)
+main	FruitConstraints	Fixed-Crate	upper-bound	oer	-	12	X.696 8.2.1 g sees a contained subtype whose type has an extensible constraint, which OER doesn't see (8.2.2 g)

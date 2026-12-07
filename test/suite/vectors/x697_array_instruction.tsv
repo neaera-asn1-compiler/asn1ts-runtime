@@ -1,0 +1,21 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitJerArray	Box-Size	full	uper	CA05F1E4	[80,95,60,true]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	full	aper	C00050005F003C80	[80,95,60,true]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	full	oer	C00050005F003CFF	[80,95,60,true]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	full	der	300C80015081015F82013C8301FF	[80,95,60,true]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	nulls-at-end	uper	0A05F0	[80,95,null,null]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	nulls-at-end	aper	000050005F	[80,95,null,null]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	nulls-at-end	oer	000050005F	[80,95,null,null]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	nulls-at-end	der	300680015081015F	[80,95,null,null]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	null-inside	uper	401F40	[0,500,null,false]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	null-inside	aper	40000001F400	[0,500,null,false]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	null-inside	oer	40000001F400	[0,500,null,false]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Size	null-inside	der	300A800100810201F4830100	[0,500,null,false]	X.697 14, 27.2.1; X.691 10.6.4, 19, 13.2; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerArray	Box-Label	root-only	uper	07	[7]	X.697 14, 27.2.2; X.691 10.6.4, 19.1; X.696 8.4.3, 16; X.690 8.9
+main	FruitJerArray	Box-Label	root-only	aper	07	[7]	X.697 14, 27.2.2; X.691 10.6.4, 19.1; X.696 8.4.3, 16; X.690 8.9
+main	FruitJerArray	Box-Label	root-only	oer	0007	[7]	X.697 14, 27.2.2; X.691 10.6.4, 19.1; X.696 8.4.3, 16; X.690 8.9
+main	FruitJerArray	Box-Label	root-only	der	3003800107	[7]	X.697 14, 27.2.2; X.691 10.6.4, 19.1; X.696 8.4.3, 16; X.690 8.9
+main	FruitJerArray	Box-Label	with-addition	uper	87010260C1	[7,"AA"]	X.697 14, 27.2.1; X.691 10.6.4, 19.1, 19.7 to 19.9, 11.2; X.696 8.4.3, 16, 30; X.690 8.9
+main	FruitJerArray	Box-Label	with-addition	aper	870103404141	[7,"AA"]	X.697 14, 27.2.1; X.691 10.6.4, 19.1, 19.7 to 19.9, 11.2; X.696 8.4.3, 16, 30; X.690 8.9
+main	FruitJerArray	Box-Label	with-addition	oer	800702078003024141	[7,"AA"]	X.697 14, 27.2.1; X.691 10.6.4, 19.1, 19.7 to 19.9, 11.2; X.696 8.4.3, 16, 30; X.690 8.9
+main	FruitJerArray	Box-Label	with-addition	der	300780010781024141	[7,"AA"]	X.697 14, 27.2.1; X.691 10.6.4, 19.1, 19.7 to 19.9, 11.2; X.696 8.4.3, 16, 30; X.690 8.9

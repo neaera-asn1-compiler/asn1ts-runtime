@@ -1,0 +1,45 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitOpenTypes	Crate	bushels	uper	0101A8	{"code":1,"contents":42}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+main	FruitOpenTypes	Crate	bushels	aper	0101A8	{"code":1,"contents":42}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+main	FruitOpenTypes	Crate	bushels	oer	01012A	{"code":1,"contents":42}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+main	FruitOpenTypes	Crate	bushels	der	3008800101A10302012A	{"code":1,"contents":42}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+main	FruitOpenTypes	Crate	notes	uper	0207D234ECD9D37F08	{"code":2,"contents":{"grower":"Hilltop","sealed":true}}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c; X.691 19, 30.5, 12; X.696 16, 27, 9; X.690 8.9, 8.23, 8.2
+main	FruitOpenTypes	Crate	notes	aper	0209C048696C6C746F7080	{"code":2,"contents":{"grower":"Hilltop","sealed":true}}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c; X.691 19, 30.5, 12; X.696 16, 27, 9; X.690 8.9, 8.23, 8.2
+main	FruitOpenTypes	Crate	notes	oer	02090748696C6C746F70FF	{"code":2,"contents":{"grower":"Hilltop","sealed":true}}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c; X.691 19, 30.5, 12; X.696 16, 27, 9; X.690 8.9, 8.23, 8.2
+main	FruitOpenTypes	Crate	notes	der	3013800102A10E300C800748696C6C746F708101FF	{"code":2,"contents":{"grower":"Hilltop","sealed":true}}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c; X.691 19, 30.5, 12; X.696 16, 27, 9; X.690 8.9, 8.23, 8.2
+main	FruitOpenTypes	Crate	lone	uper	030100	{"code":3,"contents":9}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+main	FruitOpenTypes	Crate	lone	aper	030100	{"code":3,"contents":9}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+main	FruitOpenTypes	Crate	lone	oer	030109	{"code":3,"contents":9}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+main	FruitOpenTypes	Crate	lone	der	3008800103A103020109	{"code":3,"contents":9}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+main	FruitOpenTypes	Crate	labels	uper	C80403466967	{"code":200,"contents":"Fig"}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c; X.691 30.6, 11.9; X.696 27; X.690 8.23
+main	FruitOpenTypes	Crate	labels	aper	C80403466967	{"code":200,"contents":"Fig"}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c; X.691 30.6, 11.9; X.696 27; X.690 8.23
+main	FruitOpenTypes	Crate	labels	oer	C80403466967	{"code":200,"contents":"Fig"}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c; X.691 30.6, 11.9; X.696 27; X.690 8.23
+main	FruitOpenTypes	Crate	labels	der	300B800200C8A1050C03466967	{"code":200,"contents":"Fig"}	X.681 14.3; X.682 10.19; X.691 11.2, 11.1, 13.2.5, 11.5.7.2; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c; X.691 30.6, 11.9; X.696 27; X.690 8.23
+main	FruitOpenTypes	Crate-Code	upper-bound	uper	FF	255	X.681 14.3; X.691 13.2.5, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitOpenTypes	Crate-Code	upper-bound	aper	FF	255	X.681 14.3; X.691 13.2.5, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitOpenTypes	Crate-Code	upper-bound	oer	FF	255	X.681 14.3; X.691 13.2.5, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitOpenTypes	Crate-Code	upper-bound	der	020200FF	255	X.681 14.3; X.691 13.2.5, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitOpenTypes	Crate-Code	lower-bound	uper	00	0	X.681 14.3; X.691 13.2.5, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitOpenTypes	Crate-Code	lower-bound	aper	00	0	X.681 14.3; X.691 13.2.5, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitOpenTypes	Crate-Code	lower-bound	oer	00	0	X.681 14.3; X.691 13.2.5, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitOpenTypes	Crate-Code	lower-bound	der	020100	0	X.681 14.3; X.691 13.2.5, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitOpenTypes	Bushel-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitOpenTypes	Bushel-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitOpenTypes	Bushel-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitOpenTypes	Bushel-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitOpenTypes	Bushel-Count	sample-full	uper	FC	63	confirmed by independent implementations
+main	FruitOpenTypes	Bushel-Count	sample-full	aper	FC	63	confirmed by independent implementations
+main	FruitOpenTypes	Bushel-Count	sample-full	oer	3F	63	confirmed by independent implementations
+main	FruitOpenTypes	Bushel-Count	sample-full	der	02013F	63	confirmed by independent implementations
+main	FruitOpenTypes	Lone-Crate	sample-minimal	uper	00	9	confirmed by independent implementations
+main	FruitOpenTypes	Lone-Crate	sample-minimal	aper	00	9	confirmed by independent implementations
+main	FruitOpenTypes	Lone-Crate	sample-minimal	oer	09	9	confirmed by independent implementations
+main	FruitOpenTypes	Lone-Crate	sample-minimal	der	020109	9	confirmed by independent implementations
+main	FruitOpenTypes	Crate-Note	sample-minimal	uper	0C00	{"grower":"0","sealed":false}	confirmed by independent implementations
+main	FruitOpenTypes	Crate-Note	sample-minimal	aper	003000	{"grower":"0","sealed":false}	confirmed by independent implementations
+main	FruitOpenTypes	Crate-Note	sample-minimal	oer	013000	{"grower":"0","sealed":false}	confirmed by independent implementations
+main	FruitOpenTypes	Crate-Note	sample-minimal	der	3006800130810100	{"grower":"0","sealed":false}	confirmed by independent implementations
+main	FruitOpenTypes	Crate-Note	sample-full	uper	EC18B266D1AB66F0	{"grower":"01234567","sealed":true}	confirmed by independent implementations
+main	FruitOpenTypes	Crate-Note	sample-full	aper	E0303132333435363780	{"grower":"01234567","sealed":true}	confirmed by independent implementations
+main	FruitOpenTypes	Crate-Note	sample-full	oer	083031323334353637FF	{"grower":"01234567","sealed":true}	confirmed by independent implementations
+main	FruitOpenTypes	Crate-Note	sample-full	der	300D800830313233343536378101FF	{"grower":"01234567","sealed":true}	confirmed by independent implementations

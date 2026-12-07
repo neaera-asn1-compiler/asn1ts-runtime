@@ -1,0 +1,211 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitChoice	Snack	constrained-alternative	uper	2C	{"apple-slices":12}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	constrained-alternative	aper	2C	{"apple-slices":12}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	constrained-alternative	oer	800C	{"apple-slices":12}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	constrained-alternative	der	80010C	{"apple-slices":12}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	boolean-alternative	uper	60	{"raisins":true}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	boolean-alternative	aper	60	{"raisins":true}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	boolean-alternative	oer	81FF	{"raisins":true}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	boolean-alternative	der	8101FF	{"raisins":true}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	string-alternative	uper	80D19A59C0	{"juice":"Fig"}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.691 11.9.3.5
+main	FruitChoice	Snack	string-alternative	aper	8003466967	{"juice":"Fig"}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.691 11.9.3.5
+main	FruitChoice	Snack	string-alternative	oer	8203466967	{"juice":"Fig"}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.691 11.9.3.5
+main	FruitChoice	Snack	string-alternative	der	8203466967	{"juice":"Fig"}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.691 11.9.3.5
+main	FruitChoice	Snack	last-alternative	uper	C0	{"nothing":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	last-alternative	aper	C0	{"nothing":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	last-alternative	oer	83	{"nothing":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Snack	last-alternative	der	8300	{"nothing":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Only-Plum	no-index	uper	A0	{"plum":5}	X.691 23.4; X.696 20.1; X.690 8.13
+main	FruitChoice	Only-Plum	no-index	aper	A0	{"plum":5}	X.691 23.4; X.696 20.1; X.690 8.13
+main	FruitChoice	Only-Plum	no-index	oer	8005	{"plum":5}	X.691 23.4; X.696 20.1; X.690 8.13
+main	FruitChoice	Only-Plum	no-index	der	800105	{"plum":5}	X.691 23.4; X.696 20.1; X.690 8.13
+main	FruitChoice	Dessert	nested-choice	uper	00	{"pie":{"cherry":null}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7; X.696 20.1 note 3
+main	FruitChoice	Dessert	nested-choice	aper	00	{"pie":{"cherry":null}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7; X.696 20.1 note 3
+main	FruitChoice	Dessert	nested-choice	oer	8080	{"pie":{"cherry":null}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7; X.696 20.1 note 3
+main	FruitChoice	Dessert	nested-choice	der	A0028000	{"pie":{"cherry":null}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7; X.696 20.1 note 3
+main	FruitChoice	Dessert	choice-by-reference	uper	58	{"fresh":{"raisins":true}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7
+main	FruitChoice	Dessert	choice-by-reference	aper	58	{"fresh":{"raisins":true}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7
+main	FruitChoice	Dessert	choice-by-reference	oer	8181FF	{"fresh":{"raisins":true}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7
+main	FruitChoice	Dessert	choice-by-reference	der	A1038101FF	{"fresh":{"raisins":true}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7
+main	FruitChoice	Dessert	null-alternative	uper	80	{"none":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Dessert	null-alternative	aper	80	{"none":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Dessert	null-alternative	oer	82	{"none":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Dessert	null-alternative	der	8200	{"none":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Lunch-Box	main-only	uper	30	{"main":{"nothing":null}}	X.691 19, 23; X.696 16, 20; X.690 8.9; X.680 31.2.7
+main	FruitChoice	Lunch-Box	main-only	aper	30	{"main":{"nothing":null}}	X.691 19, 23; X.696 16, 20; X.690 8.9; X.680 31.2.7
+main	FruitChoice	Lunch-Box	main-only	oer	0083	{"main":{"nothing":null}}	X.691 19, 23; X.696 16, 20; X.690 8.9; X.680 31.2.7
+main	FruitChoice	Lunch-Box	main-only	der	3004A0028300	{"main":{"nothing":null}}	X.691 19, 23; X.696 16, 20; X.690 8.9; X.680 31.2.7
+main	FruitChoice	Lunch-Box	all-given	uper	C044	{"main":{"apple-slices":1},"side":{"raisins":false},"treat":{"pie":{"apple":null}}}	X.691 19, 23; X.696 16, 20; X.690 8.9, 8.13
+main	FruitChoice	Lunch-Box	all-given	aper	C044	{"main":{"apple-slices":1},"side":{"raisins":false},"treat":{"pie":{"apple":null}}}	X.691 19, 23; X.696 16, 20; X.690 8.9, 8.13
+main	FruitChoice	Lunch-Box	all-given	oer	C0800181008081	{"main":{"apple-slices":1},"side":{"raisins":false},"treat":{"pie":{"apple":null}}}	X.691 19, 23; X.696 16, 20; X.690 8.9, 8.13
+main	FruitChoice	Lunch-Box	all-given	der	3010A003800101A103810100A204A0028100	{"main":{"apple-slices":1},"side":{"raisins":false},"treat":{"pie":{"apple":null}}}	X.691 19, 23; X.696 16, 20; X.690 8.9, 8.13
+main	FruitChoice	Topping	root	uper	40	{"yogurt":null}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Topping	root	aper	40	{"yogurt":null}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Topping	root	oer	81	{"yogurt":null}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Topping	root	der	8100	{"yogurt":null}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Spread	root	uper	30	{"jam":3}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Spread	root	aper	30	{"jam":3}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Spread	root	oer	8003	{"jam":3}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Spread	root	der	800103	{"jam":3}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Spread	string-addition	uper	8005044C696D65	{"marmalade":"Lime"}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Spread	string-addition	aper	8005044C696D65	{"marmalade":"Lime"}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Spread	string-addition	oer	8205044C696D65	{"marmalade":"Lime"}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Spread	string-addition	der	82044C696D65	{"marmalade":"Lime"}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Spread	integer-addition	uper	81020104	{"curd":4}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Spread	integer-addition	aper	81020104	{"curd":4}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Spread	integer-addition	oer	83020104	{"curd":4}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Spread	integer-addition	der	830104	{"curd":4}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code	first	uper	00	{"c1":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code	first	aper	00	{"c1":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code	first	oer	80	{"c1":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code	first	der	8000	{"c1":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code	low-tag-top	uper	3C	{"c31":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.2
+main	FruitChoice	Fruit-Code	low-tag-top	aper	3C	{"c31":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.2
+main	FruitChoice	Fruit-Code	low-tag-top	oer	9E	{"c31":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.2
+main	FruitChoice	Fruit-Code	low-tag-top	der	9E00	{"c31":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.2
+main	FruitChoice	Fruit-Code	high-tag-first	uper	3E	{"c32":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.4
+main	FruitChoice	Fruit-Code	high-tag-first	aper	3E	{"c32":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.4
+main	FruitChoice	Fruit-Code	high-tag-first	oer	9F	{"c32":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.4
+main	FruitChoice	Fruit-Code	high-tag-first	der	9F1F00	{"c32":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.4
+main	FruitChoice	Fruit-Code	oer-short-tag-top	uper	7C	{"c63":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.2
+main	FruitChoice	Fruit-Code	oer-short-tag-top	aper	7C	{"c63":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.2
+main	FruitChoice	Fruit-Code	oer-short-tag-top	oer	BE	{"c63":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.2
+main	FruitChoice	Fruit-Code	oer-short-tag-top	der	9F3E00	{"c63":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.2
+main	FruitChoice	Fruit-Code	oer-long-tag-first	uper	7E	{"c64":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.3
+main	FruitChoice	Fruit-Code	oer-long-tag-first	aper	7E	{"c64":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.3
+main	FruitChoice	Fruit-Code	oer-long-tag-first	oer	BF3F	{"c64":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.3
+main	FruitChoice	Fruit-Code	oer-long-tag-first	der	9F3F00	{"c64":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.3
+main	FruitChoice	Fruit-Code	last	uper	82	{"c66":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code	last	aper	82	{"c66":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code	last	oer	BF41	{"c66":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code	last	der	9F4100	{"c66":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	root	uper	00	{"root":null}	X.691 23.4, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	root	aper	00	{"root":null}	X.691 23.4, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	root	oer	80	{"root":null}	X.691 23.4, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	root	der	8000	{"root":null}	X.691 23.4, 23.7; X.696 20.1; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	first-addition	uper	800100	{"e1":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	first-addition	aper	800100	{"e1":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	first-addition	oer	8100	{"e1":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	first-addition	der	8100	{"e1":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	last-small-index	uper	BF0100	{"e64":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	last-small-index	aper	BF0100	{"e64":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	last-small-index	oer	BF4000	{"e64":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	last-small-index	der	9F4000	{"e64":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	first-long-index	uper	C050004000	{"e65":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	first-long-index	aper	C001400100	{"e65":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	first-long-index	oer	BF4100	{"e65":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	first-long-index	der	9F4100	{"e65":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	last-addition	uper	C050404000	{"e66":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	last-addition	aper	C001410100	{"e66":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	last-addition	oer	BF4200	{"e66":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+main	FruitChoice	Fruit-Code-Extended	last-addition	der	9F4200	{"e66":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	highest-tag	uper	8041C0	{"fig":7}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	highest-tag	aper	800107	{"fig":7}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	highest-tag	oer	820107	{"fig":7}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	highest-tag	der	820107	{"fig":7}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	lowest-tag	uper	20	{"kiwi":true}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	lowest-tag	aper	20	{"kiwi":true}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	lowest-tag	oer	80FF	{"kiwi":true}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	lowest-tag	der	8001FF	{"kiwi":true}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	middle-tag	uper	40	{"lime":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	middle-tag	aper	40	{"lime":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	middle-tag	oer	81	{"lime":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Snack	middle-tag	der	8100	{"lime":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	ia5-last	uper	C0E369CE	{"name":"Fig"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 30.5
+main	FruitChoiceTags	Untagged-Snack	ia5-last	aper	C003466967	{"name":"Fig"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 30.5
+main	FruitChoiceTags	Untagged-Snack	ia5-last	oer	1603466967	{"name":"Fig"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 30.5
+main	FruitChoiceTags	Untagged-Snack	ia5-last	der	1603466967	{"name":"Fig"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 30.5
+main	FruitChoiceTags	Untagged-Snack	boolean-first	uper	00	{"ripe":false}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	boolean-first	aper	00	{"ripe":false}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	boolean-first	oer	0100	{"ripe":false}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	boolean-first	der	010100	{"ripe":false}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	integer-second	uper	40804B00	{"count":300}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	integer-second	aper	4002012C	{"count":300}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	integer-second	oer	0202012C	{"count":300}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	integer-second	der	0202012C	{"count":300}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	octets-third	uper	80AFBBC0	{"code":"BEEF"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	octets-third	aper	8002BEEF	{"code":"BEEF"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	octets-third	oer	0402BEEF	{"code":"BEEF"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Untagged-Snack	octets-third	der	0402BEEF	{"code":"BEEF"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Nested-Snack	inner-lowest-tag	uper	00	{"cut":{"quarter":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+main	FruitChoiceTags	Nested-Snack	inner-lowest-tag	aper	00	{"cut":{"quarter":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+main	FruitChoiceTags	Nested-Snack	inner-lowest-tag	oer	8181	{"cut":{"quarter":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+main	FruitChoiceTags	Nested-Snack	inner-lowest-tag	der	8100	{"cut":{"quarter":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+main	FruitChoiceTags	Nested-Snack	inner-higher-tag	uper	20	{"cut":{"half":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+main	FruitChoiceTags	Nested-Snack	inner-higher-tag	aper	20	{"cut":{"half":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+main	FruitChoiceTags	Nested-Snack	inner-higher-tag	oer	8585	{"cut":{"half":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+main	FruitChoiceTags	Nested-Snack	inner-higher-tag	der	8500	{"cut":{"half":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+main	FruitChoiceTags	Nested-Snack	after-nested	uper	40	{"juice":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Nested-Snack	after-nested	aper	40	{"juice":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Nested-Snack	after-nested	oer	82	{"juice":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Nested-Snack	after-nested	der	8200	{"juice":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Nested-Snack	highest-tag	uper	804140	{"whole":5}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Nested-Snack	highest-tag	aper	800105	{"whole":5}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Nested-Snack	highest-tag	oer	830105	{"whole":5}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Nested-Snack	highest-tag	der	830105	{"whole":5}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+main	FruitChoiceTags	Tagged-Spread	root-lowest-tag	uper	00	{"honey":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+main	FruitChoiceTags	Tagged-Spread	root-lowest-tag	aper	00	{"honey":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+main	FruitChoiceTags	Tagged-Spread	root-lowest-tag	oer	80	{"honey":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+main	FruitChoiceTags	Tagged-Spread	root-lowest-tag	der	8000	{"honey":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+main	FruitChoiceTags	Tagged-Spread	root-higher-tag	uper	404080	{"jam":2}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+main	FruitChoiceTags	Tagged-Spread	root-higher-tag	aper	400102	{"jam":2}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+main	FruitChoiceTags	Tagged-Spread	root-higher-tag	oer	810102	{"jam":2}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+main	FruitChoiceTags	Tagged-Spread	root-higher-tag	der	810102	{"jam":2}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+main	FruitChoiceTags	Tagged-Spread	second-addition	uper	810100	{"ghee":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoiceTags	Tagged-Spread	second-addition	aper	810100	{"ghee":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoiceTags	Tagged-Spread	second-addition	oer	8600	{"ghee":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoiceTags	Tagged-Spread	second-addition	der	8600	{"ghee":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+main	FruitChoice	Snack	sample-minimal	uper	00	{"apple-slices":1}	confirmed by independent implementations
+main	FruitChoice	Snack	sample-minimal	aper	00	{"apple-slices":1}	confirmed by independent implementations
+main	FruitChoice	Snack	sample-minimal	oer	8001	{"apple-slices":1}	confirmed by independent implementations
+main	FruitChoice	Snack	sample-minimal	der	800101	{"apple-slices":1}	confirmed by independent implementations
+main	FruitChoice	Only-Plum	sample-minimal	uper	00	{"plum":0}	confirmed by independent implementations
+main	FruitChoice	Only-Plum	sample-minimal	aper	00	{"plum":0}	confirmed by independent implementations
+main	FruitChoice	Only-Plum	sample-minimal	oer	8000	{"plum":0}	confirmed by independent implementations
+main	FruitChoice	Only-Plum	sample-minimal	der	800100	{"plum":0}	confirmed by independent implementations
+main	FruitChoice	Only-Plum	sample-full	uper	E0	{"plum":7}	confirmed by independent implementations
+main	FruitChoice	Only-Plum	sample-full	aper	E0	{"plum":7}	confirmed by independent implementations
+main	FruitChoice	Only-Plum	sample-full	oer	8007	{"plum":7}	confirmed by independent implementations
+main	FruitChoice	Only-Plum	sample-full	der	800107	{"plum":7}	confirmed by independent implementations
+main	FruitChoice	Lunch-Box	sample-minimal	uper	00	{"main":{"apple-slices":1}}	confirmed by independent implementations
+main	FruitChoice	Lunch-Box	sample-minimal	aper	00	{"main":{"apple-slices":1}}	confirmed by independent implementations
+main	FruitChoice	Lunch-Box	sample-minimal	der	3005A003800101	{"main":{"apple-slices":1}}	confirmed by independent implementations
+main	FruitChoice	Lunch-Box	sample-full	uper	CB2C00	{"main":{"apple-slices":12},"side":{"apple-slices":12},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations
+main	FruitChoice	Lunch-Box	sample-full	aper	CB2C00	{"main":{"apple-slices":12},"side":{"apple-slices":12},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations
+main	FruitChoice	Lunch-Box	sample-full	der	3010A00380010CA10380010CA204A0028000	{"main":{"apple-slices":12},"side":{"apple-slices":12},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations
+main	FruitChoice	Topping	sample-minimal	uper	00	{"honey":null}	confirmed by independent implementations
+main	FruitChoice	Topping	sample-minimal	aper	00	{"honey":null}	confirmed by independent implementations
+main	FruitChoice	Topping	sample-minimal	oer	80	{"honey":null}	confirmed by independent implementations
+main	FruitChoice	Topping	sample-minimal	der	8000	{"honey":null}	confirmed by independent implementations
+main	FruitChoice	Spread	sample-minimal	uper	00	{"jam":0}	confirmed by independent implementations
+main	FruitChoice	Spread	sample-minimal	aper	00	{"jam":0}	confirmed by independent implementations
+main	FruitChoice	Spread	sample-minimal	oer	8000	{"jam":0}	confirmed by independent implementations
+main	FruitChoice	Spread	sample-minimal	der	800100	{"jam":0}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Snack	sample-minimal	oer	820100	{"fig":0}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Snack	sample-minimal	der	820100	{"fig":0}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Snack	sample-full	oer	82012A	{"fig":42}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Snack	sample-full	der	82012A	{"fig":42}	confirmed by independent implementations
+main	FruitChoiceTags	Untagged-Snack	sample-minimal	uper	C000	{"name":""}	confirmed by independent implementations
+main	FruitChoiceTags	Untagged-Snack	sample-minimal	aper	C000	{"name":""}	confirmed by independent implementations
+main	FruitChoiceTags	Untagged-Snack	sample-minimal	oer	1600	{"name":""}	confirmed by independent implementations
+main	FruitChoiceTags	Untagged-Snack	sample-minimal	der	1600	{"name":""}	confirmed by independent implementations
+main	FruitChoiceTags	Untagged-Snack	sample-full	uper	C2183164CDA356CDC0	{"name":"01234567"}	confirmed by independent implementations
+main	FruitChoiceTags	Untagged-Snack	sample-full	aper	C0083031323334353637	{"name":"01234567"}	confirmed by independent implementations
+main	FruitChoiceTags	Untagged-Snack	sample-full	oer	16083031323334353637	{"name":"01234567"}	confirmed by independent implementations
+main	FruitChoiceTags	Untagged-Snack	sample-full	der	16083031323334353637	{"name":"01234567"}	confirmed by independent implementations
+main	FruitChoiceTags	Nested-Snack	sample-minimal	oer	830100	{"whole":0}	confirmed by independent implementations
+main	FruitChoiceTags	Nested-Snack	sample-minimal	der	830100	{"whole":0}	confirmed by independent implementations
+main	FruitChoiceTags	Nested-Snack	sample-full	oer	83012A	{"whole":42}	confirmed by independent implementations
+main	FruitChoiceTags	Nested-Snack	sample-full	der	83012A	{"whole":42}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Spread	sample-minimal	uper	404000	{"jam":0}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Spread	sample-minimal	aper	400100	{"jam":0}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Spread	sample-minimal	oer	810100	{"jam":0}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Spread	sample-minimal	der	810100	{"jam":0}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Spread	sample-full	uper	404A80	{"jam":42}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Spread	sample-full	aper	40012A	{"jam":42}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Spread	sample-full	oer	81012A	{"jam":42}	confirmed by independent implementations
+main	FruitChoiceTags	Tagged-Spread	sample-full	der	81012A	{"jam":42}	confirmed by independent implementations
+reject	FruitChoice	Dessert	index-3	uper	C0		X.691 23.6, 13.2.5
+reject	FruitChoice	Dessert	index-3	aper	C0		X.691 23.6, 13.2.5
+reject	FruitChoice	Snack	tag-4	oer	84		X.696 20.1, 8.7
+reject	FruitChoice	Snack	tag-4	ber	8400		X.690 8.13

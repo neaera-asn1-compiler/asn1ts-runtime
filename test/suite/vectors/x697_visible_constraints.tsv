@@ -1,0 +1,56 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitJerVisible	Eight-Seeds	pattern	uper	A5	"A5"	X.697 7.2.1 a, 24.2; X.691 16.9; X.696 8.2.1 c, 13.2
+main	FruitJerVisible	Eight-Seeds	pattern	aper	A5	"A5"	X.697 7.2.1 a, 24.2; X.691 16.9; X.696 8.2.1 c, 13.2
+main	FruitJerVisible	Eight-Seeds	pattern	oer	A5	"A5"	X.697 7.2.1 a, 24.2; X.691 16.9; X.696 8.2.1 c, 13.2
+main	FruitJerVisible	Eight-Seeds-Extensible	in-root	uper	5280	{"value":"A5","length":8}	X.697 7.2.2 g, 24.3; X.691 16.6, 16.9; X.696 8.2.2 g, 13.3, 8.6
+main	FruitJerVisible	Eight-Seeds-Extensible	in-root	aper	5280	{"value":"A5","length":8}	X.697 7.2.2 g, 24.3; X.691 16.6, 16.9; X.696 8.2.2 g, 13.3, 8.6
+main	FruitJerVisible	Eight-Seeds-Extensible	in-root	oer	0200A5	{"value":"A5","length":8}	X.697 7.2.2 g, 24.3; X.691 16.6, 16.9; X.696 8.2.2 g, 13.3, 8.6
+main	FruitJerVisible	Eight-Seeds-Closed	pattern	uper	3C	"3C"	X.697 7.2.3, 24.2; X.680 50.8; X.691 10.3, 16.9; X.696 8.2.3, 13.2
+main	FruitJerVisible	Eight-Seeds-Closed	pattern	aper	3C	"3C"	X.697 7.2.3, 24.2; X.680 50.8; X.691 10.3, 16.9; X.696 8.2.3, 13.2
+main	FruitJerVisible	Eight-Seeds-Closed	pattern	oer	3C	"3C"	X.697 7.2.3, 24.2; X.680 50.8; X.691 10.3, 16.9; X.696 8.2.3, 13.2
+main	FruitJerVisible	Eight-Seeds-Again	pattern	uper	C3	"C3"	X.697 7.2.1 f, 24.2; X.691 10.3, 16.9; X.696 8.2.1 g, 13.2
+main	FruitJerVisible	Eight-Seeds-Again	pattern	aper	C3	"C3"	X.697 7.2.1 f, 24.2; X.691 10.3, 16.9; X.696 8.2.1 g, 13.2
+main	FruitJerVisible	Eight-Seeds-Again	pattern	oer	C3	"C3"	X.697 7.2.1 f, 24.2; X.691 10.3, 16.9; X.696 8.2.1 g, 13.2
+main	FruitJerVisible	Eight-Or-Sixteen	eight	uper	0810	{"value":"81","length":8}	X.697 24.3; X.691 10.3.10, 16.11, 11.9.3.3, 11.5.7.1; X.696 8.2.8, 13.3, 8.6
+main	FruitJerVisible	Eight-Or-Sixteen	eight	aper	0081	{"value":"81","length":8}	X.697 24.3; X.691 10.3.10, 16.11, 11.9.3.3, 11.5.7.1; X.696 8.2.8, 13.3, 8.6
+main	FruitJerVisible	Eight-Or-Sixteen	eight	oer	020081	{"value":"81","length":8}	X.697 24.3; X.691 10.3.10, 16.11, 11.9.3.3, 11.5.7.1; X.696 8.2.8, 13.3, 8.6
+main	FruitJerVisible	Eight-Or-Sixteen	sixteen	uper	881180	{"value":"8118","length":16}	X.697 24.3; X.691 10.3.10, 16.11, 11.9.3.3, 11.5.7.1; X.696 8.2.8, 13.3, 8.6
+main	FruitJerVisible	Eight-Or-Sixteen	sixteen	aper	808118	{"value":"8118","length":16}	X.697 24.3; X.691 10.3.10, 16.11, 11.9.3.3, 11.5.7.1; X.696 8.2.8, 13.3, 8.6
+main	FruitJerVisible	Eight-Or-Sixteen	sixteen	oer	03008118	{"value":"8118","length":16}	X.697 24.3; X.691 10.3.10, 16.11, 11.9.3.3, 11.5.7.1; X.696 8.2.8, 13.3, 8.6
+main	FruitJerVisible	Eight-Picked	second	uper	F0	"F0"	X.697 7.2.4, 24.2; X.691 10.3, 16.9; X.696 8.2.4, 13.2
+main	FruitJerVisible	Eight-Picked	second	aper	F0	"F0"	X.697 7.2.4, 24.2; X.691 10.3, 16.9; X.696 8.2.4, 13.2
+main	FruitJerVisible	Eight-Picked	second	oer	F0	"F0"	X.697 7.2.4, 24.2; X.691 10.3, 16.9; X.696 8.2.4, 13.2
+main	FruitJerVisible	Either-Base	base-10	uper	070332352E452D31	{"base10Value":2.5}	X.697 23.1.3 d, 23.1.5, 23.4, 23.1.2, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Either-Base	base-10	aper	070332352E452D31	{"base10Value":2.5}	X.697 23.1.3 d, 23.1.5, 23.4, 23.1.2, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Either-Base	base-10	oer	070332352E452D31	{"base10Value":2.5}	X.697 23.1.3 d, 23.1.5, 23.4, 23.1.2, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Either-Base	base-2	uper	0380FF01	0.5	X.697 23.1.3 d, 23.1.5, 23.4, 23.1.2, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Either-Base	base-2	aper	0380FF01	0.5	X.697 23.1.3 d, 23.1.5, 23.4, 23.1.2, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Either-Base	base-2	oer	0380FF01	0.5	X.697 23.1.3 d, 23.1.5, 23.4, 23.1.2, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Decimal-Weight	fraction	uper	08033132352E452D31	12.5	X.697 23.1.3 c, 23.1.4, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Decimal-Weight	fraction	aper	08033132352E452D31	12.5	X.697 23.1.3 c, 23.1.4, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Decimal-Weight	fraction	oer	08033132352E452D31	12.5	X.697 23.1.3 c, 23.1.4, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Decimal-Weight	upper-bound	uper	0503312E4533	1000	X.697 23.1.3 c, 23.1.4, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Decimal-Weight	upper-bound	aper	0503312E4533	1000	X.697 23.1.3 c, 23.1.4, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Decimal-Weight	upper-bound	oer	0503312E4533	1000	X.697 23.1.3 c, 23.1.4, 23.3; X.691 15; X.696 8.2.2 l, 12.4
+main	FruitJerVisible	Eight-Seeds	sample-minimal	uper	00	"00"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds	sample-minimal	aper	00	"00"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds	sample-minimal	oer	00	"00"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds	sample-full	uper	FF	"FF"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds	sample-full	aper	FF	"FF"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds	sample-full	oer	FF	"FF"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Extensible	sample-minimal	uper	0000	{"value":"00","length":8}	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Extensible	sample-minimal	aper	0000	{"value":"00","length":8}	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Extensible	sample-minimal	oer	020000	{"value":"00","length":8}	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Extensible	sample-full	uper	7F80	{"value":"FF","length":8}	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Extensible	sample-full	aper	7F80	{"value":"FF","length":8}	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Extensible	sample-full	oer	0200FF	{"value":"FF","length":8}	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Closed	sample-minimal	uper	00	"00"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Closed	sample-minimal	aper	00	"00"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Closed	sample-minimal	oer	00	"00"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Closed	sample-full	uper	FF	"FF"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Closed	sample-full	aper	FF	"FF"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Closed	sample-full	oer	FF	"FF"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Again	sample-minimal	uper	00	"00"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Again	sample-minimal	aper	00	"00"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Again	sample-full	uper	FF	"FF"	confirmed by independent implementations
+main	FruitJerVisible	Eight-Seeds-Again	sample-full	aper	FF	"FF"	confirmed by independent implementations

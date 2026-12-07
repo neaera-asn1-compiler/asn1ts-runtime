@@ -1,0 +1,17 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitJerObject	Price-List	two-fruits	uper	020470656172017C1585C1C1B1940780	{"apple":120,"pear":95}	X.697 17, 30.3; X.691 10.6.4, 22.1, 20.6, 30.6, 13.2; X.696 8.4.3, 31.8, 17, 27, 10; X.690 8.12, 11.6
+main	FruitJerObject	Price-List	two-fruits	aper	020470656172005F056170706C650078	{"apple":120,"pear":95}	X.697 17, 30.3; X.691 10.6.4, 22.1, 20.6, 30.6, 13.2; X.696 8.4.3, 31.8, 17, 27, 10; X.690 8.12, 11.6
+main	FruitJerObject	Price-List	two-fruits	oer	01020470656172005F056170706C650078	{"apple":120,"pear":95}	X.697 17, 30.3; X.691 10.6.4, 22.1, 20.6, 30.6, 13.2; X.696 8.4.3, 31.8, 17, 27, 10; X.690 8.12, 11.6
+main	FruitJerObject	Price-List	two-fruits	der	3117300980047065617281015F300A80056170706C65810178	{"apple":120,"pear":95}	X.697 17, 30.3; X.691 10.6.4, 22.1, 20.6, 30.6, 13.2; X.696 8.4.3, 31.8, 17, 27, 10; X.690 8.12, 11.6
+main	FruitJerObject	Price-List	empty	uper	00	{}	X.697 17, 30.3; X.691 10.6.4, 22.1, 20.6, 30.6, 13.2; X.696 8.4.3, 31.8, 17, 27, 10; X.690 8.12, 11.6
+main	FruitJerObject	Price-List	empty	aper	00	{}	X.697 17, 30.3; X.691 10.6.4, 22.1, 20.6, 30.6, 13.2; X.696 8.4.3, 31.8, 17, 27, 10; X.690 8.12, 11.6
+main	FruitJerObject	Price-List	empty	oer	0100	{}	X.697 17, 30.3; X.691 10.6.4, 22.1, 20.6, 30.6, 13.2; X.696 8.4.3, 31.8, 17, 27, 10; X.690 8.12, 11.6
+main	FruitJerObject	Price-List	empty	der	3100	{}	X.697 17, 30.3; X.691 10.6.4, 22.1, 20.6, 30.6, 13.2; X.696 8.4.3, 31.8, 17, 27, 10; X.690 8.12, 11.6
+main	FruitJerObject	Stock	two-kinds	uper	809800	{"plum":{"crates":0,"cold":false},"apple":{"crates":4,"cold":true}}	X.697 17, 30.3, 27.3; X.691 10.6.4, 22.1, 20.6, 14, 13.2.5, 12; X.696 8.4.3, 31.8, 17, 11, 10, 9; X.690 8.12, 11.6
+main	FruitJerObject	Stock	two-kinds	aper	809800	{"plum":{"crates":0,"cold":false},"apple":{"crates":4,"cold":true}}	X.697 17, 30.3, 27.3; X.691 10.6.4, 22.1, 20.6, 14, 13.2.5, 12; X.696 8.4.3, 31.8, 17, 11, 10, 9; X.690 8.12, 11.6
+main	FruitJerObject	Stock	two-kinds	oer	01020004FF020000	{"plum":{"crates":0,"cold":false},"apple":{"crates":4,"cold":true}}	X.697 17, 30.3, 27.3; X.691 10.6.4, 22.1, 20.6, 14, 13.2.5, 12; X.696 8.4.3, 31.8, 17, 11, 10, 9; X.690 8.12, 11.6
+main	FruitJerObject	Stock	two-kinds	der	311A300B800100A1068001048101FF300B800102A106800100810100	{"plum":{"crates":0,"cold":false},"apple":{"crates":4,"cold":true}}	X.697 17, 30.3, 27.3; X.691 10.6.4, 22.1, 20.6, 14, 13.2.5, 12; X.696 8.4.3, 31.8, 17, 11, 10, 9; X.690 8.12, 11.6
+main	FruitJerObject	Stock	none	uper	00	{}	X.697 17, 30.3, 27.3; X.691 10.6.4, 22.1, 20.6, 14, 13.2.5, 12; X.696 8.4.3, 31.8, 17, 11, 10, 9; X.690 8.12, 11.6
+main	FruitJerObject	Stock	none	aper	00	{}	X.697 17, 30.3, 27.3; X.691 10.6.4, 22.1, 20.6, 14, 13.2.5, 12; X.696 8.4.3, 31.8, 17, 11, 10, 9; X.690 8.12, 11.6
+main	FruitJerObject	Stock	none	oer	0100	{}	X.697 17, 30.3, 27.3; X.691 10.6.4, 22.1, 20.6, 14, 13.2.5, 12; X.696 8.4.3, 31.8, 17, 11, 10, 9; X.690 8.12, 11.6
+main	FruitJerObject	Stock	none	der	3100	{}	X.697 17, 30.3, 27.3; X.691 10.6.4, 22.1, 20.6, 14, 13.2.5, 12; X.696 8.4.3, 31.8, 17, 11, 10, 9; X.690 8.12, 11.6

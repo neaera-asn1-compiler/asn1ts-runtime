@@ -1,0 +1,233 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitTimeRows	Grove-Century	century	uper	28	"20C"	X.691 32.1.2, 32.2.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Grove-Century	century	aper	28	"20C"	X.691 32.1.2, 32.2.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Grove-Century	century	oer	03323043	"20C"	X.691 32.1.2, 32.2.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Grove-Century	century	der	0E03323043	"20C"	X.691 32.1.2, 32.2.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Ancient-Century	before-year-zero	uper	01FF	"-01C"	X.691 32.1.2, 32.2.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Ancient-Century	before-year-zero	aper	01FF	"-01C"	X.691 32.1.2, 32.2.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Ancient-Century	before-year-zero	oer	042D303143	"-01C"	X.691 32.1.2, 32.2.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Ancient-Century	before-year-zero	der	0E042D303143	"-01C"	X.691 32.1.2, 32.2.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Vintage-Year	near-future	uper	4140	"2026"	X.691 32.1.2, 32.2.3; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Vintage-Year	near-future	aper	4005	"2026"	X.691 32.1.2, 32.2.3; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Vintage-Year	near-future	oer	0207EA	"2026"	X.691 32.1.2, 32.2.3; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Vintage-Year	near-future	der	0E0432303236	"2026"	X.691 32.1.2, 32.2.3; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Vintage-Year	remainder	uper	C0823F00	"2300"	X.691 32.1.2, 32.2.3, 11.8; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Vintage-Year	remainder	aper	C00208FC	"2300"	X.691 32.1.2, 32.2.3, 11.8; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Vintage-Year	remainder	oer	0208FC	"2300"	X.691 32.1.2, 32.2.3, 11.8; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Vintage-Year	remainder	der	0E0432333030	"2300"	X.691 32.1.2, 32.2.3, 11.8; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Distant-Year	five-digits	uper	022EFA	"+12026"	X.691 32.1.2, 32.2.4; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Distant-Year	five-digits	aper	022EFA	"+12026"	X.691 32.1.2, 32.2.4; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Distant-Year	five-digits	oer	022EFA	"+12026"	X.691 32.1.2, 32.2.4; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Distant-Year	five-digits	der	0E062B3132303236	"+12026"	X.691 32.1.2, 32.2.4; X.696 29.1.2, 29.2.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Harvest-Month	proleptic	uper	02062C80	"1580-09"	X.691 32.1.2, 32.2.6; X.696 29.1.2, 29.2.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Harvest-Month	proleptic	aper	02062C80	"1580-09"	X.691 32.1.2, 32.2.6; X.696 29.1.2, 29.2.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Harvest-Month	proleptic	oer	02062C09	"1580-09"	X.691 32.1.2, 32.2.6; X.696 29.1.2, 29.2.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Harvest-Month	proleptic	der	0E07313538302D3039	"1580-09"	X.691 32.1.2, 32.2.6; X.696 29.1.2, 29.2.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Harvest-Day	negative-year	uper	01D42500	"-0044-075"	X.691 32.1.2, 32.2.10, 11.5.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Harvest-Day	negative-year	aper	01D4004A	"-0044-075"	X.691 32.1.2, 32.2.10, 11.5.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Harvest-Day	negative-year	oer	092D303034342D303735	"-0044-075"	X.691 32.1.2, 32.2.10, 11.5.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Harvest-Day	negative-year	der	0E092D303034342D303735	"-0044-075"	X.691 32.1.2, 32.2.10, 11.5.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Pruning-Week	week	uper	4149	"2026-W10"	X.691 32.1.2, 32.2.11; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Pruning-Week	week	aper	400524	"2026-W10"	X.691 32.1.2, 32.2.11; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Pruning-Week	week	oer	08323032362D573130	"2026-W10"	X.691 32.1.2, 32.2.11; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Pruning-Week	week	der	0E08323032362D573130	"2026-W10"	X.691 32.1.2, 32.2.11; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Distant-Week	five-digits	uper	022EFA24	"+12026-W10"	X.691 32.1.2, 32.2.12; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Distant-Week	five-digits	aper	022EFA24	"+12026-W10"	X.691 32.1.2, 32.2.12; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Distant-Week	five-digits	oer	0A2B31323032362D573130	"+12026-W10"	X.691 32.1.2, 32.2.12; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Distant-Week	five-digits	der	0E0A2B31323032362D573130	"+12026-W10"	X.691 32.1.2, 32.2.12; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Market-Day	proleptic	uper	02062CCF00	"1580-W52-7"	X.691 32.1.2, 32.2.14; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Market-Day	proleptic	aper	02062CCF00	"1580-W52-7"	X.691 32.1.2, 32.2.14; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Market-Day	proleptic	oer	0A313538302D5735322D37	"1580-W52-7"	X.691 32.1.2, 32.2.14; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Old-Market-Day	proleptic	der	0E0A313538302D5735322D37	"1580-W52-7"	X.691 32.1.2, 32.2.14; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Picking-Hour	local	uper	30	"06"	X.691 32.1.2, 32.3.1; X.696 29.1.3, 29.3.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Picking-Hour	local	aper	30	"06"	X.691 32.1.2, 32.3.1; X.696 29.1.3, 29.3.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Picking-Hour	local	oer	06	"06"	X.691 32.1.2, 32.3.1; X.696 29.1.3, 29.3.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Picking-Hour	local	der	0E023036	"06"	X.691 32.1.2, 32.3.1; X.696 29.1.3, 29.3.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Hour	utc	uper	90	"18Z"	X.691 32.1.2, 32.3.2; X.696 29.1.3, 29.3.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Hour	utc	aper	90	"18Z"	X.691 32.1.2, 32.3.2; X.696 29.1.3, 29.3.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Hour	utc	oer	12	"18Z"	X.691 32.1.2, 32.3.2; X.696 29.1.3, 29.3.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Hour	utc	der	0E0331385A	"18Z"	X.691 32.1.2, 32.3.2; X.696 29.1.3, 29.3.1; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Hour	ahead	uper	4CAE80	"09+05:30"	X.691 32.1.2, 32.3.3; X.696 29.1.3, 29.3.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Hour	ahead	aper	4CAE80	"09+05:30"	X.691 32.1.2, 32.3.3; X.696 29.1.3, 29.3.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Hour	ahead	oer	09014A	"09+05:30"	X.691 32.1.2, 32.3.3; X.696 29.1.3, 29.3.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Hour	ahead	der	0E0830392B30353A3330	"09+05:30"	X.691 32.1.2, 32.3.3; X.696 29.1.3, 29.3.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Hour	behind-whole-hours	uper	4AA0	"09-05"	X.691 32.1.2, 32.3.3; X.696 29.1.3, 29.3.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Hour	behind-whole-hours	aper	4AA0	"09-05"	X.691 32.1.2, 32.3.3; X.696 29.1.3, 29.3.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Hour	behind-whole-hours	oer	09FED4	"09-05"	X.691 32.1.2, 32.3.3; X.696 29.1.3, 29.3.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Hour	behind-whole-hours	der	0E0530392D3035	"09-05"	X.691 32.1.2, 32.3.3; X.696 29.1.3, 29.3.2; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Minute	local	uper	3DA0	"07:45"	X.691 32.1.2, 32.3.4; X.696 29.1.3, 29.3.3; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Minute	local	aper	3DA0	"07:45"	X.691 32.1.2, 32.3.4; X.696 29.1.3, 29.3.3; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Minute	local	oer	072D	"07:45"	X.691 32.1.2, 32.3.4; X.696 29.1.3, 29.3.3; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Minute	local	der	0E0530373A3435	"07:45"	X.691 32.1.2, 32.3.4; X.696 29.1.3, 29.3.3; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Minute	behind	uper	3DA980	"07:45-03"	X.691 32.1.2, 32.3.6; X.696 29.1.3, 29.3.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Minute	behind	aper	3DA980	"07:45-03"	X.691 32.1.2, 32.3.6; X.696 29.1.3, 29.3.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Minute	behind	oer	072DFF4C	"07:45-03"	X.691 32.1.2, 32.3.6; X.696 29.1.3, 29.3.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Minute	behind	der	0E0830373A34352D3033	"07:45-03"	X.691 32.1.2, 32.3.6; X.696 29.1.3, 29.3.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Second	utc	uper	63C780	"12:30:15Z"	X.691 32.1.2, 32.3.8; X.696 29.1.3, 29.3.5; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Second	utc	aper	63C780	"12:30:15Z"	X.691 32.1.2, 32.3.8; X.696 29.1.3, 29.3.5; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Second	utc	oer	0C1E0F	"12:30:15Z"	X.691 32.1.2, 32.3.8; X.696 29.1.3, 29.3.5; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Second	utc	der	0E0931323A33303A31355A	"12:30:15Z"	X.691 32.1.2, 32.3.8; X.696 29.1.3, 29.3.5; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Second	far-ahead	uper	63C79C	"12:30:15+14"	X.691 32.1.2, 32.3.9; X.696 29.1.3, 29.3.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Second	far-ahead	aper	63C79C	"12:30:15+14"	X.691 32.1.2, 32.3.9; X.696 29.1.3, 29.3.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Second	far-ahead	oer	0C1E0F0348	"12:30:15+14"	X.691 32.1.2, 32.3.9; X.696 29.1.3, 29.3.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Second	far-ahead	der	0E0B31323A33303A31352B3134	"12:30:15+14"	X.691 32.1.2, 32.3.9; X.696 29.1.3, 29.3.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Tenth-Hour	half	uper	5005	"10.5"	X.691 32.1.2, 32.3.10, 11.5.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Tenth-Hour	half	aper	500005	"10.5"	X.691 32.1.2, 32.3.10, 11.5.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Tenth-Hour	half	oer	0431302E35	"10.5"	X.691 32.1.2, 32.3.10, 11.5.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Tenth-Hour	half	der	0E0431302E35	"10.5"	X.691 32.1.2, 32.3.10, 11.5.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Hundredth-Hour	quarter	uper	5019	"10.25Z"	X.691 32.1.2, 32.3.11; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Hundredth-Hour	quarter	aper	500019	"10.25Z"	X.691 32.1.2, 32.3.11; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Hundredth-Hour	quarter	oer	0631302E32355A	"10.25Z"	X.691 32.1.2, 32.3.11; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Hundredth-Hour	quarter	der	0E0631302E32355A	"10.25Z"	X.691 32.1.2, 32.3.11; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Tenth-Hour	half	uper	500504	"10.5+01"	X.691 32.1.2, 32.3.12; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Tenth-Hour	half	aper	50000504	"10.5+01"	X.691 32.1.2, 32.3.12; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Tenth-Hour	half	oer	0731302E352B3031	"10.5+01"	X.691 32.1.2, 32.3.12; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Tenth-Hour	half	der	0E0731302E352B3031	"10.5+01"	X.691 32.1.2, 32.3.12; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Fine-Minute	eighth	uper	41E1F4	"08:15.125"	X.691 32.1.2, 32.3.13; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Fine-Minute	eighth	aper	41E0007D	"08:15.125"	X.691 32.1.2, 32.3.13; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Fine-Minute	eighth	oer	0930383A31352E313235	"08:15.125"	X.691 32.1.2, 32.3.13; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Fine-Minute	eighth	der	0E0930383A31352E313235	"08:15.125"	X.691 32.1.2, 32.3.13; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Tenth-Minute	half	uper	41E014	"08:15.5Z"	X.691 32.1.2, 32.3.14; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Tenth-Minute	half	aper	41E00005	"08:15.5Z"	X.691 32.1.2, 32.3.14; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Tenth-Minute	half	oer	0830383A31352E355A	"08:15.5Z"	X.691 32.1.2, 32.3.14; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Tenth-Minute	half	der	0E0830383A31352E355A	"08:15.5Z"	X.691 32.1.2, 32.3.14; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Fine-Minute	three-quarters	uper	41E12F2740	"08:15.75-02:30"	X.691 32.1.2, 32.3.15; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Fine-Minute	three-quarters	aper	41E0004BC9D0	"08:15.75-02:30"	X.691 32.1.2, 32.3.15; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Fine-Minute	three-quarters	oer	0E30383A31352E37352D30323A3330	"08:15.75-02:30"	X.691 32.1.2, 32.3.15; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Fine-Minute	three-quarters	der	0E0E30383A31352E37352D30323A3330	"08:15.75-02:30"	X.691 32.1.2, 32.3.15; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Fine-Second	eighth	uper	63C787D0	"12:30:15.125"	X.691 32.1.2, 32.3.16; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Fine-Second	eighth	aper	63C780007D	"12:30:15.125"	X.691 32.1.2, 32.3.16; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Fine-Second	eighth	oer	0C1E0F017D	"12:30:15.125"	X.691 32.1.2, 32.3.16; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Fine-Second	eighth	der	0E0C31323A33303A31352E313235	"12:30:15.125"	X.691 32.1.2, 32.3.16; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Fine-Second	quarter	uper	63C78190	"12:30:15.25Z"	X.691 32.1.2, 32.3.17; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Fine-Second	quarter	aper	63C7800019	"12:30:15.25Z"	X.691 32.1.2, 32.3.17; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Fine-Second	quarter	oer	0C1E0F0119	"12:30:15.25Z"	X.691 32.1.2, 32.3.17; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Fine-Second	quarter	der	0E0C31323A33303A31352E32355A	"12:30:15.25Z"	X.691 32.1.2, 32.3.17; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Fine-Second	half	uper	63C7805040	"12:30:15.5+01"	X.691 32.1.2, 32.3.18; X.696 29.1.3, 29.3.8; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Fine-Second	half	aper	63C780000504	"12:30:15.5+01"	X.691 32.1.2, 32.3.18; X.696 29.1.3, 29.3.8; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Fine-Second	half	oer	0C1E0F0105003C	"12:30:15.5+01"	X.691 32.1.2, 32.3.18; X.696 29.1.3, 29.3.8; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Offset-Fine-Second	half	der	0E0D31323A33303A31352E352B3031	"12:30:15.5+01"	X.691 32.1.2, 32.3.18; X.696 29.1.3, 29.3.8; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Finest-Second	past-the-root	uper	63C7C0813880	"12:30:15.1250"	X.691 32.1.2, 32.3.16, 13.2.6; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Finest-Second	past-the-root	aper	63C7C00204E2	"12:30:15.1250"	X.691 32.1.2, 32.3.16, 13.2.6; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Finest-Second	past-the-root	oer	0C1E0F0204E2	"12:30:15.1250"	X.691 32.1.2, 32.3.16, 13.2.6; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Finest-Second	past-the-root	der	0E0D31323A33303A31352E31323530	"12:30:15.1250"	X.691 32.1.2, 32.3.16, 13.2.6; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Shipping-Minute	utc	uper	41586F78	"2026-07-04T15:30Z"	X.691 32.1.2, 32.4; X.696 29.1.5, 29.2.3, 29.3.3; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Shipping-Minute	utc	aper	400561BDE0	"2026-07-04T15:30Z"	X.691 32.1.2, 32.4; X.696 29.1.5, 29.2.3, 29.3.3; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Shipping-Minute	utc	oer	0207EA07040F1E	"2026-07-04T15:30Z"	X.691 32.1.2, 32.4; X.696 29.1.5, 29.2.3, 29.3.3; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Shipping-Minute	utc	der	0E11323032362D30372D30345431353A33305A	"2026-07-04T15:30Z"	X.691 32.1.2, 32.4; X.696 29.1.5, 29.2.3, 29.3.3; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Weighing-Instant	day-of-year	uper	41570C78F03210	"2026-185T12:30:15.25+02"	X.691 32.1.2, 32.4, 32.2.9, 32.3.18; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Weighing-Instant	day-of-year	aper	400500B863C780001908	"2026-185T12:30:15.25+02"	X.691 32.1.2, 32.4, 32.2.9, 32.3.18; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Weighing-Instant	day-of-year	oer	17323032362D3138355431323A33303A31352E32352B3032	"2026-185T12:30:15.25+02"	X.691 32.1.2, 32.4, 32.2.9, 32.3.18; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Weighing-Instant	day-of-year	der	0E17323032362D3138355431323A33303A31352E32352B3032	"2026-185T12:30:15.25+02"	X.691 32.1.2, 32.4, 32.2.9, 32.3.18; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Picking-Shift	start-end	uper	300E78	"06:00/14:30"	X.691 32.1.2, 32.5.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Picking-Shift	start-end	aper	300E78	"06:00/14:30"	X.691 32.1.2, 32.5.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Picking-Shift	start-end	oer	0B30363A30302F31343A3330	"06:00/14:30"	X.691 32.1.2, 32.5.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Picking-Shift	start-end	der	0E0B30363A30302F31343A3330	"06:00/14:30"	X.691 32.1.2, 32.5.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Delivery-Window	start-end	uper	415866010561A5E0	"2026-07-04T06:00/2026-07-04T09:30"	X.691 32.1.2, 32.5.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Delivery-Window	start-end	aper	40056198040561A5E0	"2026-07-04T06:00/2026-07-04T09:30"	X.691 32.1.2, 32.5.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Delivery-Window	start-end	oer	21323032362D30372D30345430363A30302F323032362D30372D30345430393A3330	"2026-07-04T06:00/2026-07-04T09:30"	X.691 32.1.2, 32.5.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Delivery-Window	start-end	der	0E21323032362D30372D30345430363A30302F323032362D30372D30345430393A3330	"2026-07-04T06:00/2026-07-04T09:30"	X.691 32.1.2, 32.5.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	fraction	uper	09080050	"PT2.5H"	X.691 32.1.2, 32.6.1, 32.6.4, 32.6.5; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	fraction	aper	0908000005	"PT2.5H"	X.691 32.1.2, 32.6.1, 32.6.4, 32.6.5; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	fraction	oer	09010201010105	"PT2.5H"	X.691 32.1.2, 32.6.1, 32.6.4, 32.6.5; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	fraction	der	0E065054322E3548	"PT2.5H"	X.691 32.1.2, 32.6.1, 32.6.4, 32.6.5; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	past-the-root	uper	10809400	"P40D"	X.691 32.1.2, 32.6.1, 13.2.6; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	past-the-root	aper	10800128	"P40D"	X.691 32.1.2, 32.6.1, 13.2.6; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	past-the-root	oer	100128	"P40D"	X.691 32.1.2, 32.6.1, 13.2.6; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	past-the-root	der	0E0450343044	"P40D"	X.691 32.1.2, 32.6.1, 13.2.6; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	zero-least-significant	uper	180400	"P1DT0H"	X.691 32.1.2, 32.6.1, 32.6.3; X.696 29.1.4, 29.4.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	zero-least-significant	aper	180400	"P1DT0H"	X.691 32.1.2, 32.6.1, 32.6.3; X.696 29.1.4, 29.4.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	zero-least-significant	oer	1801010100	"P1DT0H"	X.691 32.1.2, 32.6.1, 32.6.3; X.696 29.1.4, 29.4.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	zero-least-significant	der	0E06503144543048	"P1DT0H"	X.691 32.1.2, 32.6.1, 32.6.3; X.696 29.1.4, 29.4.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Ripening-From	start-duration	uper	41540400C0	"2026-06-01/P3W"	X.691 32.1.2, 32.7.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Ripening-From	start-duration	aper	4005501003	"2026-06-01/P3W"	X.691 32.1.2, 32.7.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Ripening-From	start-duration	oer	0E323032362D30362D30312F503357	"2026-06-01/P3W"	X.691 32.1.2, 32.7.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Ripening-From	start-duration	der	0E0E323032362D30362D30312F503357	"2026-06-01/P3W"	X.691 32.1.2, 32.7.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Steeping-From	start-duration	uper	4001811E	"08:00/PT2H30M"	X.691 32.1.2, 32.7.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Steeping-From	start-duration	aper	4001811E	"08:00/PT2H30M"	X.691 32.1.2, 32.7.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Steeping-From	start-duration	oer	0D30383A30302F5054324833304D	"08:00/PT2H30M"	X.691 32.1.2, 32.7.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Steeping-From	start-duration	der	0E0D30383A30302F5054324833304D	"08:00/PT2H30M"	X.691 32.1.2, 32.7.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Cooling-From	start-duration	uper	415868000045A0	"2026-07-04T08:00:00Z/PT45M"	X.691 32.1.2, 32.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Cooling-From	start-duration	aper	400561A000011680	"2026-07-04T08:00:00Z/PT45M"	X.691 32.1.2, 32.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Cooling-From	start-duration	oer	1A323032362D30372D30345430383A30303A30305A2F505434354D	"2026-07-04T08:00:00Z/PT45M"	X.691 32.1.2, 32.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Cooling-From	start-duration	der	0E1A323032362D30372D30345430383A30303A30305A2F505434354D	"2026-07-04T08:00:00Z/PT45M"	X.691 32.1.2, 32.7.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Curing-Until	duration-end	uper	1029058700	"P10D/2026-09-15"	X.691 32.1.2, 32.7.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Curing-Until	duration-end	aper	1029058700	"P10D/2026-09-15"	X.691 32.1.2, 32.7.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Curing-Until	duration-end	oer	0F503130442F323032362D30392D3135	"P10D/2026-09-15"	X.691 32.1.2, 32.7.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Curing-Until	duration-end	der	0E0F503130442F323032362D30392D3135	"P10D/2026-09-15"	X.691 32.1.2, 32.7.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Proving-Until	duration-end	uper	08064000	"PT1H/18:00"	X.691 32.1.2, 32.7.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Proving-Until	duration-end	aper	08064000	"PT1H/18:00"	X.691 32.1.2, 32.7.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Proving-Until	duration-end	oer	0A505431482F31383A3030	"PT1H/18:00"	X.691 32.1.2, 32.7.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Proving-Until	duration-end	der	0E0A505431482F31383A3030	"PT1H/18:00"	X.691 32.1.2, 32.7.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Drying-Until	duration-end	uper	1804C415886000	"P1DT12H/2026-07-05T06:00"	X.691 32.1.2, 32.7.6; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Drying-Until	duration-end	aper	1804C405621800	"P1DT12H/2026-07-05T06:00"	X.691 32.1.2, 32.7.6; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Drying-Until	duration-end	oer	18503144543132482F323032362D30372D30355430363A3030	"P1DT12H/2026-07-05T06:00"	X.691 32.1.2, 32.7.6; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Drying-Until	duration-end	der	0E18503144543132482F323032362D30372D30355430363A3030	"P1DT12H/2026-07-05T06:00"	X.691 32.1.2, 32.7.6; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Season	three	uper	8081A0A40414BC	"R3/2026-03-01/2026-03-31"	X.691 32.1.2, 32.8.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Season	three	aper	80010340052020052F00	"R3/2026-03-01/2026-03-31"	X.691 32.1.2, 32.8.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Season	three	oer	1852332F323032362D30332D30312F323032362D30332D3331	"R3/2026-03-01/2026-03-31"	X.691 32.1.2, 32.8.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Season	three	der	0E1852332F323032362D30332D30312F323032362D30332D3331	"R3/2026-03-01/2026-03-31"	X.691 32.1.2, 32.8.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Hours	unlimited	uper	180380	"R/06:00/07:00"	X.691 32.1.2, 32.8.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Hours	unlimited	aper	180380	"R/06:00/07:00"	X.691 32.1.2, 32.8.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Hours	unlimited	oer	0D522F30363A30302F30373A3030	"R/06:00/07:00"	X.691 32.1.2, 32.8.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Market-Hours	unlimited	der	0E0D522F30363A30302F30373A3030	"R/06:00/07:00"	X.691 32.1.2, 32.8.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Stall-Booking	two	uper	808120AC330082B0CE00	"R2/2026-07-04T06:00/2026-07-04T07:00"	X.691 32.1.2, 32.8.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Stall-Booking	two	aper	800102400561980405619C00	"R2/2026-07-04T06:00/2026-07-04T07:00"	X.691 32.1.2, 32.8.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Stall-Booking	two	oer	2452322F323032362D30372D30345430363A30302F323032362D30372D30345430373A3030	"R2/2026-07-04T06:00/2026-07-04T07:00"	X.691 32.1.2, 32.8.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Stall-Booking	two	der	0E2452322F323032362D30372D30345430363A30302F323032362D30372D30345430373A3030	"R2/2026-07-04T06:00/2026-07-04T07:00"	X.691 32.1.2, 32.8.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Feeding-Cycle	twelve	uper	80862004	"R12/P1M"	X.691 32.1.2, 32.9.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Feeding-Cycle	twelve	aper	80010C4008	"R12/P1M"	X.691 32.1.2, 32.9.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Feeding-Cycle	twelve	oer	075231322F50314D	"R12/P1M"	X.691 32.1.2, 32.9.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Feeding-Cycle	twelve	der	0E075231322F50314D	"R12/P1M"	X.691 32.1.2, 32.9.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Thinning-Rounds	four	uper	808220A6020020	"R4/2026-04-01/P1W"	X.691 32.1.2, 32.10.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Thinning-Rounds	four	aper	8001044005301001	"R4/2026-04-01/P1W"	X.691 32.1.2, 32.10.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Thinning-Rounds	four	oer	1152342F323032362D30342D30312F503157	"R4/2026-04-01/P1W"	X.691 32.1.2, 32.10.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Thinning-Rounds	four	der	0E1152342F323032362D30342D30312F503157	"R4/2026-04-01/P1W"	X.691 32.1.2, 32.10.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Misting-Rounds	unlimited	uper	180041E0	"R/06:00/PT15M"	X.691 32.1.2, 32.10.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Misting-Rounds	unlimited	aper	180041E0	"R/06:00/PT15M"	X.691 32.1.2, 32.10.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Misting-Rounds	unlimited	oer	0D522F30363A30302F505431354D	"R/06:00/PT15M"	X.691 32.1.2, 32.10.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Misting-Rounds	unlimited	der	0E0D522F30363A30302F505431354D	"R/06:00/PT15M"	X.691 32.1.2, 32.10.2; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Cold-Store-Checks	ten	uper	808520AC33001040	"R10/2026-07-04T06:00Z/PT8H"	X.691 32.1.2, 32.10.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Cold-Store-Checks	ten	aper	80010A40056198008200	"R10/2026-07-04T06:00Z/PT8H"	X.691 32.1.2, 32.10.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Cold-Store-Checks	ten	oer	1A5231302F323032362D30372D30345430363A30305A2F50543848	"R10/2026-07-04T06:00Z/PT8H"	X.691 32.1.2, 32.10.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Cold-Store-Checks	ten	der	0E1A5231302F323032362D30372D30345430363A30305A2F50543848	"R10/2026-07-04T06:00Z/PT8H"	X.691 32.1.2, 32.10.3; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Restock-Rounds	two	uper	8081200505B000	"R2/P1M/2026-12-01"	X.691 32.1.2, 32.10.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Restock-Rounds	two	aper	800102400A05B000	"R2/P1M/2026-12-01"	X.691 32.1.2, 32.10.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Restock-Rounds	two	oer	1152322F50314D2F323032362D31322D3031	"R2/P1M/2026-12-01"	X.691 32.1.2, 32.10.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Restock-Rounds	two	der	0E1152322F50314D2F323032362D31322D3031	"R2/P1M/2026-12-01"	X.691 32.1.2, 32.10.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Bell-Rounds	unlimited	uper	021E6000	"R/PT30M/12:00"	X.691 32.1.2, 32.10.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Bell-Rounds	unlimited	aper	021E6000	"R/PT30M/12:00"	X.691 32.1.2, 32.10.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Bell-Rounds	unlimited	oer	0D522F505433304D2F31323A3030	"R/PT30M/12:00"	X.691 32.1.2, 32.10.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Bell-Rounds	unlimited	der	0E0D522F505433304D2F31323A3030	"R/PT30M/12:00"	X.691 32.1.2, 32.10.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Auction-Rounds	five	uper	8082880282B26400	"R5/P1D/2026-07-10T18:00"	X.691 32.1.2, 32.10.6; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Auction-Rounds	five	aper	80010510050564C800	"R5/P1D/2026-07-10T18:00"	X.691 32.1.2, 32.10.6; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Auction-Rounds	five	oer	1752352F5031442F323032362D30372D31305431383A3030	"R5/P1D/2026-07-10T18:00"	X.691 32.1.2, 32.10.6; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Auction-Rounds	five	der	0E1752352F5031442F323032362D30372D31305431383A3030	"R5/P1D/2026-07-10T18:00"	X.691 32.1.2, 32.10.6; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Any-Accuracy	minutes	uper	490780	"08:15Z"	X.691 32.1.2, 32.11.5, 32.3.5; X.696 29.1.3, 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Any-Accuracy	minutes	aper	490780	"08:15Z"	X.691 32.1.2, 32.11.5, 32.3.5; X.696 29.1.3, 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Any-Accuracy	minutes	oer	0630383A31355A	"08:15Z"	X.691 32.1.2, 32.11.5, 32.3.5; X.696 29.1.3, 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Any-Accuracy	minutes	der	0E0630383A31355A	"08:15Z"	X.691 32.1.2, 32.11.5, 32.3.5; X.696 29.1.3, 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Any-Accuracy	fraction	uper	78040107BC0140	"08:15:30.5Z"	X.691 32.11.5, 32.11.6, 32.3.17; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Any-Accuracy	fraction	aper	78010041EF000005	"08:15:30.5Z"	X.691 32.11.5, 32.11.6, 32.3.17; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Any-Accuracy	fraction	oer	0B30383A31353A33302E355A	"08:15:30.5Z"	X.691 32.11.5, 32.11.6, 32.3.17; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Utc-Any-Accuracy	fraction	der	0E0B30383A31353A33302E355A	"08:15:30.5Z"	X.691 32.11.5, 32.11.6, 32.3.17; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	date-time	uper	81905618EF7800	"2026-07-04T15:30:00Z"	X.691 32.11.5, 32.11.7, 32.11.8, 32.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	date-time	aper	819005618EF780	"2026-07-04T15:30:00Z"	X.691 32.11.5, 32.11.7, 32.11.8, 32.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	date-time	oer	14323032362D30372D30345431353A33303A30305A	"2026-07-04T15:30:00Z"	X.691 32.11.5, 32.11.7, 32.11.8, 32.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	date-time	der	0E14323032362D30372D30345431353A33303A30305A	"2026-07-04T15:30:00Z"	X.691 32.11.5, 32.11.7, 32.11.8, 32.4; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	date-time-fraction	uper	8190561C04060F780032	"2026-07-04T15:30:00.25Z"	X.691 32.11.5, 32.11.8, 32.11.9, 32.3.17; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	date-time-fraction	aper	81900561C0010183DE000019	"2026-07-04T15:30:00.25Z"	X.691 32.11.5, 32.11.8, 32.11.9, 32.3.17; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	date-time-fraction	oer	17323032362D30372D30345431353A33303A30302E32355A	"2026-07-04T15:30:00.25Z"	X.691 32.11.5, 32.11.8, 32.11.9, 32.3.17; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	date-time-fraction	der	0E17323032362D30372D30345431353A33303A30302E32355A	"2026-07-04T15:30:00.25Z"	X.691 32.11.5, 32.11.8, 32.11.9, 32.3.17; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	negative-year	uper	1C07509C	"-0044-03-15"	X.691 32.11.5, 32.2.8; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	negative-year	aper	1C01D42700	"-0044-03-15"	X.691 32.11.5, 32.2.8; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	negative-year	oer	0B2D303034342D30332D3135	"-0044-03-15"	X.691 32.11.5, 32.2.8; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	negative-year	der	0E0B2D303034342D30332D3135	"-0044-03-15"	X.691 32.11.5, 32.2.8; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	recurring	uper	BE0206C829010020	"R3/2026-03-01/P1M"	X.691 32.11.5, 32.11.7, 32.10.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	recurring	aper	BE01036405202004	"R3/2026-03-01/P1M"	X.691 32.11.5, 32.11.7, 32.10.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	recurring	oer	1152332F323032362D30332D30312F50314D	"R3/2026-03-01/P1M"	X.691 32.11.5, 32.11.7, 32.10.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	recurring	der	0E1152332F323032362D30332D30312F50314D	"R3/2026-03-01/P1M"	X.691 32.11.5, 32.11.7, 32.10.1; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	duration-end-time	uper	A410A06900	"PT20M/09:00"	X.691 32.11.5, 32.11.8, 32.7.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	duration-end-time	aper	A410A06900	"PT20M/09:00"	X.691 32.11.5, 32.11.8, 32.7.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	duration-end-time	oer	0B505432304D2F30393A3030	"PT20M/09:00"	X.691 32.11.5, 32.11.8, 32.7.5; X.696 29.1.6; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Any-Moment	duration-end-time	der	0E0B505432304D2F30393A3030	"PT20M/09:00"	X.691 32.11.5, 32.11.8, 32.7.5; X.696 29.1.6; X.690 8.26.1; X.697 40

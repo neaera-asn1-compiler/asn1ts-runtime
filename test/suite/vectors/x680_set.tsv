@@ -1,0 +1,92 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitSet	Picnic	required-and-optional	uper	92	{"sandwiches":4,"grapes":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSet	Picnic	required-and-optional	aper	92	{"sandwiches":4,"grapes":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSet	Picnic	required-and-optional	oer	8004FF	{"sandwiches":4,"grapes":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSet	Picnic	required-and-optional	der	31068001048101FF	{"sandwiches":4,"grapes":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSet	Picnic	default-given	uper	10	{"sandwiches":4,"blanket":"plaid"}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitSet	Picnic	default-given	aper	10	{"sandwiches":4,"blanket":"plaid"}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitSet	Picnic	default-given	oer	0004	{"sandwiches":4,"blanket":"plaid"}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitSet	Picnic	default-given	der	3103800104	{"sandwiches":4,"blanket":"plaid"}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitSet	Picnic	other-blanket	uper	5011DDBDBDB0	{"sandwiches":4,"blanket":"wool"}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSet	Picnic	other-blanket	aper	5004776F6F6C	{"sandwiches":4,"blanket":"wool"}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSet	Picnic	other-blanket	oer	400404776F6F6C	{"sandwiches":4,"blanket":"wool"}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSet	Picnic	other-blanket	der	31098001048204776F6F6C	{"sandwiches":4,"blanket":"wool"}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSet	Empty-Basket	empty	uper	00	{}	X.691 21, 11.1.3.1; X.696 18; X.690 8.11
+main	FruitSet	Empty-Basket	empty	aper	00	{}	X.691 21, 11.1.3.1; X.696 18; X.690 8.11
+main	FruitSet	Empty-Basket	empty	oer		{}	X.691 21, 11.1.3.1; X.696 18; X.690 8.11
+main	FruitSet	Empty-Basket	empty	der	3100	{}	X.691 21, 11.1.3.1; X.696 18; X.690 8.11
+main	FruitSetTags	Market-Day	universal-order	uper	00430214D85D1D5C99185E40	{"stalls":12,"name":"Saturday","raining":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Market-Day	universal-order	aper	00010C085361747572646179	{"stalls":12,"name":"Saturday","raining":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Market-Day	universal-order	oer	0000010C085361747572646179	{"stalls":12,"name":"Saturday","raining":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Market-Day	universal-order	der	311001010002010C0C085361747572646179	{"stalls":12,"name":"Saturday","raining":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Market-Day	with-null	uper	C0400000	{"stalls":0,"name":"","raining":true,"closed":null}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Market-Day	with-null	aper	C0010000	{"stalls":0,"name":"","raining":true,"closed":null}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Market-Day	with-null	oer	80FF010000	{"stalls":0,"name":"","raining":true,"closed":null}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Market-Day	with-null	der	310A0101FF02010005000C00	{"stalls":0,"name":"","raining":true,"closed":null}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Stall-Count	class-order	uper	4040C040804040	{"sold":1,"left":2,"spoiled":3,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Stall-Count	class-order	aper	40010301020101	{"sold":1,"left":2,"spoiled":3,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Stall-Count	class-order	oer	00FF010301020101	{"sold":1,"left":2,"spoiled":3,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Stall-Count	class-order	der	310C0101FF470103830102C10101	{"sold":1,"left":2,"spoiled":3,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Stall-Count	with-optional	uper	C040C0424040804040	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Stall-Count	with-optional	aper	C00103010901020101	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Stall-Count	with-optional	oer	80FF0103010901020101	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Stall-Count	with-optional	der	310F0101FF470103800109830102C10101	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+main	FruitSetTags	Sale	choice-after-item-in-der	uper	C040C11419585C80	{"item":"Pear","payment":{"cash":3},"receipt":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+main	FruitSetTags	Sale	choice-after-item-in-der	aper	C001030450656172	{"item":"Pear","payment":{"cash":3},"receipt":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+main	FruitSetTags	Sale	choice-after-item-in-der	oer	FF8501030450656172	{"item":"Pear","payment":{"cash":3},"receipt":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+main	FruitSetTags	Sale	choice-after-item-in-der	der	310C8101FF840450656172850103	{"item":"Pear","payment":{"cash":3},"receipt":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+main	FruitSetTags	Sale	choice-before-item	uper	00AB3103466967	{"item":"Fig","payment":{"card":"V1"},"receipt":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+main	FruitSetTags	Sale	choice-before-item	aper	0002563103466967	{"item":"Fig","payment":{"card":"V1"},"receipt":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+main	FruitSetTags	Sale	choice-before-item	oer	008202563103466967	{"item":"Fig","payment":{"card":"V1"},"receipt":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+main	FruitSetTags	Sale	choice-before-item	der	310C810100820256318403466967	{"item":"Fig","payment":{"card":"V1"},"receipt":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+main	FruitSetTags	Stall-Stock	root	uper	0080808100	{"apples":1,"pears":2}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.691 19.1; X.696 16.2
+main	FruitSetTags	Stall-Stock	root	aper	0001010102	{"apples":1,"pears":2}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.691 19.1; X.696 16.2
+main	FruitSetTags	Stall-Stock	root	oer	0001010102	{"apples":1,"pears":2}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.691 19.1; X.696 16.2
+main	FruitSetTags	Stall-Stock	root	der	3106800101810102	{"apples":1,"pears":2}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.691 19.1; X.696 16.2
+main	FruitSetTags	Stall-Stock	second-addition	uper	808080810140804140	{"apples":1,"pears":2,"figs":5}	X.691 21, 19.7 to 19.9, 11.9.3.4; X.696 16.4, 16.5; X.690 10.3
+main	FruitSetTags	Stall-Stock	second-addition	aper	80010101020280020105	{"apples":1,"pears":2,"figs":5}	X.691 21, 19.7 to 19.9, 11.9.3.4; X.696 16.4, 16.5; X.690 10.3
+main	FruitSetTags	Stall-Stock	second-addition	oer	8001010102020640020105	{"apples":1,"pears":2,"figs":5}	X.691 21, 19.7 to 19.9, 11.9.3.4; X.696 16.4, 16.5; X.690 10.3
+main	FruitSetTags	Stall-Stock	second-addition	der	3109800101810102830105	{"apples":1,"pears":2,"figs":5}	X.691 21, 19.7 to 19.9, 11.9.3.4; X.696 16.4, 16.5; X.690 10.3
+main	FruitSet	Picnic	sample-minimal	uper	00	{"sandwiches":0}	confirmed by independent implementations
+main	FruitSet	Picnic	sample-minimal	aper	00	{"sandwiches":0}	confirmed by independent implementations
+main	FruitSet	Picnic	sample-minimal	der	3103800100	{"sandwiches":0}	confirmed by independent implementations
+main	FruitSet	Picnic	sample-full	uper	EA10C2C4C6C8CACCCED0	{"sandwiches":10,"grapes":true,"blanket":"abcdefgh"}	confirmed by independent implementations
+main	FruitSet	Picnic	sample-full	aper	EA086162636465666768	{"sandwiches":10,"grapes":true,"blanket":"abcdefgh"}	confirmed by independent implementations
+main	FruitSet	Picnic	sample-full	oer	C00AFF086162636465666768	{"sandwiches":10,"grapes":true,"blanket":"abcdefgh"}	confirmed by independent implementations
+main	FruitSet	Picnic	sample-full	der	311080010A8101FF82086162636465666768	{"sandwiches":10,"grapes":true,"blanket":"abcdefgh"}	confirmed by independent implementations
+main	FruitSetTags	Market-Day	sample-minimal	uper	00400000	{"stalls":0,"name":"","raining":false}	confirmed by independent implementations
+main	FruitSetTags	Market-Day	sample-minimal	aper	00010000	{"stalls":0,"name":"","raining":false}	confirmed by independent implementations
+main	FruitSetTags	Market-Day	sample-minimal	oer	0000010000	{"stalls":0,"name":"","raining":false}	confirmed by independent implementations
+main	FruitSetTags	Market-Day	sample-minimal	der	31080101000201000C00	{"stalls":0,"name":"","raining":false}	confirmed by independent implementations
+main	FruitSetTags	Market-Day	sample-full	uper	C04A82185898D9195999DA00	{"stalls":42,"name":"abcdefgh","raining":true,"closed":null}	confirmed by independent implementations
+main	FruitSetTags	Market-Day	sample-full	aper	C0012A086162636465666768	{"stalls":42,"name":"abcdefgh","raining":true,"closed":null}	confirmed by independent implementations
+main	FruitSetTags	Market-Day	sample-full	oer	80FF012A086162636465666768	{"stalls":42,"name":"abcdefgh","raining":true,"closed":null}	confirmed by independent implementations
+main	FruitSetTags	Market-Day	sample-full	der	31120101FF02012A05000C086162636465666768	{"stalls":42,"name":"abcdefgh","raining":true,"closed":null}	confirmed by independent implementations
+main	FruitSetTags	Stall-Count	sample-minimal	uper	00400040004000	{"sold":0,"left":0,"spoiled":0,"open":false}	confirmed by independent implementations
+main	FruitSetTags	Stall-Count	sample-minimal	aper	00010001000100	{"sold":0,"left":0,"spoiled":0,"open":false}	confirmed by independent implementations
+main	FruitSetTags	Stall-Count	sample-minimal	oer	0000010001000100	{"sold":0,"left":0,"spoiled":0,"open":false}	confirmed by independent implementations
+main	FruitSetTags	Stall-Count	sample-minimal	der	310C010100470100830100C10100	{"sold":0,"left":0,"spoiled":0,"open":false}	confirmed by independent implementations
+main	FruitSetTags	Stall-Count	sample-full	uper	C04A804A804A804A80	{"sold":42,"left":42,"spoiled":42,"given":42,"open":true}	confirmed by independent implementations
+main	FruitSetTags	Stall-Count	sample-full	aper	C0012A012A012A012A	{"sold":42,"left":42,"spoiled":42,"given":42,"open":true}	confirmed by independent implementations
+main	FruitSetTags	Stall-Count	sample-full	oer	80FF012A012A012A012A	{"sold":42,"left":42,"spoiled":42,"given":42,"open":true}	confirmed by independent implementations
+main	FruitSetTags	Stall-Count	sample-full	der	310F0101FF47012A80012A83012AC1012A	{"sold":42,"left":42,"spoiled":42,"given":42,"open":true}	confirmed by independent implementations
+main	FruitSetTags	Payment	sample-minimal	oer	850100	{"cash":0}	confirmed by independent implementations
+main	FruitSetTags	Payment	sample-minimal	der	850100	{"cash":0}	confirmed by independent implementations
+main	FruitSetTags	Payment	sample-full	oer	85012A	{"cash":42}	confirmed by independent implementations
+main	FruitSetTags	Payment	sample-full	der	85012A	{"cash":42}	confirmed by independent implementations
+main	FruitSetTags	Sale	sample-minimal	oer	0085010000	{"item":"","payment":{"cash":0},"receipt":false}	confirmed by independent implementations
+main	FruitSetTags	Sale	sample-minimal	der	31088101008400850100	{"item":"","payment":{"cash":0},"receipt":false}	confirmed by independent implementations
+main	FruitSetTags	Sale	sample-full	oer	FF85012A086162636465666768	{"item":"abcdefgh","payment":{"cash":42},"receipt":true}	confirmed by independent implementations
+main	FruitSetTags	Sale	sample-full	der	31108101FF8408616263646566676885012A	{"item":"abcdefgh","payment":{"cash":42},"receipt":true}	confirmed by independent implementations
+main	FruitSetTags	Stall-Stock	sample-minimal	uper	0080008000	{"apples":0,"pears":0}	confirmed by independent implementations
+main	FruitSetTags	Stall-Stock	sample-minimal	aper	0001000100	{"apples":0,"pears":0}	confirmed by independent implementations
+main	FruitSetTags	Stall-Stock	sample-minimal	oer	0001000100	{"apples":0,"pears":0}	confirmed by independent implementations
+main	FruitSetTags	Stall-Stock	sample-minimal	der	3106800100810100	{"apples":0,"pears":0}	confirmed by independent implementations
+main	FruitSetTags	Stall-Stock	sample-full	uper	8095009501C0804A80804A80	{"apples":42,"pears":42,"plums":42,"figs":42}	confirmed by independent implementations
+main	FruitSetTags	Stall-Stock	sample-full	aper	80012A012A038002012A02012A	{"apples":42,"pears":42,"plums":42,"figs":42}	confirmed by independent implementations
+main	FruitSetTags	Stall-Stock	sample-full	oer	80012A012A0206C002012A02012A	{"apples":42,"pears":42,"plums":42,"figs":42}	confirmed by independent implementations
+main	FruitSetTags	Stall-Stock	sample-full	der	310C80012A81012A82012A83012A	{"apples":42,"pears":42,"plums":42,"figs":42}	confirmed by independent implementations
+decode-only	FruitSetTags	Market-Day	definition-order	ber	311002010C0C085361747572646179010100	{"stalls":12,"name":"Saturday","raining":false}	X.690 8.11.2, 8.3, 8.23, 8.2
+decode-only	FruitSet	Picnic	grapes-first	ber	31068101FF800104	{"sandwiches":4,"grapes":true}	X.690 8.11.2, 8.14, 8.3, 8.2
+reject	FruitSet	Picnic	no-sandwiches	ber	31038101FF		X.690 8.11.2
+reject	FruitSet	Picnic	sandwiches-twice	ber	3106800104800105		X.690 8.11.2

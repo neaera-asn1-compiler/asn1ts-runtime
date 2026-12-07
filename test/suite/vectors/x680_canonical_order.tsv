@@ -1,0 +1,59 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitCanonicalOrder	Stall-Phone	space-between	uper	034200	"1 3"	X.680 43.5, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Stall-Phone	space-between	aper	032040	"1 3"	X.680 43.5, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Stall-Phone	space-between	oer	03312033	"1 3"	X.680 43.5, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Stall-Phone	space-between	der	1203312033	"1 3"	X.680 43.5, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Stall-Phone	ends	uper	0214	" 4"	X.680 43.5, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Stall-Phone	ends	aper	0205	" 4"	X.680 43.5, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Stall-Phone	ends	oer	022034	" 4"	X.680 43.5, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Stall-Phone	ends	der	12022034	" 4"	X.680 43.5, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tray-Marks	no-asterisk	uper	032D00	"(+)"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tray-Marks	no-asterisk	aper	031320	"(+)"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tray-Marks	no-asterisk	oer	03282B29	"(+)"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tray-Marks	no-asterisk	der	1303282B29	"(+)"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tray-Marks	ends	uper	021C	"'/"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tray-Marks	ends	aper	0207	"'/"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tray-Marks	ends	oer	02272F	"'/"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tray-Marks	ends	der	1302272F	"'/"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Grade-Marks	gaps	uper	030A00	"9=A"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Grade-Marks	gaps	aper	030240	"9=A"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Grade-Marks	gaps	oer	03393D41	"9=A"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Grade-Marks	gaps	der	1303393D41	"9=A"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Grade-Marks	question-mark	uper	036680	"?:B"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Grade-Marks	question-mark	aper	033150	"?:B"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Grade-Marks	question-mark	oer	033F3A42	"?:B"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Grade-Marks	question-mark	der	13033F3A42	"?:B"	X.680 43.6, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Bracket-Marks	braces	uper	036280	"{x}"	X.680 43.7, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Bracket-Marks	braces	aper	033050	"{x}"	X.680 43.7, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Bracket-Marks	braces	oer	037B787D	"{x}"	X.680 43.7, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Bracket-Marks	braces	der	1A037B787D	"{x}"	X.680 43.7, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tail-Codes	delete	uper	0360	"~\u007f}"	X.680 43.4, 43.8, 41.8, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tail-Codes	delete	aper	0360	"~\u007f}"	X.680 43.4, 43.8, 41.8, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tail-Codes	delete	oer	037E7F7D	"~\u007f}"	X.680 43.4, 43.8, 41.8, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Tail-Codes	delete	der	16037E7F7D	"~\u007f}"	X.680 43.4, 43.8, 41.8, 51.7; X.691 30.5.2, 30.5.4 b, 30.5.7; X.696 27; X.690 8.23, 10.2
+main	FruitCanonicalOrder	Stall-Phone	sample-minimal	der	1200	""	confirmed by independent implementations
+main	FruitCanonicalOrder	Stall-Phone	sample-full	der	12083031323334303132	"01234012"	confirmed by independent implementations
+main	FruitCanonicalOrder	Tray-Marks	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCanonicalOrder	Tray-Marks	sample-minimal	der	1300	""	confirmed by independent implementations
+main	FruitCanonicalOrder	Tray-Marks	sample-full	oer	082728292B2C2D2E2F	"'()+,-./"	confirmed by independent implementations
+main	FruitCanonicalOrder	Tray-Marks	sample-full	der	13082728292B2C2D2E2F	"'()+,-./"	confirmed by independent implementations
+main	FruitCanonicalOrder	Grade-Marks	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCanonicalOrder	Grade-Marks	sample-minimal	der	1300	""	confirmed by independent implementations
+main	FruitCanonicalOrder	Grade-Marks	sample-full	oer	083941423941423941	"9AB9AB9A"	confirmed by independent implementations
+main	FruitCanonicalOrder	Grade-Marks	sample-full	der	13083941423941423941	"9AB9AB9A"	confirmed by independent implementations
+main	FruitCanonicalOrder	Bracket-Marks	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCanonicalOrder	Bracket-Marks	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCanonicalOrder	Bracket-Marks	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCanonicalOrder	Bracket-Marks	sample-minimal	der	1A00	""	confirmed by independent implementations
+main	FruitCanonicalOrder	Bracket-Marks	sample-full	uper	08050281	"xyzxyzxy"	confirmed by independent implementations
+main	FruitCanonicalOrder	Bracket-Marks	sample-full	aper	0801201201	"xyzxyzxy"	confirmed by independent implementations
+main	FruitCanonicalOrder	Bracket-Marks	sample-full	oer	0878797A78797A7879	"xyzxyzxy"	confirmed by independent implementations
+main	FruitCanonicalOrder	Bracket-Marks	sample-full	der	1A0878797A78797A7879	"xyzxyzxy"	confirmed by independent implementations
+reject	FruitCanonicalOrder	Tray-Marks	asterisk-outside	uper	-	"(*)"	X.680 51.7, 43.6
+reject	FruitCanonicalOrder	Tray-Marks	asterisk-outside	aper	-	"(*)"	X.680 51.7, 43.6
+reject	FruitCanonicalOrder	Tray-Marks	asterisk-outside	oer	-	"(*)"	X.680 51.7, 43.6
+reject	FruitCanonicalOrder	Tray-Marks	asterisk-outside	der	-	"(*)"	X.680 51.7, 43.6
+reject	FruitCanonicalOrder	Bracket-Marks	before-range	uper	-	"{w}"	X.680 51.7, 43.7
+reject	FruitCanonicalOrder	Bracket-Marks	before-range	aper	-	"{w}"	X.680 51.7, 43.7
+reject	FruitCanonicalOrder	Bracket-Marks	before-range	oer	-	"{w}"	X.680 51.7, 43.7
+reject	FruitCanonicalOrder	Bracket-Marks	before-range	der	-	"{w}"	X.680 51.7, 43.7

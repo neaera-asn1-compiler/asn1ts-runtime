@@ -1,0 +1,196 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitLists	Weights	five	uper	0501030101010401010105	[3,1,4,1,5]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Weights	five	aper	0501030101010401010105	[3,1,4,1,5]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Weights	five	oer	010501030101010401010105	[3,1,4,1,5]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Weights	five	der	300F020103020101020104020101020105	[3,1,4,1,5]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Weights	empty	uper	00	[]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Weights	empty	aper	00	[]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Weights	empty	oer	0100	[]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Weights	empty	der	3000	[]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Labels	sorted-in-canonical	uper	02036669670470656172	["pear","fig"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+main	FruitLists	Labels	sorted-in-canonical	aper	02036669670470656172	["pear","fig"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+main	FruitLists	Labels	sorted-in-canonical	oer	0102036669670470656172	["pear","fig"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+main	FruitLists	Labels	sorted-in-canonical	der	310B0C036669670C0470656172	["pear","fig"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+main	FruitLists	Small-Basket	two	uper	40E3	[1,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Small-Basket	two	aper	40E3	[1,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Small-Basket	two	oer	01020163	[1,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Small-Basket	two	der	3006020101020163	[1,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Small-Basket-Too	upper-bound	uper	F1E3C78C	[99,99,99,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Small-Basket-Too	upper-bound	aper	F1E3C78C	[99,99,99,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Small-Basket-Too	upper-bound	oer	010463636363	[99,99,99,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Small-Basket-Too	upper-bound	der	300C020163020163020163020163	[99,99,99,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Small-Bag	sorted-in-canonical	uper	90	[true,false]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.691 20.5
+main	FruitLists	Small-Bag	sorted-in-canonical	aper	90	[true,false]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.691 20.5
+main	FruitLists	Small-Bag	sorted-in-canonical	oer	010200FF	[true,false]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.691 20.5
+main	FruitLists	Small-Bag	sorted-in-canonical	der	31060101000101FF	[true,false]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.691 20.5
+main	FruitLists	Ripe-Scores	element-constraint	uper	0280	[5,1]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 13.2.2
+main	FruitLists	Ripe-Scores	element-constraint	aper	0280	[5,1]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 13.2.2
+main	FruitLists	Ripe-Scores	element-constraint	oer	01020501	[5,1]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 13.2.2
+main	FruitLists	Ripe-Scores	element-constraint	der	3006020105020101	[5,1]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 13.2.2
+main	FruitLists	Dozen	fixed-size	uper	FFF0	[true,true,true,true,true,true,true,true,true,true,true,true]	X.691 20.5; X.696 17.2; X.690 8.10
+main	FruitLists	Dozen	fixed-size	aper	FFF0	[true,true,true,true,true,true,true,true,true,true,true,true]	X.691 20.5; X.696 17.2; X.690 8.10
+main	FruitLists	Dozen	fixed-size	oer	010CFFFFFFFFFFFFFFFFFFFFFFFF	[true,true,true,true,true,true,true,true,true,true,true,true]	X.691 20.5; X.696 17.2; X.690 8.10
+main	FruitLists	Dozen	fixed-size	der	30240101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF	[true,true,true,true,true,true,true,true,true,true,true,true]	X.691 20.5; X.696 17.2; X.690 8.10
+main	FruitLists	No-Fruit	empty	uper	00	[]	X.691 20.5, 11.9.3.3, 11.1.3.1; X.696 17; X.690 8.10
+main	FruitLists	No-Fruit	empty	aper	00	[]	X.691 20.5, 11.9.3.3, 11.1.3.1; X.696 17; X.690 8.10
+main	FruitLists	No-Fruit	empty	oer	0100	[]	X.691 20.5, 11.9.3.3, 11.1.3.1; X.696 17; X.690 8.10
+main	FruitLists	No-Fruit	empty	der	3000	[]	X.691 20.5, 11.9.3.3, 11.1.3.1; X.696 17; X.690 8.10
+main	FruitLists	Flexible-Tray	in-root	uper	2123	[1,2,3]	X.691 20.4, 20.5; X.696 8.2.1 c, 17; X.690 8.10
+main	FruitLists	Flexible-Tray	in-root	aper	2123	[1,2,3]	X.691 20.4, 20.5; X.696 8.2.1 c, 17; X.690 8.10
+main	FruitLists	Flexible-Tray	in-root	oer	0103010203	[1,2,3]	X.691 20.4, 20.5; X.696 8.2.1 c, 17; X.690 8.10
+main	FruitLists	Flexible-Tray	in-root	der	3009020101020102020103	[1,2,3]	X.691 20.4, 20.5; X.696 8.2.1 c, 17; X.690 8.10
+main	FruitLists	Flexible-Tray	outside-root	uper	838091A2B0	[0,1,2,3,4,5,6]	X.691 20.4, 20.6, 11.9.3.5; X.696 8.2.1 c, 17; X.690 8.10
+main	FruitLists	Flexible-Tray	outside-root	aper	800701234560	[0,1,2,3,4,5,6]	X.691 20.4, 20.6, 11.9.3.5; X.696 8.2.1 c, 17; X.690 8.10
+main	FruitLists	Flexible-Tray	outside-root	oer	010700010203040506	[0,1,2,3,4,5,6]	X.691 20.4, 20.6, 11.9.3.5; X.696 8.2.1 c, 17; X.690 8.10
+main	FruitLists	Flexible-Tray	outside-root	der	3015020100020101020102020103020104020105020106	[0,1,2,3,4,5,6]	X.691 20.4, 20.6, 11.9.3.5; X.696 8.2.1 c, 17; X.690 8.10
+main	FruitLists	At-Least-Two	lower-bound	uper	0201010102	[1,2]	X.691 20.6, 11.9.4.2; X.696 17; X.690 8.10
+main	FruitLists	At-Least-Two	lower-bound	aper	0201010102	[1,2]	X.691 20.6, 11.9.4.2; X.696 17; X.690 8.10
+main	FruitLists	At-Least-Two	lower-bound	oer	010201010102	[1,2]	X.691 20.6, 11.9.4.2; X.696 17; X.690 8.10
+main	FruitLists	At-Least-Two	lower-bound	der	3006020101020102	[1,2]	X.691 20.6, 11.9.4.2; X.696 17; X.690 8.10
+main	FruitLists	Orchard-Rows	three	uper	03010101020103	[1,2,3]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 26.1
+main	FruitLists	Orchard-Rows	three	aper	03010101020103	[1,2,3]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 26.1
+main	FruitLists	Orchard-Rows	three	oer	0103010101020103	[1,2,3]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 26.1
+main	FruitLists	Orchard-Rows	three	der	3009020101020102020103	[1,2,3]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 26.1
+main	FruitLists	Fruit-Names	one	uper	01067175696E6365	["quince"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.680 28.1
+main	FruitLists	Fruit-Names	one	aper	01067175696E6365	["quince"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.680 28.1
+main	FruitLists	Fruit-Names	one	oer	0101067175696E6365	["quince"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.680 28.1
+main	FruitLists	Fruit-Names	one	der	31080C067175696E6365	["quince"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.680 28.1
+main	FruitLists	Crate-Grid	with-empty-row	uper	030212000130	[[1,2],[],[3]]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Crate-Grid	with-empty-row	aper	030212000130	[[1,2],[],[3]]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Crate-Grid	with-empty-row	oer	0103010201020100010103	[[1,2],[],[3]]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Crate-Grid	with-empty-row	der	300F300602010102010230003003020103	[[1,2],[],[3]]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+main	FruitLists	Mixed-Bag	both-alternatives	uper	020081E0	[{"apple":3},{"pear":true}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 23
+main	FruitLists	Mixed-Bag	both-alternatives	aper	02000103C0	[{"apple":3},{"pear":true}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 23
+main	FruitLists	Mixed-Bag	both-alternatives	oer	010280010381FF	[{"apple":3},{"pear":true}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 23
+main	FruitLists	Mixed-Bag	both-alternatives	der	30068001038101FF	[{"apple":3},{"pear":true}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 23
+main	FruitLists	Price-List	two-octet-range	uper	01034669679C40	[{"item":"Fig","cents":10000}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 11.5.7.3; X.696 10.3 b
+main	FruitLists	Price-List	two-octet-range	aper	01034669672710	[{"item":"Fig","cents":10000}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 11.5.7.3; X.696 10.3 b
+main	FruitLists	Price-List	two-octet-range	oer	0101034669672710	[{"item":"Fig","cents":10000}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 11.5.7.3; X.696 10.3 b
+main	FruitLists	Price-List	two-octet-range	der	300B3009800346696781022710	[{"item":"Fig","cents":10000}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 11.5.7.3; X.696 10.3 b
+main	FruitLists	Non-Negative-Weights	inner-constraint	uper	02010002012C	[0,300]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 51.8; X.696 8.2.2
+main	FruitLists	Non-Negative-Weights	inner-constraint	aper	02010002012C	[0,300]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 51.8; X.696 8.2.2
+main	FruitLists	Non-Negative-Weights	inner-constraint	oer	0102010002012C	[0,300]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 51.8; X.696 8.2.2
+main	FruitLists	Non-Negative-Weights	inner-constraint	der	30070201000202012C	[0,300]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 51.8; X.696 8.2.2
+main	FruitLists	Seed-Codes	sorted-in-canonical	uper	04000101020201020302	["0302","01","0201",""]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+main	FruitLists	Seed-Codes	sorted-in-canonical	aper	04000101020201020302	["0302","01","0201",""]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+main	FruitLists	Seed-Codes	sorted-in-canonical	oer	0104000101020201020302	["0302","01","0201",""]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+main	FruitLists	Seed-Codes	sorted-in-canonical	der	310D04000401010402020104020302	["0302","01","0201",""]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+main	FruitLists	Packing-Slip	empty	uper	00	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitLists	Packing-Slip	empty	aper	00	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitLists	Packing-Slip	empty	oer	00	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitLists	Packing-Slip	empty	der	3000	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitLists	Packing-Slip	tray-only	uper	20A0	{"tray":[5]}	X.691 19, 20.4; X.696 16, 17; X.690 8.9
+main	FruitLists	Packing-Slip	tray-only	aper	20A0	{"tray":[5]}	X.691 19, 20.4; X.696 16, 17; X.690 8.9
+main	FruitLists	Packing-Slip	tray-only	oer	20010105	{"tray":[5]}	X.691 19, 20.4; X.696 16, 17; X.690 8.9
+main	FruitLists	Packing-Slip	tray-only	der	3005A203020105	{"tray":[5]}	X.691 19, 20.4; X.696 16, 17; X.690 8.9
+main	FruitLists	Weights	sample-full	uper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Weights	sample-full	aper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Weights	sample-full	oer	0103012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Weights	sample-full	der	300902012A02012A02012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Labels	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Labels	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitLists	Labels	sample-minimal	der	3100	[]	confirmed by independent implementations
+main	FruitLists	Labels	sample-full	uper	03086162636465666768086162636465666768086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+main	FruitLists	Labels	sample-full	aper	03086162636465666768086162636465666768086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+main	FruitLists	Labels	sample-full	der	311E0C0861626364656667680C0861626364656667680C086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+main	FruitLists	Small-Basket	sample-minimal	uper	0000	[0]	confirmed by independent implementations
+main	FruitLists	Small-Basket	sample-minimal	aper	0000	[0]	confirmed by independent implementations
+main	FruitLists	Small-Basket	sample-minimal	oer	010100	[0]	confirmed by independent implementations
+main	FruitLists	Small-Basket	sample-minimal	der	3003020100	[0]	confirmed by independent implementations
+main	FruitLists	Small-Basket	sample-full	uper	B1E3C6	[99,99,99]	confirmed by independent implementations
+main	FruitLists	Small-Basket	sample-full	aper	B1E3C6	[99,99,99]	confirmed by independent implementations
+main	FruitLists	Small-Basket	sample-full	oer	0103636363	[99,99,99]	confirmed by independent implementations
+main	FruitLists	Small-Basket	sample-full	der	3009020163020163020163	[99,99,99]	confirmed by independent implementations
+main	FruitLists	Small-Basket-Too	sample-minimal	uper	0000	[0]	confirmed by independent implementations
+main	FruitLists	Small-Basket-Too	sample-minimal	aper	0000	[0]	confirmed by independent implementations
+main	FruitLists	Small-Basket-Too	sample-minimal	oer	010100	[0]	confirmed by independent implementations
+main	FruitLists	Small-Basket-Too	sample-minimal	der	3003020100	[0]	confirmed by independent implementations
+main	FruitLists	Small-Basket-Too	sample-full	uper	B1E3C6	[99,99,99]	confirmed by independent implementations
+main	FruitLists	Small-Basket-Too	sample-full	aper	B1E3C6	[99,99,99]	confirmed by independent implementations
+main	FruitLists	Small-Basket-Too	sample-full	oer	0103636363	[99,99,99]	confirmed by independent implementations
+main	FruitLists	Small-Basket-Too	sample-full	der	3009020163020163020163	[99,99,99]	confirmed by independent implementations
+main	FruitLists	Small-Bag	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Small-Bag	sample-minimal	der	3100	[]	confirmed by independent implementations
+main	FruitLists	Small-Bag	sample-full	uper	F8	[true,true,true]	confirmed by independent implementations
+main	FruitLists	Small-Bag	sample-full	der	31090101FF0101FF0101FF	[true,true,true]	confirmed by independent implementations
+main	FruitLists	Ripe-Scores	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Ripe-Scores	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitLists	Ripe-Scores	sample-minimal	oer	0100	[]	confirmed by independent implementations
+main	FruitLists	Ripe-Scores	sample-minimal	der	3000	[]	confirmed by independent implementations
+main	FruitLists	Ripe-Scores	sample-full	uper	039200	[5,5,5]	confirmed by independent implementations
+main	FruitLists	Ripe-Scores	sample-full	aper	039200	[5,5,5]	confirmed by independent implementations
+main	FruitLists	Ripe-Scores	sample-full	oer	0103050505	[5,5,5]	confirmed by independent implementations
+main	FruitLists	Ripe-Scores	sample-full	der	3009020105020105020105	[5,5,5]	confirmed by independent implementations
+main	FruitLists	Dozen	sample-minimal	uper	0000	[false,false,false,false,false,false,false,false,false,false,false,false]	confirmed by independent implementations
+main	FruitLists	Dozen	sample-minimal	aper	0000	[false,false,false,false,false,false,false,false,false,false,false,false]	confirmed by independent implementations
+main	FruitLists	Dozen	sample-minimal	oer	010C000000000000000000000000	[false,false,false,false,false,false,false,false,false,false,false,false]	confirmed by independent implementations
+main	FruitLists	Dozen	sample-minimal	der	3024010100010100010100010100010100010100010100010100010100010100010100010100	[false,false,false,false,false,false,false,false,false,false,false,false]	confirmed by independent implementations
+main	FruitLists	Flexible-Tray	sample-minimal	uper	00	[0]	confirmed by independent implementations
+main	FruitLists	Flexible-Tray	sample-minimal	aper	00	[0]	confirmed by independent implementations
+main	FruitLists	Flexible-Tray	sample-minimal	oer	010100	[0]	confirmed by independent implementations
+main	FruitLists	Flexible-Tray	sample-minimal	der	3003020100	[0]	confirmed by independent implementations
+main	FruitLists	Flexible-Tray	sample-full	uper	2999	[9,9,9]	confirmed by independent implementations
+main	FruitLists	Flexible-Tray	sample-full	aper	2999	[9,9,9]	confirmed by independent implementations
+main	FruitLists	Flexible-Tray	sample-full	oer	0103090909	[9,9,9]	confirmed by independent implementations
+main	FruitLists	Flexible-Tray	sample-full	der	3009020109020109020109	[9,9,9]	confirmed by independent implementations
+main	FruitLists	At-Least-Two	sample-minimal	uper	0201000100	[0,0]	confirmed by independent implementations
+main	FruitLists	At-Least-Two	sample-minimal	aper	0201000100	[0,0]	confirmed by independent implementations
+main	FruitLists	At-Least-Two	sample-minimal	oer	010201000100	[0,0]	confirmed by independent implementations
+main	FruitLists	At-Least-Two	sample-minimal	der	3006020100020100	[0,0]	confirmed by independent implementations
+main	FruitLists	At-Least-Two	sample-full	uper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	At-Least-Two	sample-full	aper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	At-Least-Two	sample-full	oer	0103012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	At-Least-Two	sample-full	der	300902012A02012A02012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Orchard-Rows	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Orchard-Rows	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitLists	Orchard-Rows	sample-minimal	oer	0100	[]	confirmed by independent implementations
+main	FruitLists	Orchard-Rows	sample-minimal	der	3000	[]	confirmed by independent implementations
+main	FruitLists	Orchard-Rows	sample-full	uper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Orchard-Rows	sample-full	aper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Orchard-Rows	sample-full	oer	0103012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Orchard-Rows	sample-full	der	300902012A02012A02012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Fruit-Names	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Fruit-Names	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitLists	Fruit-Names	sample-minimal	der	3100	[]	confirmed by independent implementations
+main	FruitLists	Fruit-Names	sample-full	uper	03086162636465666768086162636465666768086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+main	FruitLists	Fruit-Names	sample-full	aper	03086162636465666768086162636465666768086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+main	FruitLists	Fruit-Names	sample-full	der	311E0C0861626364656667680C0861626364656667680C086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+main	FruitLists	Crate-Grid	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Crate-Grid	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitLists	Crate-Grid	sample-minimal	oer	0100	[]	confirmed by independent implementations
+main	FruitLists	Crate-Grid	sample-minimal	der	3000	[]	confirmed by independent implementations
+main	FruitLists	Crate-Grid	sample-full	uper	030399903999039990	[[9,9,9],[9,9,9],[9,9,9]]	confirmed by independent implementations
+main	FruitLists	Crate-Grid	sample-full	aper	03039990039990039990	[[9,9,9],[9,9,9],[9,9,9]]	confirmed by independent implementations
+main	FruitLists	Crate-Grid	sample-full	oer	0103010309090901030909090103090909	[[9,9,9],[9,9,9],[9,9,9]]	confirmed by independent implementations
+main	FruitLists	Crate-Grid	sample-full	der	3021300902010902010902010930090201090201090201093009020109020109020109	[[9,9,9],[9,9,9],[9,9,9]]	confirmed by independent implementations
+main	FruitLists	Mixed-Bag	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Mixed-Bag	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitLists	Mixed-Bag	sample-minimal	oer	0100	[]	confirmed by independent implementations
+main	FruitLists	Mixed-Bag	sample-minimal	der	3000	[]	confirmed by independent implementations
+main	FruitLists	Mixed-Bag	sample-full	uper	030095004A802540	[{"apple":42},{"apple":42},{"apple":42}]	confirmed by independent implementations
+main	FruitLists	Mixed-Bag	sample-full	aper	0300012A00012A00012A	[{"apple":42},{"apple":42},{"apple":42}]	confirmed by independent implementations
+main	FruitLists	Mixed-Bag	sample-full	oer	010380012A80012A80012A	[{"apple":42},{"apple":42},{"apple":42}]	confirmed by independent implementations
+main	FruitLists	Mixed-Bag	sample-full	der	300980012A80012A80012A	[{"apple":42},{"apple":42},{"apple":42}]	confirmed by independent implementations
+main	FruitLists	Price-List	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Price-List	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitLists	Price-List	sample-minimal	oer	0100	[]	confirmed by independent implementations
+main	FruitLists	Price-List	sample-minimal	der	3000	[]	confirmed by independent implementations
+main	FruitLists	Price-List	sample-full	uper	030861626364656667689C402185898D9195999DA27100861626364656667689C400	[{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000}]	confirmed by independent implementations
+main	FruitLists	Price-List	sample-full	aper	03086162636465666768271008616263646566676827100861626364656667682710	[{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000}]	confirmed by independent implementations
+main	FruitLists	Price-List	sample-full	oer	0103086162636465666768271008616263646566676827100861626364656667682710	[{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000}]	confirmed by independent implementations
+main	FruitLists	Price-List	sample-full	der	3030300E8008616263646566676881022710300E8008616263646566676881022710300E8008616263646566676881022710	[{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000}]	confirmed by independent implementations
+main	FruitLists	Non-Negative-Weights	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Non-Negative-Weights	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitLists	Non-Negative-Weights	sample-minimal	oer	0100	[]	confirmed by independent implementations
+main	FruitLists	Non-Negative-Weights	sample-minimal	der	3000	[]	confirmed by independent implementations
+main	FruitLists	Non-Negative-Weights	sample-full	uper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Non-Negative-Weights	sample-full	aper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Non-Negative-Weights	sample-full	oer	0103012A012A012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Non-Negative-Weights	sample-full	der	300902012A02012A02012A	[42,42,42]	confirmed by independent implementations
+main	FruitLists	Seed-Codes	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitLists	Seed-Codes	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitLists	Seed-Codes	sample-minimal	der	3100	[]	confirmed by independent implementations
+main	FruitLists	Seed-Codes	sample-full	uper	03080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
+main	FruitLists	Seed-Codes	sample-full	aper	03080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
+main	FruitLists	Seed-Codes	sample-full	der	311E040801020304050607080408010203040506070804080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
+main	FruitLists	Packing-Slip	sample-full	der	3036A00902012A02012A02012AA11E0C0861626364656667680C0861626364656667680C086162636465666768A209020109020109020109	{"weights":[42,42,42],"names":["abcdefgh","abcdefgh","abcdefgh"],"tray":[9,9,9]}	confirmed by independent implementations

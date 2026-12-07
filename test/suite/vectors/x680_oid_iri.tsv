@@ -1,0 +1,21 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitOidIri	Variety-Iri	numbers	uper	0A2F322F3939392F312F35	"/2/999/1/5"	X.690 8.21; X.691 26; X.696 23; X.697 34
+main	FruitOidIri	Variety-Iri	numbers	aper	0A2F322F3939392F312F35	"/2/999/1/5"	X.690 8.21; X.691 26; X.696 23; X.697 34
+main	FruitOidIri	Variety-Iri	numbers	oer	0A2F322F3939392F312F35	"/2/999/1/5"	X.690 8.21; X.691 26; X.696 23; X.697 34
+main	FruitOidIri	Variety-Iri	numbers	der	1F230A2F322F3939392F312F35	"/2/999/1/5"	X.690 8.21; X.691 26; X.696 23; X.697 34
+main	FruitOidIri	Branch-Iri	one-arc	uper	0131	"1"	X.690 8.22; X.691 27; X.696 24; X.697 35
+main	FruitOidIri	Branch-Iri	one-arc	aper	0131	"1"	X.690 8.22; X.691 27; X.696 24; X.697 35
+main	FruitOidIri	Branch-Iri	one-arc	oer	0131	"1"	X.690 8.22; X.691 27; X.696 24; X.697 35
+main	FruitOidIri	Branch-Iri	one-arc	der	1F240131	"1"	X.690 8.22; X.691 27; X.696 24; X.697 35
+main	FruitOidIri	Branch-Iri	three-arcs	uper	0D31322F313030302F3939393939	"12/1000/99999"	X.690 8.22; X.691 27; X.696 24; X.697 35
+main	FruitOidIri	Branch-Iri	three-arcs	aper	0D31322F313030302F3939393939	"12/1000/99999"	X.690 8.22; X.691 27; X.696 24; X.697 35
+main	FruitOidIri	Branch-Iri	three-arcs	oer	0D31322F313030302F3939393939	"12/1000/99999"	X.690 8.22; X.691 27; X.696 24; X.697 35
+main	FruitOidIri	Branch-Iri	three-arcs	der	1F240D31322F313030302F3939393939	"12/1000/99999"	X.690 8.22; X.691 27; X.696 24; X.697 35
+main	FruitOidIri	Iri-Record	defaults-given	uper	00	{"iri":"/2/999/1/5","relative-iri":"3/4"}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitOidIri	Iri-Record	defaults-given	aper	00	{"iri":"/2/999/1/5","relative-iri":"3/4"}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitOidIri	Iri-Record	defaults-given	oer	00	{"iri":"/2/999/1/5","relative-iri":"3/4"}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitOidIri	Iri-Record	defaults-given	der	3000	{"iri":"/2/999/1/5","relative-iri":"3/4"}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitOidIri	Iri-Record	iri-given	uper	828BCC8BCE4E4E4BCC4BCD80	{"iri":"/2/999/1/6"}	X.691 19, 26; X.696 16, 23; X.690 8.9, 8.21
+main	FruitOidIri	Iri-Record	iri-given	aper	800A2F322F3939392F312F36	{"iri":"/2/999/1/6"}	X.691 19, 26; X.696 16, 23; X.690 8.9, 8.21
+main	FruitOidIri	Iri-Record	iri-given	oer	800A2F322F3939392F312F36	{"iri":"/2/999/1/6"}	X.691 19, 26; X.696 16, 23; X.690 8.9, 8.21
+main	FruitOidIri	Iri-Record	iri-given	der	300C800A2F322F3939392F312F36	{"iri":"/2/999/1/6"}	X.691 19, 26; X.696 16, 23; X.690 8.9, 8.21

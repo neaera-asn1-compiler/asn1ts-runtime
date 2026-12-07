@@ -1,0 +1,119 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitSequence	Nothing-Inside	empty	uper	00	{}	X.691 19, 11.1.3.1; X.696 16; X.690 8.9
+main	FruitSequence	Nothing-Inside	empty	aper	00	{}	X.691 19, 11.1.3.1; X.696 16; X.690 8.9
+main	FruitSequence	Nothing-Inside	empty	oer		{}	X.691 19, 11.1.3.1; X.696 16; X.690 8.9
+main	FruitSequence	Nothing-Inside	empty	der	3000	{}	X.691 19, 11.1.3.1; X.696 16; X.690 8.9
+main	FruitSequence	Lone-Pit	upper-bound	uper	C8	{"weight":100}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Lone-Pit	upper-bound	aper	C8	{"weight":100}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Lone-Pit	upper-bound	oer	64	{"weight":100}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Lone-Pit	upper-bound	der	3003800164	{"weight":100}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Mixed-Bowl	first-and-last	uper	A32840	{"apples":3,"bananas":5,"dates":1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Mixed-Bowl	first-and-last	aper	A32840	{"apples":3,"bananas":5,"dates":1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Mixed-Bowl	first-and-last	oer	A0030501	{"apples":3,"bananas":5,"dates":1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Mixed-Bowl	first-and-last	der	3009800103810105830101	{"apples":3,"bananas":5,"dates":1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Mixed-Bowl	middle	uper	54C8	{"bananas":20,"cherries":200}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 11.5.7.2
+main	FruitSequence	Mixed-Bowl	middle	aper	54C8	{"bananas":20,"cherries":200}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 11.5.7.2
+main	FruitSequence	Mixed-Bowl	middle	oer	4014C8	{"bananas":20,"cherries":200}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 11.5.7.2
+main	FruitSequence	Mixed-Bowl	middle	der	3007810114820200C8	{"bananas":20,"cherries":200}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 11.5.7.2
+main	FruitSequence	Eight-Optional	all-present	uper	FFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Eight-Optional	all-present	aper	FFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Eight-Optional	all-present	oer	FFFFFFFFFFFFFFFFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Eight-Optional	all-present	der	30188001FF8101FF8201FF8301FF8401FF8501FF8601FF8701FF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Eight-Optional	last-only	uper	0100	{"o8":false}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Eight-Optional	last-only	aper	0100	{"o8":false}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Eight-Optional	last-only	oer	0100	{"o8":false}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Eight-Optional	last-only	der	3003870100	{"o8":false}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Nine-Optional	ninth-only	uper	00C0	{"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Nine-Optional	ninth-only	aper	00C0	{"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Nine-Optional	ninth-only	oer	0080FF	{"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Nine-Optional	ninth-only	der	30038801FF	{"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Nine-Optional	all-present	uper	FFFFC0	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Nine-Optional	all-present	aper	FFFFC0	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Nine-Optional	all-present	oer	FF80FFFFFFFFFFFFFFFFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Nine-Optional	all-present	der	301B8001FF8101FF8201FF8301FF8401FF8501FF8601FF8701FF8801FF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Smoothie	empty	uper	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Smoothie	empty	aper	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Smoothie	empty	oer	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Smoothie	empty	der	3000	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Smoothie	all-given	uper	FE04A5B4BBB49035B4B1B580408DAD2DCE80CCED2DCCECAE48	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}	X.691 19, 20, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10
+main	FruitSequence	Smoothie	all-given	aper	FE00094B697769206B69636B0002046D696E740667696E67657240	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}	X.691 19, 20, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10
+main	FruitSequence	Smoothie	all-given	oer	FC0300094B697769206B69636B000102046D696E740667696E67657200FF	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}	X.691 19, 20, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10
+main	FruitSequence	Smoothie	all-given	der	302C80010381010082094B697769206B69636B830100A40E0C046D696E740C0667696E676572A5068001008101FF	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}	X.691 19, 20, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10
+main	FruitSequence	Market-Stall	stall-number	uper	03416E6E8A408CFC	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}	X.691 19, 20, 23, 16.9, 11.5.7.3; X.696 16, 17, 20, 13.2; X.690 8.9, 8.10, 11.2.2
+main	FruitSequence	Market-Stall	stall-number	aper	03416E6E8000290233F0	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}	X.691 19, 20, 23, 16.9, 11.5.7.3; X.696 16, 17, 20, 13.2; X.690 8.9, 8.10, 11.2.2
+main	FruitSequence	Market-Stall	stall-number	oer	03416E6E81002A010100010CFC	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}	X.691 19, 20, 23, 16.9, 11.5.7.3; X.696 16, 17, 20, 13.2; X.690 8.9, 8.10, 11.2.2
+main	FruitSequence	Market-Stall	stall-number	der	301AA00A8003416E6EA10381012AA108300680010181010C820202FC	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}	X.691 19, 20, 23, 16.9, 11.5.7.3; X.696 16, 17, 20, 13.2; X.690 8.9, 8.10, 11.2.2
+main	FruitSequence	Market-Stall	phone	uper	02426F033311A28C012C6000	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}	X.691 19, 20, 21, 23, 30.5; X.696 16, 17, 18, 20, 27; X.690 8.9, 8.10, 8.11, 11.2.2
+main	FruitSequence	Market-Stall	phone	aper	02426F006662345180258C00	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}	X.691 19, 20, 21, 23, 30.5; X.696 16, 17, 18, 20, 27; X.690 8.9, 8.10, 8.11, 11.2.2
+main	FruitSequence	Market-Stall	phone	oer	02426F8007353535313233340102800000FF0000026300	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}	X.691 19, 20, 21, 23, 30.5; X.696 16, 17, 18, 20, 27; X.690 8.9, 8.10, 8.11, 11.2.2
+main	FruitSequence	Market-Stall	phone	der	302EA00F8002426FA109800735353531323334A118300E800100810100A2068001FF8101003006800102810163820100	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}	X.691 19, 20, 21, 23, 30.5; X.696 16, 17, 18, 20, 27; X.690 8.9, 8.10, 8.11, 11.2.2
+main	FruitSequence	Pear-Box	required-only	uper	48	{"pear":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Pear-Box	required-only	aper	48	{"pear":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Pear-Box	required-only	oer	0009	{"pear":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Pear-Box	required-only	der	3003800109	{"pear":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Pear-Box	both	uper	8480	{"pear":0,"pear-two":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Pear-Box	both	aper	8480	{"pear":0,"pear-two":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Pear-Box	both	oer	800009	{"pear":0,"pear-two":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	Pear-Box	both	der	3006800100810109	{"pear":0,"pear-two":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+main	FruitSequence	All-Optional	empty	uper	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.680 25.19
+main	FruitSequence	All-Optional	empty	aper	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.680 25.19
+main	FruitSequence	All-Optional	empty	oer	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.680 25.19
+main	FruitSequence	All-Optional	empty	der	3000	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.680 25.19
+main	FruitSequence	All-Optional	negative-leaf	uper	407FC0	{"leaf":-1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 13.2.4, 11.9.3.5
+main	FruitSequence	All-Optional	negative-leaf	aper	4001FF	{"leaf":-1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 13.2.4, 11.9.3.5
+main	FruitSequence	All-Optional	negative-leaf	oer	4001FF	{"leaf":-1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 13.2.4, 11.9.3.5
+main	FruitSequence	All-Optional	negative-leaf	der	30038101FF	{"leaf":-1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 13.2.4, 11.9.3.5
+main	FruitSequence	Lone-Pit	sample-minimal	uper	00	{"weight":0}	confirmed by independent implementations
+main	FruitSequence	Lone-Pit	sample-minimal	aper	00	{"weight":0}	confirmed by independent implementations
+main	FruitSequence	Lone-Pit	sample-minimal	oer	00	{"weight":0}	confirmed by independent implementations
+main	FruitSequence	Lone-Pit	sample-minimal	der	3003800100	{"weight":0}	confirmed by independent implementations
+main	FruitSequence	Mixed-Bowl	sample-minimal	uper	00	{"bananas":0}	confirmed by independent implementations
+main	FruitSequence	Mixed-Bowl	sample-minimal	aper	00	{"bananas":0}	confirmed by independent implementations
+main	FruitSequence	Mixed-Bowl	sample-minimal	oer	0000	{"bananas":0}	confirmed by independent implementations
+main	FruitSequence	Mixed-Bowl	sample-minimal	der	3003810100	{"bananas":0}	confirmed by independent implementations
+main	FruitSequence	Mixed-Bowl	sample-full	uper	F4A64500	{"apples":20,"bananas":20,"cherries":200,"dates":20}	confirmed by independent implementations
+main	FruitSequence	Mixed-Bowl	sample-full	aper	F4A64500	{"apples":20,"bananas":20,"cherries":200,"dates":20}	confirmed by independent implementations
+main	FruitSequence	Mixed-Bowl	sample-full	oer	E01414C814	{"apples":20,"bananas":20,"cherries":200,"dates":20}	confirmed by independent implementations
+main	FruitSequence	Mixed-Bowl	sample-full	der	300D800114810114820200C8830114	{"apples":20,"bananas":20,"cherries":200,"dates":20}	confirmed by independent implementations
+main	FruitSequence	Eight-Optional	sample-minimal	uper	00	{}	confirmed by independent implementations
+main	FruitSequence	Eight-Optional	sample-minimal	aper	00	{}	confirmed by independent implementations
+main	FruitSequence	Eight-Optional	sample-minimal	oer	00	{}	confirmed by independent implementations
+main	FruitSequence	Eight-Optional	sample-minimal	der	3000	{}	confirmed by independent implementations
+main	FruitSequence	Nine-Optional	sample-minimal	uper	0000	{}	confirmed by independent implementations
+main	FruitSequence	Nine-Optional	sample-minimal	aper	0000	{}	confirmed by independent implementations
+main	FruitSequence	Nine-Optional	sample-minimal	oer	0000	{}	confirmed by independent implementations
+main	FruitSequence	Nine-Optional	sample-minimal	der	3000	{}	confirmed by independent implementations
+main	FruitSequence	Smoothie	sample-full	uper	BE08616263646566676880C2185898D9195999DA02185898D9195999DA02185898D9195999DA30	{"size":3,"chilled":true,"name":"abcdefgh","color":"purple","extras":["abcdefgh","abcdefgh","abcdefgh"],"cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+main	FruitSequence	Smoothie	sample-full	aper	BE0861626364656667688003086162636465666768086162636465666768086162636465666768C0	{"size":3,"chilled":true,"name":"abcdefgh","color":"purple","extras":["abcdefgh","abcdefgh","abcdefgh"],"cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+main	FruitSequence	Smoothie	sample-full	oer	BC03086162636465666768020103086162636465666768086162636465666768086162636465666768FFFF	{"size":3,"chilled":true,"name":"abcdefgh","color":"purple","extras":["abcdefgh","abcdefgh","abcdefgh"],"cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+main	FruitSequence	Smoothie	sample-full	der	303880010382086162636465666768830102A41E0C0861626364656667680C0861626364656667680C086162636465666768A5068001FF8101FF	{"size":3,"chilled":true,"name":"abcdefgh","color":"purple","extras":["abcdefgh","abcdefgh","abcdefgh"],"cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+main	FruitSequence	Market-Stall	sample-minimal	uper	01610091A2B3800000	{"owner":{"name":"a","contact":{"phone":"0123456"}},"produce":[{"kind":"apple","crates":0}],"open-days":"00"}	confirmed by independent implementations
+main	FruitSequence	Market-Stall	sample-minimal	aper	01610012345670000000	{"owner":{"name":"a","contact":{"phone":"0123456"}},"produce":[{"kind":"apple","crates":0}],"open-days":"00"}	confirmed by independent implementations
+main	FruitSequence	Market-Stall	sample-full	uper	0861626364656667680891A2B3C16C7EC7EC7FF0	{"owner":{"name":"abcdefgh","contact":{"phone":"01234567"}},"produce":[{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}}],"open-days":"FE"}	confirmed by independent implementations
+main	FruitSequence	Market-Stall	sample-full	aper	08616263646566676808123456782D8FD8FD8FFE	{"owner":{"name":"abcdefgh","contact":{"phone":"01234567"}},"produce":[{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}}],"open-days":"FE"}	confirmed by independent implementations
+main	FruitSequence	Pear	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitSequence	Pear	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitSequence	Pear	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitSequence	Pear	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitSequence	Pear	sample-full	uper	90	9	confirmed by independent implementations
+main	FruitSequence	Pear	sample-full	aper	90	9	confirmed by independent implementations
+main	FruitSequence	Pear	sample-full	oer	09	9	confirmed by independent implementations
+main	FruitSequence	Pear	sample-full	der	020109	9	confirmed by independent implementations
+main	FruitSequence	Pear-Box	sample-minimal	uper	00	{"pear":0}	confirmed by independent implementations
+main	FruitSequence	Pear-Box	sample-minimal	aper	00	{"pear":0}	confirmed by independent implementations
+main	FruitSequence	Pear-Box	sample-minimal	oer	0000	{"pear":0}	confirmed by independent implementations
+main	FruitSequence	Pear-Box	sample-minimal	der	3003800100	{"pear":0}	confirmed by independent implementations
+main	FruitSequence	Pear-Box	sample-full	uper	CC80	{"pear":9,"pear-two":9}	confirmed by independent implementations
+main	FruitSequence	Pear-Box	sample-full	aper	CC80	{"pear":9,"pear-two":9}	confirmed by independent implementations
+main	FruitSequence	Pear-Box	sample-full	oer	800909	{"pear":9,"pear-two":9}	confirmed by independent implementations
+main	FruitSequence	Pear-Box	sample-full	der	3006800109810109	{"pear":9,"pear-two":9}	confirmed by independent implementations
+main	FruitSequence	All-Optional	sample-full	uper	E02540	{"stem":true,"leaf":42}	confirmed by independent implementations
+main	FruitSequence	All-Optional	sample-full	aper	E0012A	{"stem":true,"leaf":42}	confirmed by independent implementations
+main	FruitSequence	All-Optional	sample-full	oer	C0FF012A	{"stem":true,"leaf":42}	confirmed by independent implementations
+main	FruitSequence	All-Optional	sample-full	der	30068001FF81012A	{"stem":true,"leaf":42}	confirmed by independent implementations
+decode-only	FruitSequence	Smoothie	default-size-written	oer	8002	{}	X.696 16.2.3, 31.9, 10.3 a
+decode-only	FruitSequence	Smoothie	default-cup-written	uper	06	{}	X.691 19.5, 19.2, 3.7.25
+decode-only	FruitSequence	Smoothie	default-cup-written	aper	06	{}	X.691 19.5, 19.2, 3.7.25
+decode-only	FruitSequence	Smoothie	default-extras-written	uper	0800	{}	X.691 19.5, 19.2, 3.7.25, 20.6, 11.9.3.6
+decode-only	FruitSequence	Smoothie	default-size-written	ber	3003800102	{}	X.690 8.9.3
+decode-only	FruitSequence	Smoothie	default-cup-written	ber	3008A5068001FF810100	{}	X.690 8.9.3

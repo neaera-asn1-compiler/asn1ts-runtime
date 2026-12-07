@@ -1,0 +1,25 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitJerName	Orchard-Row	with-note	uper	858E16FE78D908708656F26CC3D328	{"row":12,"TreeKind":"Bosc","lastPicked":200,"GROWER-ID":4321,"pickedby":"Jo","Note":"late"}	X.697 16.1.4, 16.1.5, 27.3.2 a; X.691 10.6.4, 19, 13.2, 30.5.7; X.696 8.4.3, 16, 10, 27; X.690 8.9
+main	FruitJerName	Orchard-Row	with-note	aper	858C426F736300C810E1084A6F206C617465	{"row":12,"TreeKind":"Bosc","lastPicked":200,"GROWER-ID":4321,"pickedby":"Jo","Note":"late"}	X.697 16.1.4, 16.1.5, 27.3.2 a; X.691 10.6.4, 19, 13.2, 30.5.7; X.696 8.4.3, 16, 10, 27; X.690 8.9
+main	FruitJerName	Orchard-Row	with-note	oer	800C04426F736300C810E1024A6F046C617465	{"row":12,"TreeKind":"Bosc","lastPicked":200,"GROWER-ID":4321,"pickedby":"Jo","Note":"late"}	X.697 16.1.4, 16.1.5, 27.3.2 a; X.691 10.6.4, 19, 13.2, 30.5.7; X.696 8.4.3, 16, 10, 27; X.690 8.9
+main	FruitJerName	Orchard-Row	with-note	der	301B80010C8104426F7363820200C8830210E184024A6F85046C617465	{"row":12,"TreeKind":"Bosc","lastPicked":200,"GROWER-ID":4321,"pickedby":"Jo","Note":"late"}	X.697 16.1.4, 16.1.5, 27.3.2 a; X.691 10.6.4, 19, 13.2, 30.5.7; X.696 8.4.3, 16, 10, 27; X.690 8.9
+main	FruitJerName	Orchard-Row	without-note	uper	00120EED5BFA8000000C1D80	{"row":1,"TreeKind":"Anjou","lastPicked":0,"GROWER-ID":0,"pickedby":"Al"}	X.697 16.1.4, 16.1.5, 27.3.2 a; X.691 10.6.4, 19, 13.2, 30.5.7; X.696 8.4.3, 16, 10, 27; X.690 8.9
+main	FruitJerName	Orchard-Row	without-note	aper	0010416E6A6F750000000008416C	{"row":1,"TreeKind":"Anjou","lastPicked":0,"GROWER-ID":0,"pickedby":"Al"}	X.697 16.1.4, 16.1.5, 27.3.2 a; X.691 10.6.4, 19, 13.2, 30.5.7; X.696 8.4.3, 16, 10, 27; X.690 8.9
+main	FruitJerName	Orchard-Row	without-note	oer	000105416E6A6F750000000002416C	{"row":1,"TreeKind":"Anjou","lastPicked":0,"GROWER-ID":0,"pickedby":"Al"}	X.697 16.1.4, 16.1.5, 27.3.2 a; X.691 10.6.4, 19, 13.2, 30.5.7; X.696 8.4.3, 16, 10, 27; X.690 8.9
+main	FruitJerName	Orchard-Row	without-note	der	30148001018105416E6A6F758201008301008402416C	{"row":1,"TreeKind":"Anjou","lastPicked":0,"GROWER-ID":0,"pickedby":"Al"}	X.697 16.1.4, 16.1.5, 27.3.2 a; X.691 10.6.4, 19, 13.2, 30.5.7; X.696 8.4.3, 16, 10, 27; X.690 8.9
+main	FruitJerName	Harvest-Mark	by-hand	uper	00	{"hand":null}	X.697 16.1.4, 31.3.2 a; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13
+main	FruitJerName	Harvest-Mark	by-hand	aper	00	{"hand":null}	X.697 16.1.4, 31.3.2 a; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13
+main	FruitJerName	Harvest-Mark	by-hand	oer	80	{"hand":null}	X.697 16.1.4, 31.3.2 a; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13
+main	FruitJerName	Harvest-Mark	by-hand	der	8000	{"hand":null}	X.697 16.1.4, 31.3.2 a; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13
+main	FruitJerName	Harvest-Mark	by-machine	uper	A0	{"machine":17}	X.697 16.1.4, 31.3.2 a; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13
+main	FruitJerName	Harvest-Mark	by-machine	aper	A0	{"machine":17}	X.697 16.1.4, 31.3.2 a; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13
+main	FruitJerName	Harvest-Mark	by-machine	oer	8111	{"machine":17}	X.697 16.1.4, 31.3.2 a; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13
+main	FruitJerName	Harvest-Mark	by-machine	der	810111	{"machine":17}	X.697 16.1.4, 31.3.2 a; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13
+main	FruitJerName	Block	seven-rows	uper	1C	{"block-count":7}	X.697 9.9, 27.3.2 a; X.691 10.6.4, 19, 13.2.5; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerName	Block	seven-rows	aper	1C	{"block-count":7}	X.697 9.9, 27.3.2 a; X.691 10.6.4, 19, 13.2.5; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerName	Block	seven-rows	oer	07	{"block-count":7}	X.697 9.9, 27.3.2 a; X.691 10.6.4, 19, 13.2.5; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerName	Block	seven-rows	der	3003800107	{"block-count":7}	X.697 9.9, 27.3.2 a; X.691 10.6.4, 19, 13.2.5; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerName	Row-Count	seven	uper	1C	7	X.697 9.9, 21; X.691 10.6.4, 13.2.5; X.696 8.4.3, 10; X.690 8.3
+main	FruitJerName	Row-Count	seven	aper	1C	7	X.697 9.9, 21; X.691 10.6.4, 13.2.5; X.696 8.4.3, 10; X.690 8.3
+main	FruitJerName	Row-Count	seven	oer	07	7	X.697 9.9, 21; X.691 10.6.4, 13.2.5; X.696 8.4.3, 10; X.690 8.3
+main	FruitJerName	Row-Count	seven	der	020107	7	X.697 9.9, 21; X.691 10.6.4, 13.2.5; X.696 8.4.3, 10; X.690 8.3

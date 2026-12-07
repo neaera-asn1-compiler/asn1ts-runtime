@@ -1,0 +1,241 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitTagsExplicit	Crate-Id	explicit	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 b; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Crate-Id	explicit	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 b; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Crate-Id	explicit	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 b; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Crate-Id	explicit	der	6103020107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 b; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Lot-Id	implicit	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Lot-Id	implicit	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Lot-Id	implicit	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Lot-Id	implicit	der	420107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Tag-Classes	each-class	uper	01010102010380	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.2; X.691 19; X.696 16
+main	FruitTagsExplicit	Tag-Classes	each-class	aper	01010102010380	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.2; X.691 19; X.696 16
+main	FruitTagsExplicit	Tag-Classes	each-class	oer	010101020103FF00	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.2; X.691 19; X.696 16
+main	FruitTagsExplicit	Tag-Classes	each-class	der	3017A0030201016303020102E4030201038101FFA203010100	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.2; X.691 19; X.696 16
+main	FruitTagsExplicit	Big-Tags	long-tag-numbers	uper	0101010201030104010501060107	{"t30":1,"t31":2,"t127":3,"t128":4,"t16383":5,"t16384":6,"app-large":7}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.4
+main	FruitTagsExplicit	Big-Tags	long-tag-numbers	aper	0101010201030104010501060107	{"t30":1,"t31":2,"t127":3,"t128":4,"t16383":5,"t16384":6,"app-large":7}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.4
+main	FruitTagsExplicit	Big-Tags	long-tag-numbers	oer	0101010201030104010501060107	{"t30":1,"t31":2,"t127":3,"t128":4,"t16383":5,"t16384":6,"app-large":7}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.4
+main	FruitTagsExplicit	Big-Tags	long-tag-numbers	der	302FBE03020101BF1F03020102BF7F03020103BF810003020104BFFF7F03020105BF818000030201067FBD844003020107	{"t30":1,"t31":2,"t127":3,"t128":4,"t16383":5,"t16384":6,"app-large":7}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.4
+main	FruitTagsExplicit	Double-Tagged	two-tags	uper	0105	5	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Double-Tagged	two-tags	aper	0105	5	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Double-Tagged	two-tags	oer	0105	5	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Double-Tagged	two-tags	der	A105A203020105	5	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Wrapped-Crate	tag-on-tagged-type	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Wrapped-Crate	tag-on-tagged-type	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Wrapped-Crate	tag-on-tagged-type	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsExplicit	Wrapped-Crate	tag-on-tagged-type	der	A3056103020107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+main	FruitTagsImplicit	Bin-Id	implicit-by-default	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.6
+main	FruitTagsImplicit	Bin-Id	implicit-by-default	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.6
+main	FruitTagsImplicit	Bin-Id	implicit-by-default	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.6
+main	FruitTagsImplicit	Bin-Id	implicit-by-default	der	450107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.6
+main	FruitTagsImplicit	Box-Id	explicit-keyword	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14
+main	FruitTagsImplicit	Box-Id	explicit-keyword	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14
+main	FruitTagsImplicit	Box-Id	explicit-keyword	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14
+main	FruitTagsImplicit	Box-Id	explicit-keyword	der	6603020107	7	X.680 31.2; X.690 8.1.2, 8.14
+main	FruitTagsImplicit	Shipment	implicit-on-tagged-types	uper	0083808380	{"packing":{"crate":null},"tagged-crate":7,"bin":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 c; X.696 20.1
+main	FruitTagsImplicit	Shipment	implicit-on-tagged-types	aper	0001070107	{"packing":{"crate":null},"tagged-crate":7,"bin":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 c; X.696 20.1
+main	FruitTagsImplicit	Shipment	implicit-on-tagged-types	oer	8001070107	{"packing":{"crate":null},"tagged-crate":7,"bin":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 c; X.696 20.1
+main	FruitTagsImplicit	Shipment	implicit-on-tagged-types	der	300CA0028000A103020107820107	{"packing":{"crate":null},"tagged-crate":7,"bin":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 c; X.696 20.1
+main	FruitTagsImplicit	Order	implicit-on-tagged-choice	uper	80	{"packing":{"bag":null}}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7
+main	FruitTagsImplicit	Order	implicit-on-tagged-choice	aper	80	{"packing":{"bag":null}}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7
+main	FruitTagsImplicit	Order	implicit-on-tagged-choice	oer	81	{"packing":{"bag":null}}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7
+main	FruitTagsImplicit	Order	implicit-on-tagged-choice	der	3004A3028100	{"packing":{"bag":null}}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7
+main	FruitTagsImplicit	Loose-Fields	untagged-optionals	uper	A020A0523480	{"count":5,"note":"Hi"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.6; X.691 19, 30.5
+main	FruitTagsImplicit	Loose-Fields	untagged-optionals	aper	A00105024869	{"count":5,"note":"Hi"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.6; X.691 19, 30.5
+main	FruitTagsImplicit	Loose-Fields	untagged-optionals	oer	A00105024869	{"count":5,"note":"Hi"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.6; X.691 19, 30.5
+main	FruitTagsImplicit	Loose-Fields	untagged-optionals	der	300702010516024869	{"count":5,"note":"Hi"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.6; X.691 19, 30.5
+main	FruitTagsAutomatic	Basket	automatic	uper	0103808380	{"count":3,"kind":{"pear":null},"crate":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10, 31.2.7 c
+main	FruitTagsAutomatic	Basket	automatic	aper	0103800107	{"count":3,"kind":{"pear":null},"crate":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10, 31.2.7 c
+main	FruitTagsAutomatic	Basket	automatic	oer	0103810107	{"count":3,"kind":{"pear":null},"crate":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10, 31.2.7 c
+main	FruitTagsAutomatic	Basket	automatic	der	300C800103A1028100A203020107	{"count":3,"kind":{"pear":null},"crate":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10, 31.2.7 c
+main	FruitTagsAutomatic	Hand-Tagged	automatic-off	uper	0101814FD6	{"first":1,"second":true,"third":"Ok"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.3
+main	FruitTagsAutomatic	Hand-Tagged	automatic-off	aper	010180024F6B	{"first":1,"second":true,"third":"Ok"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.3
+main	FruitTagsAutomatic	Hand-Tagged	automatic-off	oer	0101FF024F6B	{"first":1,"second":true,"third":"Ok"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.3
+main	FruitTagsAutomatic	Hand-Tagged	automatic-off	der	300A0201018501FF16024F6B	{"first":1,"second":true,"third":"Ok"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.3
+main	FruitTagsAutomatic	Timed-Basket	useful-types-tagged	uper	0F64C193660DD83462D59B060C2D0120B1008080	{"picked":"20260704153000Z","label":"4162","count":1}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.2
+main	FruitTagsAutomatic	Timed-Basket	useful-types-tagged	aper	0F32303236303730343135333030305A0241620101	{"picked":"20260704153000Z","label":"4162","count":1}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.2
+main	FruitTagsAutomatic	Timed-Basket	useful-types-tagged	oer	0F32303236303730343135333030305A0241620101	{"picked":"20260704153000Z","label":"4162","count":1}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.2
+main	FruitTagsAutomatic	Timed-Basket	useful-types-tagged	der	3018800F32303236303730343135333030305A81024162820101	{"picked":"20260704153000Z","label":"4162","count":1}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.2
+main	FruitTagsAutomatic	Container	third	uper	80	{"bin":null}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+main	FruitTagsAutomatic	Container	third	aper	80	{"bin":null}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+main	FruitTagsAutomatic	Container	third	oer	82	{"bin":null}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+main	FruitTagsAutomatic	Container	third	der	8200	{"bin":null}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+main	FruitTagsAutomatic	Container	second	uper	40	{"sack":false}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+main	FruitTagsAutomatic	Container	second	aper	40	{"sack":false}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+main	FruitTagsAutomatic	Container	second	oer	8100	{"sack":false}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+main	FruitTagsAutomatic	Container	second	der	810100	{"sack":false}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+main	FruitTagsAutomatic	Growing-Basket	root	uper	008080	{"apples":1}	X.680 31.2; X.690 8.1.2, 8.14; X.691 19.1; X.696 16.2
+main	FruitTagsAutomatic	Growing-Basket	root	aper	000101	{"apples":1}	X.680 31.2; X.690 8.1.2, 8.14; X.691 19.1; X.696 16.2
+main	FruitTagsAutomatic	Growing-Basket	root	oer	000101	{"apples":1}	X.680 31.2; X.690 8.1.2, 8.14; X.691 19.1; X.696 16.2
+main	FruitTagsAutomatic	Growing-Basket	root	der	3003800101	{"apples":1}	X.680 31.2; X.690 8.1.2, 8.14; X.691 19.1; X.696 16.2
+main	FruitTagsAutomatic	Growing-Basket	additions	uper	808081C08040808040C0	{"apples":1,"pears":2,"plums":3}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10 d; X.691 19.7 to 19.9; X.696 16.4, 16.5
+main	FruitTagsAutomatic	Growing-Basket	additions	aper	8001010380020102020103	{"apples":1,"pears":2,"plums":3}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10 d; X.691 19.7 to 19.9; X.696 16.4, 16.5
+main	FruitTagsAutomatic	Growing-Basket	additions	oer	8001010206C0020102020103	{"apples":1,"pears":2,"plums":3}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10 d; X.691 19.7 to 19.9; X.696 16.4, 16.5
+main	FruitTagsAutomatic	Growing-Basket	additions	der	3009800101810102820103	{"apples":1,"pears":2,"plums":3}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10 d; X.691 19.7 to 19.9; X.696 16.4, 16.5
+main	FruitTagsDefault	Seed-Id	explicit-by-default	uper	0104	4	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+main	FruitTagsDefault	Seed-Id	explicit-by-default	aper	0104	4	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+main	FruitTagsDefault	Seed-Id	explicit-by-default	oer	0104	4	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+main	FruitTagsDefault	Seed-Id	explicit-by-default	der	A003020104	4	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+main	FruitTagsDefault	Seed-Pair	tags-on-tags	uper	01040105	{"left":4,"right":5}	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+main	FruitTagsDefault	Seed-Pair	tags-on-tags	aper	01040105	{"left":4,"right":5}	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+main	FruitTagsDefault	Seed-Pair	tags-on-tags	oer	01040105	{"left":4,"right":5}	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+main	FruitTagsDefault	Seed-Pair	tags-on-tags	der	300EA005A003020104A105A003020105	{"left":4,"right":5}	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+main	FruitTagsExtensible	Jar	implied-marker	uper	01A334B3C0	{"jam":"Fig","sealed":true}	X.680 13.4; X.691 19.1; X.696 16.2; X.690 8.9
+main	FruitTagsExtensible	Jar	implied-marker	aper	000346696780	{"jam":"Fig","sealed":true}	X.680 13.4; X.691 19.1; X.696 16.2; X.690 8.9
+main	FruitTagsExtensible	Jar	implied-marker	oer	0003466967FF	{"jam":"Fig","sealed":true}	X.680 13.4; X.691 19.1; X.696 16.2; X.690 8.9
+main	FruitTagsExtensible	Jar	implied-marker	der	300880034669678101FF	{"jam":"Fig","sealed":true}	X.680 13.4; X.691 19.1; X.696 16.2; X.690 8.9
+main	FruitTagsExtensible	Lid	implied-marker	uper	40	{"snap":null}	X.680 13.4; X.691 23.5; X.696 20
+main	FruitTagsExtensible	Lid	implied-marker	aper	40	{"snap":null}	X.680 13.4; X.691 23.5; X.696 20
+main	FruitTagsExtensible	Lid	implied-marker	oer	81	{"snap":null}	X.680 13.4; X.691 23.5; X.696 20
+main	FruitTagsExtensible	Lid	implied-marker	der	8100	{"snap":null}	X.680 13.4; X.691 23.5; X.696 20
+main	FruitTagsExtensible	Glass	implied-marker	uper	40	"amber"	X.680 13.4; X.691 14.3; X.696 11
+main	FruitTagsExtensible	Glass	implied-marker	aper	40	"amber"	X.680 13.4; X.691 14.3; X.696 11
+main	FruitTagsExtensible	Glass	implied-marker	oer	01	"amber"	X.680 13.4; X.691 14.3; X.696 11
+main	FruitTagsExtensible	Glass	implied-marker	der	0A0101	"amber"	X.680 13.4; X.691 14.3; X.696 11
+main	FruitTagsExplicit	Crate-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Crate-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Crate-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Crate-Id	sample-minimal	der	6103020100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Crate-Id	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Crate-Id	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Crate-Id	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Crate-Id	sample-full	der	610302012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Lot-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Lot-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Lot-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Lot-Id	sample-minimal	der	420100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Lot-Id	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Lot-Id	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Lot-Id	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Lot-Id	sample-full	der	42012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Tag-Classes	sample-minimal	uper	01000100010000	{"context":0,"application":0,"private":0,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+main	FruitTagsExplicit	Tag-Classes	sample-minimal	aper	01000100010000	{"context":0,"application":0,"private":0,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+main	FruitTagsExplicit	Tag-Classes	sample-minimal	oer	0100010001000000	{"context":0,"application":0,"private":0,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+main	FruitTagsExplicit	Tag-Classes	sample-minimal	der	3017A0030201006303020100E403020100810100A203010100	{"context":0,"application":0,"private":0,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+main	FruitTagsExplicit	Tag-Classes	sample-full	uper	012A012A012AC0	{"context":42,"application":42,"private":42,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+main	FruitTagsExplicit	Tag-Classes	sample-full	aper	012A012A012AC0	{"context":42,"application":42,"private":42,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+main	FruitTagsExplicit	Tag-Classes	sample-full	oer	012A012A012AFFFF	{"context":42,"application":42,"private":42,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+main	FruitTagsExplicit	Tag-Classes	sample-full	der	3017A00302012A630302012AE40302012A8101FFA2030101FF	{"context":42,"application":42,"private":42,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+main	FruitTagsExplicit	Big-Tags	sample-minimal	uper	0100010001000100010001000100	{"t30":0,"t31":0,"t127":0,"t128":0,"t16383":0,"t16384":0,"app-large":0}	confirmed by independent implementations
+main	FruitTagsExplicit	Big-Tags	sample-minimal	aper	0100010001000100010001000100	{"t30":0,"t31":0,"t127":0,"t128":0,"t16383":0,"t16384":0,"app-large":0}	confirmed by independent implementations
+main	FruitTagsExplicit	Big-Tags	sample-minimal	oer	0100010001000100010001000100	{"t30":0,"t31":0,"t127":0,"t128":0,"t16383":0,"t16384":0,"app-large":0}	confirmed by independent implementations
+main	FruitTagsExplicit	Big-Tags	sample-minimal	der	302FBE03020100BF1F03020100BF7F03020100BF810003020100BFFF7F03020100BF818000030201007FBD844003020100	{"t30":0,"t31":0,"t127":0,"t128":0,"t16383":0,"t16384":0,"app-large":0}	confirmed by independent implementations
+main	FruitTagsExplicit	Big-Tags	sample-full	uper	012A012A012A012A012A012A012A	{"t30":42,"t31":42,"t127":42,"t128":42,"t16383":42,"t16384":42,"app-large":42}	confirmed by independent implementations
+main	FruitTagsExplicit	Big-Tags	sample-full	aper	012A012A012A012A012A012A012A	{"t30":42,"t31":42,"t127":42,"t128":42,"t16383":42,"t16384":42,"app-large":42}	confirmed by independent implementations
+main	FruitTagsExplicit	Big-Tags	sample-full	oer	012A012A012A012A012A012A012A	{"t30":42,"t31":42,"t127":42,"t128":42,"t16383":42,"t16384":42,"app-large":42}	confirmed by independent implementations
+main	FruitTagsExplicit	Big-Tags	sample-full	der	302FBE0302012ABF1F0302012ABF7F0302012ABF81000302012ABFFF7F0302012ABF8180000302012A7FBD84400302012A	{"t30":42,"t31":42,"t127":42,"t128":42,"t16383":42,"t16384":42,"app-large":42}	confirmed by independent implementations
+main	FruitTagsExplicit	Wrapped-Crate	sample-minimal	uper	0100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Wrapped-Crate	sample-minimal	aper	0100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Wrapped-Crate	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Wrapped-Crate	sample-minimal	der	A3056103020100	0	confirmed by independent implementations
+main	FruitTagsExplicit	Wrapped-Crate	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Wrapped-Crate	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Wrapped-Crate	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitTagsExplicit	Wrapped-Crate	sample-full	der	A305610302012A	42	confirmed by independent implementations
+main	FruitTagsImplicit	Bin-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+main	FruitTagsImplicit	Bin-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+main	FruitTagsImplicit	Bin-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitTagsImplicit	Bin-Id	sample-minimal	der	450100	0	confirmed by independent implementations
+main	FruitTagsImplicit	Bin-Id	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitTagsImplicit	Bin-Id	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitTagsImplicit	Bin-Id	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitTagsImplicit	Bin-Id	sample-full	der	45012A	42	confirmed by independent implementations
+main	FruitTagsImplicit	Box-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+main	FruitTagsImplicit	Box-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+main	FruitTagsImplicit	Box-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitTagsImplicit	Box-Id	sample-minimal	der	6603020100	0	confirmed by independent implementations
+main	FruitTagsImplicit	Box-Id	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitTagsImplicit	Box-Id	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitTagsImplicit	Box-Id	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitTagsImplicit	Box-Id	sample-full	der	660302012A	42	confirmed by independent implementations
+main	FruitTagsImplicit	Packing	sample-minimal	uper	00	{"crate":null}	confirmed by independent implementations
+main	FruitTagsImplicit	Packing	sample-minimal	aper	00	{"crate":null}	confirmed by independent implementations
+main	FruitTagsImplicit	Packing	sample-minimal	oer	80	{"crate":null}	confirmed by independent implementations
+main	FruitTagsImplicit	Packing	sample-minimal	der	8000	{"crate":null}	confirmed by independent implementations
+main	FruitTagsImplicit	Shipment	sample-minimal	uper	0080008000	{"packing":{"crate":null},"tagged-crate":0,"bin":0}	confirmed by independent implementations
+main	FruitTagsImplicit	Shipment	sample-minimal	aper	0001000100	{"packing":{"crate":null},"tagged-crate":0,"bin":0}	confirmed by independent implementations
+main	FruitTagsImplicit	Shipment	sample-minimal	oer	8001000100	{"packing":{"crate":null},"tagged-crate":0,"bin":0}	confirmed by independent implementations
+main	FruitTagsImplicit	Shipment	sample-minimal	der	300CA0028000A103020100820100	{"packing":{"crate":null},"tagged-crate":0,"bin":0}	confirmed by independent implementations
+main	FruitTagsImplicit	Shipment	sample-full	uper	0095009500	{"packing":{"crate":null},"tagged-crate":42,"bin":42}	confirmed by independent implementations
+main	FruitTagsImplicit	Shipment	sample-full	aper	00012A012A	{"packing":{"crate":null},"tagged-crate":42,"bin":42}	confirmed by independent implementations
+main	FruitTagsImplicit	Shipment	sample-full	oer	80012A012A	{"packing":{"crate":null},"tagged-crate":42,"bin":42}	confirmed by independent implementations
+main	FruitTagsImplicit	Shipment	sample-full	der	300CA0028000A10302012A82012A	{"packing":{"crate":null},"tagged-crate":42,"bin":42}	confirmed by independent implementations
+main	FruitTagsImplicit	Tagged-Packing	sample-minimal	uper	00	{"box":null}	confirmed by independent implementations
+main	FruitTagsImplicit	Tagged-Packing	sample-minimal	aper	00	{"box":null}	confirmed by independent implementations
+main	FruitTagsImplicit	Tagged-Packing	sample-minimal	oer	80	{"box":null}	confirmed by independent implementations
+main	FruitTagsImplicit	Tagged-Packing	sample-minimal	der	67028000	{"box":null}	confirmed by independent implementations
+main	FruitTagsImplicit	Order	sample-minimal	uper	00	{"packing":{"box":null}}	confirmed by independent implementations
+main	FruitTagsImplicit	Order	sample-minimal	aper	00	{"packing":{"box":null}}	confirmed by independent implementations
+main	FruitTagsImplicit	Order	sample-minimal	oer	80	{"packing":{"box":null}}	confirmed by independent implementations
+main	FruitTagsImplicit	Order	sample-minimal	der	3004A3028000	{"packing":{"box":null}}	confirmed by independent implementations
+main	FruitTagsImplicit	Loose-Fields	sample-minimal	uper	00	{}	confirmed by independent implementations
+main	FruitTagsImplicit	Loose-Fields	sample-minimal	aper	00	{}	confirmed by independent implementations
+main	FruitTagsImplicit	Loose-Fields	sample-minimal	oer	00	{}	confirmed by independent implementations
+main	FruitTagsImplicit	Loose-Fields	sample-minimal	der	3000	{}	confirmed by independent implementations
+main	FruitTagsImplicit	Loose-Fields	sample-full	uper	E02550860C593368D5B370	{"count":42,"ripe":true,"note":"01234567"}	confirmed by independent implementations
+main	FruitTagsImplicit	Loose-Fields	sample-full	aper	E0012A80083031323334353637	{"count":42,"ripe":true,"note":"01234567"}	confirmed by independent implementations
+main	FruitTagsImplicit	Loose-Fields	sample-full	oer	E0012AFF083031323334353637	{"count":42,"ripe":true,"note":"01234567"}	confirmed by independent implementations
+main	FruitTagsImplicit	Loose-Fields	sample-full	der	301002012A0101FF16083031323334353637	{"count":42,"ripe":true,"note":"01234567"}	confirmed by independent implementations
+main	FruitTagsAutomatic	Basket	sample-minimal	uper	0100008000	{"count":0,"kind":{"apple":null},"crate":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Basket	sample-minimal	aper	0100000100	{"count":0,"kind":{"apple":null},"crate":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Basket	sample-minimal	oer	0100800100	{"count":0,"kind":{"apple":null},"crate":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Basket	sample-minimal	der	300C800100A1028000A203020100	{"count":0,"kind":{"apple":null},"crate":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Basket	sample-full	uper	012A009500	{"count":42,"kind":{"apple":null},"crate":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Basket	sample-full	aper	012A00012A	{"count":42,"kind":{"apple":null},"crate":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Basket	sample-full	oer	012A80012A	{"count":42,"kind":{"apple":null},"crate":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Basket	sample-full	der	300C80012AA1028000A20302012A	{"count":42,"kind":{"apple":null},"crate":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Hand-Tagged	sample-minimal	uper	01000000	{"first":0,"second":false,"third":""}	confirmed by independent implementations
+main	FruitTagsAutomatic	Hand-Tagged	sample-minimal	aper	01000000	{"first":0,"second":false,"third":""}	confirmed by independent implementations
+main	FruitTagsAutomatic	Hand-Tagged	sample-minimal	oer	01000000	{"first":0,"second":false,"third":""}	confirmed by independent implementations
+main	FruitTagsAutomatic	Hand-Tagged	sample-minimal	der	30080201008501001600	{"first":0,"second":false,"third":""}	confirmed by independent implementations
+main	FruitTagsAutomatic	Hand-Tagged	sample-full	uper	012A843062C99B46AD9B80	{"first":42,"second":true,"third":"01234567"}	confirmed by independent implementations
+main	FruitTagsAutomatic	Hand-Tagged	sample-full	aper	012A80083031323334353637	{"first":42,"second":true,"third":"01234567"}	confirmed by independent implementations
+main	FruitTagsAutomatic	Hand-Tagged	sample-full	oer	012AFF083031323334353637	{"first":42,"second":true,"third":"01234567"}	confirmed by independent implementations
+main	FruitTagsAutomatic	Hand-Tagged	sample-full	der	301002012A8501FF16083031323334353637	{"first":42,"second":true,"third":"01234567"}	confirmed by independent implementations
+main	FruitTagsAutomatic	Container	sample-minimal	uper	004000	{"crate":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Container	sample-minimal	aper	000100	{"crate":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Container	sample-minimal	oer	800100	{"crate":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Container	sample-minimal	der	800100	{"crate":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Container	sample-full	uper	004A80	{"crate":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Container	sample-full	aper	00012A	{"crate":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Container	sample-full	oer	80012A	{"crate":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Container	sample-full	der	80012A	{"crate":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Growing-Basket	sample-minimal	uper	008000	{"apples":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Growing-Basket	sample-minimal	aper	000100	{"apples":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Growing-Basket	sample-minimal	oer	000100	{"apples":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Growing-Basket	sample-minimal	der	3003800100	{"apples":0}	confirmed by independent implementations
+main	FruitTagsAutomatic	Growing-Basket	sample-full	uper	809501C0804A80804A80	{"apples":42,"pears":42,"plums":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Growing-Basket	sample-full	aper	80012A038002012A02012A	{"apples":42,"pears":42,"plums":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Growing-Basket	sample-full	oer	80012A0206C002012A02012A	{"apples":42,"pears":42,"plums":42}	confirmed by independent implementations
+main	FruitTagsAutomatic	Growing-Basket	sample-full	der	300980012A81012A82012A	{"apples":42,"pears":42,"plums":42}	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Id	sample-minimal	der	A003020100	0	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Id	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Id	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Id	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Id	sample-full	der	A00302012A	42	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Pair	sample-minimal	uper	01000100	{"left":0,"right":0}	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Pair	sample-minimal	aper	01000100	{"left":0,"right":0}	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Pair	sample-minimal	oer	01000100	{"left":0,"right":0}	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Pair	sample-minimal	der	300EA005A003020100A105A003020100	{"left":0,"right":0}	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Pair	sample-full	uper	012A012A	{"left":42,"right":42}	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Pair	sample-full	aper	012A012A	{"left":42,"right":42}	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Pair	sample-full	oer	012A012A	{"left":42,"right":42}	confirmed by independent implementations
+main	FruitTagsDefault	Seed-Pair	sample-full	der	300EA005A00302012AA105A00302012A	{"left":42,"right":42}	confirmed by independent implementations
+main	FruitTagsExtensible	Jar	sample-minimal	uper	0000	{"jam":"","sealed":false}	confirmed by independent implementations
+main	FruitTagsExtensible	Jar	sample-minimal	aper	000000	{"jam":"","sealed":false}	confirmed by independent implementations
+main	FruitTagsExtensible	Jar	sample-minimal	oer	000000	{"jam":"","sealed":false}	confirmed by independent implementations
+main	FruitTagsExtensible	Jar	sample-minimal	der	30058000810100	{"jam":"","sealed":false}	confirmed by independent implementations
+main	FruitTagsExtensible	Jar	sample-full	uper	0430B131B232B333B440	{"jam":"abcdefgh","sealed":true}	confirmed by independent implementations
+main	FruitTagsExtensible	Jar	sample-full	aper	0008616263646566676880	{"jam":"abcdefgh","sealed":true}	confirmed by independent implementations
+main	FruitTagsExtensible	Jar	sample-full	oer	00086162636465666768FF	{"jam":"abcdefgh","sealed":true}	confirmed by independent implementations
+main	FruitTagsExtensible	Jar	sample-full	der	300D800861626364656667688101FF	{"jam":"abcdefgh","sealed":true}	confirmed by independent implementations
+main	FruitTagsExtensible	Lid	sample-minimal	uper	00	{"screw":null}	confirmed by independent implementations
+main	FruitTagsExtensible	Lid	sample-minimal	aper	00	{"screw":null}	confirmed by independent implementations
+main	FruitTagsExtensible	Lid	sample-minimal	oer	80	{"screw":null}	confirmed by independent implementations
+main	FruitTagsExtensible	Lid	sample-minimal	der	8000	{"screw":null}	confirmed by independent implementations
+main	FruitTagsExtensible	Glass	sample-minimal	uper	00	"clear"	confirmed by independent implementations
+main	FruitTagsExtensible	Glass	sample-minimal	aper	00	"clear"	confirmed by independent implementations
+main	FruitTagsExtensible	Glass	sample-minimal	oer	00	"clear"	confirmed by independent implementations
+main	FruitTagsExtensible	Glass	sample-minimal	der	0A0100	"clear"	confirmed by independent implementations

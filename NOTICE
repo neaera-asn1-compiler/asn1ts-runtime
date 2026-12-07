@@ -1,0 +1,24 @@
+asn1ts-runtime, the TypeScript runtime of asn1jvm
+Copyright 2026 Neaera Consulting LLC
+
+This product is licensed under the Apache License, Version 2.0 with the LLVM
+Exceptions (see LICENSE).
+
+Its tests include ASN.1 modules, values and encodings of the Open ASN.1 Test
+Suite, and code that asn1jvm generated from them, under the Apache License,
+Version 2.0.  The NOTICE of that suite follows.
+
+---- Open ASN.1 Test Suite ----
+
+Open ASN.1 Test Suite
+Copyright 2026 Neaera Consulting LLC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The ASN.1 modules, test values and encodings in this suite are original works.
+They are written from the ITU-T Recommendations that define ASN.1 and its
+encoding rules, which the comments cite by clause number.  They copy no
+module, type or value from any other specification or test suite.
+
+This suite is not affiliated with or endorsed by ITU, ISO or IEC.  Passing it
+does not certify conformance with any Recommendation.

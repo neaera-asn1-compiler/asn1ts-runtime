@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+coverage/
+
+# The example installs the library from this folder, so its lock file would only record local paths
+example/package-lock.json
+
+# npm
+*.tgz
+npm-debug.log*
+.npm/
+.eslintcache
+
+# Editors and IDEs
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,130 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitEnumerated	Color	red	uper	80	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Color	red	aper	80	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Color	red	oer	02	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Color	red	der	0A0102	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Color	green	uper	00	"green"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Color	green	aper	00	"green"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Color	green	oer	00	"green"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Color	green	der	0A0100	"green"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Grade	lowest-number	uper	00	"compost"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Grade	lowest-number	aper	00	"compost"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Grade	lowest-number	oer	81FD	"compost"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Grade	lowest-number	der	0A01FD	"compost"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Grade	highest-number	uper	C0	"premium"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Grade	highest-number	aper	C0	"premium"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Grade	highest-number	oer	0A	"premium"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Grade	highest-number	der	0A010A	"premium"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Stall-Fruit	unnumbered-pear	uper	40	"pear"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+main	FruitEnumerated	Stall-Fruit	unnumbered-pear	aper	40	"pear"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+main	FruitEnumerated	Stall-Fruit	unnumbered-pear	oer	02	"pear"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+main	FruitEnumerated	Stall-Fruit	unnumbered-pear	der	0A0102	"pear"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+main	FruitEnumerated	Stall-Fruit	unnumbered-fig	uper	80	"fig"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+main	FruitEnumerated	Stall-Fruit	unnumbered-fig	aper	80	"fig"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+main	FruitEnumerated	Stall-Fruit	unnumbered-fig	oer	04	"fig"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+main	FruitEnumerated	Stall-Fruit	unnumbered-fig	der	0A0104	"fig"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+main	FruitEnumerated	Only-Kiwi	only-item	uper	00	"kiwi"	X.691 14.2, 11.5.4, 11.1.3.1; X.696 11.3; X.690 8.4
+main	FruitEnumerated	Only-Kiwi	only-item	aper	00	"kiwi"	X.691 14.2, 11.5.4, 11.1.3.1; X.696 11.3; X.690 8.4
+main	FruitEnumerated	Only-Kiwi	only-item	oer	00	"kiwi"	X.691 14.2, 11.5.4, 11.1.3.1; X.696 11.3; X.690 8.4
+main	FruitEnumerated	Only-Kiwi	only-item	der	0A0100	"kiwi"	X.691 14.2, 11.5.4, 11.1.3.1; X.696 11.3; X.690 8.4
+main	FruitEnumerated	Warehouse	two-octets	uper	C0	"north"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	two-octets	aper	C0	"north"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	two-octets	oer	8203E8	"north"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	two-octets	der	0A0203E8	"north"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	negative	uper	00	"south"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	negative	aper	00	"south"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	negative	oer	82FC18	"south"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	negative	der	0A02FC18	"south"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	short-form-top	uper	40	"east"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	short-form-top	aper	40	"east"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	short-form-top	oer	7F	"east"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	short-form-top	der	0A017F	"east"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	long-form-first	uper	80	"west"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	long-form-first	aper	80	"west"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	long-form-first	oer	820080	"west"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Warehouse	long-form-first	der	0A020080	"west"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+main	FruitEnumerated	Peel	root	uper	40	"thick"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Peel	root	aper	40	"thick"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Peel	root	oer	01	"thick"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Peel	root	der	0A0101	"thick"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Season	root	uper	40	"summer"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Season	root	aper	40	"summer"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Season	root	oer	01	"summer"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Season	root	der	0A0101	"summer"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Season	first-addition	uper	80	"autumn"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.6
+main	FruitEnumerated	Season	first-addition	aper	80	"autumn"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.6
+main	FruitEnumerated	Season	first-addition	oer	02	"autumn"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.6
+main	FruitEnumerated	Season	first-addition	der	0A0102	"autumn"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.6
+main	FruitEnumerated	Season	numbered-addition	uper	81	"winter"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Season	numbered-addition	aper	81	"winter"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Season	numbered-addition	oer	07	"winter"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Season	numbered-addition	der	0A0107	"winter"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Box-Size	addition-below-root	uper	80	"medium"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.4
+main	FruitEnumerated	Box-Size	addition-below-root	aper	80	"medium"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.4
+main	FruitEnumerated	Box-Size	addition-below-root	oer	05	"medium"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.4
+main	FruitEnumerated	Box-Size	addition-below-root	der	0A0105	"medium"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.4
+main	FruitEnumerated	Varietal	root	uper	00	"v0"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	root	aper	00	"v0"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	root	oer	00	"v0"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	root	der	0A0100	"v0"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	last-small-index	uper	BF	"a64"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	last-small-index	aper	BF	"a64"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	last-small-index	oer	40	"a64"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	last-small-index	der	0A0140	"a64"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	first-long-index	uper	C05000	"a65"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	first-long-index	aper	C00140	"a65"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	first-long-index	oer	41	"a65"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	first-long-index	der	0A0141	"a65"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	last-addition	uper	C05080	"a67"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	last-addition	aper	C00142	"a67"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	last-addition	oer	43	"a67"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Varietal	last-addition	der	0A0143	"a67"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+main	FruitEnumerated	Warm-Color	red	uper	80	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11; X.690 8.4
+main	FruitEnumerated	Warm-Color	red	aper	80	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11; X.690 8.4
+main	FruitEnumerated	Warm-Color	red	oer	02	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11; X.690 8.4
+main	FruitEnumerated	Warm-Color	red	der	0A0102	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11; X.690 8.4
+main	FruitEnumerated	Stall-Sign	defaults-absent	uper	08	{"season":"summer"}	X.691 19; X.696 16; X.690 8.9
+main	FruitEnumerated	Stall-Sign	defaults-absent	aper	08	{"season":"summer"}	X.691 19; X.696 16; X.690 8.9
+main	FruitEnumerated	Stall-Sign	defaults-absent	oer	0001	{"season":"summer"}	X.691 19; X.696 16; X.690 8.9
+main	FruitEnumerated	Stall-Sign	defaults-absent	der	3003820101	{"season":"summer"}	X.691 19; X.696 16; X.690 8.9
+main	FruitEnumerated	Stall-Sign	all-given	uper	F70300	{"color":"red","grade":"premium","season":"winter","size":"medium"}	X.691 19, 14; X.696 16, 11; X.690 8.9, 8.4
+main	FruitEnumerated	Stall-Sign	all-given	aper	F70300	{"color":"red","grade":"premium","season":"winter","size":"medium"}	X.691 19, 14; X.696 16, 11; X.690 8.9, 8.4
+main	FruitEnumerated	Stall-Sign	all-given	oer	E0020A0705	{"color":"red","grade":"premium","season":"winter","size":"medium"}	X.691 19, 14; X.696 16, 11; X.690 8.9, 8.4
+main	FruitEnumerated	Stall-Sign	all-given	der	300C80010281010A820107830105	{"color":"red","grade":"premium","season":"winter","size":"medium"}	X.691 19, 14; X.696 16, 11; X.690 8.9, 8.4
+main	FruitEnumerated	Stall-Fruit	sample-minimal	uper	00	"plum"	confirmed by independent implementations
+main	FruitEnumerated	Stall-Fruit	sample-minimal	aper	00	"plum"	confirmed by independent implementations
+main	FruitEnumerated	Stall-Fruit	sample-minimal	oer	00	"plum"	confirmed by independent implementations
+main	FruitEnumerated	Stall-Fruit	sample-minimal	der	0A0100	"plum"	confirmed by independent implementations
+main	FruitEnumerated	Peel	sample-minimal	uper	00	"thin"	confirmed by independent implementations
+main	FruitEnumerated	Peel	sample-minimal	aper	00	"thin"	confirmed by independent implementations
+main	FruitEnumerated	Peel	sample-minimal	oer	00	"thin"	confirmed by independent implementations
+main	FruitEnumerated	Peel	sample-minimal	der	0A0100	"thin"	confirmed by independent implementations
+main	FruitEnumerated	Season	sample-minimal	uper	00	"spring"	confirmed by independent implementations
+main	FruitEnumerated	Season	sample-minimal	aper	00	"spring"	confirmed by independent implementations
+main	FruitEnumerated	Season	sample-minimal	oer	00	"spring"	confirmed by independent implementations
+main	FruitEnumerated	Season	sample-minimal	der	0A0100	"spring"	confirmed by independent implementations
+main	FruitEnumerated	Box-Size	sample-minimal	uper	00	"small"	confirmed by independent implementations
+main	FruitEnumerated	Box-Size	sample-minimal	aper	00	"small"	confirmed by independent implementations
+main	FruitEnumerated	Box-Size	sample-minimal	oer	01	"small"	confirmed by independent implementations
+main	FruitEnumerated	Box-Size	sample-minimal	der	0A0101	"small"	confirmed by independent implementations
+main	FruitEnumerated	Box-Size	sample-full	uper	40	"large"	confirmed by independent implementations
+main	FruitEnumerated	Box-Size	sample-full	aper	40	"large"	confirmed by independent implementations
+main	FruitEnumerated	Box-Size	sample-full	oer	09	"large"	confirmed by independent implementations
+main	FruitEnumerated	Box-Size	sample-full	der	0A0109	"large"	confirmed by independent implementations
+main	FruitEnumerated	Warm-Color	sample-minimal	uper	40	"yellow"	confirmed by independent implementations
+main	FruitEnumerated	Warm-Color	sample-minimal	aper	40	"yellow"	confirmed by independent implementations
+main	FruitEnumerated	Warm-Color	sample-minimal	oer	01	"yellow"	confirmed by independent implementations
+main	FruitEnumerated	Warm-Color	sample-minimal	der	0A0101	"yellow"	confirmed by independent implementations
+main	FruitEnumerated	Stall-Sign	sample-minimal	uper	00	{"season":"spring"}	confirmed by independent implementations
+main	FruitEnumerated	Stall-Sign	sample-minimal	aper	00	{"season":"spring"}	confirmed by independent implementations
+main	FruitEnumerated	Stall-Sign	sample-minimal	oer	0000	{"season":"spring"}	confirmed by independent implementations
+main	FruitEnumerated	Stall-Sign	sample-minimal	der	3003820100	{"season":"spring"}	confirmed by independent implementations
+main	FruitEnumerated	Stall-Sign	sample-full	uper	F6A0	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations
+main	FruitEnumerated	Stall-Sign	sample-full	aper	F6A0	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations
+main	FruitEnumerated	Stall-Sign	sample-full	oer	E0020A0109	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations
+main	FruitEnumerated	Stall-Sign	sample-full	der	300C80010281010A820101830109	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations
+decode-only	FruitEnumerated	Color	long-form	oer	8102	"red"	X.696 11.4 note 2, 31.5
+decode-only	FruitEnumerated	Color	long-form-two-octets	oer	820002	"red"	X.696 11.4 note 2, 31.5
+reject	FruitEnumerated	Color	index-3	uper	C0		X.691 14.2, 11.5.6
+reject	FruitEnumerated	Color	number-3	oer	03		X.696 11.1; X.680 20
+reject	FruitEnumerated	Color	number-3	ber	0A0103		X.690 8.4; X.680 20

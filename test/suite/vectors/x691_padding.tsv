@@ -1,0 +1,68 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitPadding	Peel-Note	empty-note	uper	84	{"washed":true,"note":"","waxed":true}	X.691 19, 12, 17.8, 11.9.3.3, 11.5.6, 11.5.7.1; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Peel-Note	empty-note	aper	84	{"washed":true,"note":"","waxed":true}	X.691 19, 12, 17.8, 11.9.3.3, 11.5.6, 11.5.7.1; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Peel-Note	empty-note	oer	FF00FF	{"washed":true,"note":"","waxed":true}	X.691 19, 12, 17.8, 11.9.3.3, 11.5.6, 11.5.7.1; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Peel-Note	short-note	uper	950D90	{"washed":true,"note":"A1B2","waxed":false}	X.691 19, 12, 17.8, 11.9.3.3, 11.5.6, 11.5.7.1; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Peel-Note	short-note	aper	90A1B200	{"washed":true,"note":"A1B2","waxed":false}	X.691 19, 12, 17.8, 11.9.3.3, 11.5.6, 11.5.7.1; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Peel-Note	short-note	oer	FF02A1B200	{"washed":true,"note":"A1B2","waxed":false}	X.691 19, 12, 17.8, 11.9.3.3, 11.5.6, 11.5.7.1; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Rind-Note	empty-note	uper	8040	{"washed":true,"note":"","waxed":true}	X.691 19, 12, 17.8, 11.9.3.5, 11.9.3.6, 11.9.4.2; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Rind-Note	empty-note	aper	800080	{"washed":true,"note":"","waxed":true}	X.691 19, 12, 17.8, 11.9.3.5, 11.9.3.6, 11.9.4.2; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Rind-Note	empty-note	oer	FF00FF	{"washed":true,"note":"","waxed":true}	X.691 19, 12, 17.8, 11.9.3.5, 11.9.3.6, 11.9.4.2; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Rind-Note	short-note	uper	0150D940	{"washed":false,"note":"A1B2","waxed":true}	X.691 19, 12, 17.8, 11.9.3.5, 11.9.3.6, 11.9.4.2; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Rind-Note	short-note	aper	0002A1B280	{"washed":false,"note":"A1B2","waxed":true}	X.691 19, 12, 17.8, 11.9.3.5, 11.9.3.6, 11.9.4.2; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Rind-Note	short-note	oer	0002A1B2FF	{"washed":false,"note":"A1B2","waxed":true}	X.691 19, 12, 17.8, 11.9.3.5, 11.9.3.6, 11.9.4.2; X.696 16, 9, 14.2, 8.6
+main	FruitPadding	Pair-Code	two	uper	C68E	{"washed":true,"code":"FG"}	X.691 19, 12, 30.5.2, 30.5.6; X.696 16, 9, 27.2, 27.4 a
+main	FruitPadding	Pair-Code	two	aper	A32380	{"washed":true,"code":"FG"}	X.691 19, 12, 30.5.2, 30.5.6; X.696 16, 9, 27.2, 27.4 a
+main	FruitPadding	Pair-Code	two	oer	FF4647	{"washed":true,"code":"FG"}	X.691 19, 12, 30.5.2, 30.5.6; X.696 16, 9, 27.2, 27.4 a
+main	FruitPadding	Pair-Code-Ranged	two	uper	E347	{"washed":true,"code":"FG"}	X.691 19, 12, 30.5.2, 30.5.7, 11.9.3.3, 11.5.7.1; X.696 16, 9, 27.3, 27.4 a, 8.6
+main	FruitPadding	Pair-Code-Ranged	two	aper	C04647	{"washed":true,"code":"FG"}	X.691 19, 12, 30.5.2, 30.5.7, 11.9.3.3, 11.5.7.1; X.696 16, 9, 27.3, 27.4 a, 8.6
+main	FruitPadding	Pair-Code-Ranged	two	oer	FF024647	{"washed":true,"code":"FG"}	X.691 19, 12, 30.5.2, 30.5.7, 11.9.3.3, 11.5.7.1; X.696 16, 9, 27.3, 27.4 a, 8.6
+main	FruitPadding	Pair-Code-Ranged	one	uper	A300	{"washed":true,"code":"F"}	X.691 19, 12, 30.5.2, 30.5.7, 11.9.3.3, 11.5.7.1; X.696 16, 9, 27.3, 27.4 a, 8.6
+main	FruitPadding	Pair-Code-Ranged	one	aper	8046	{"washed":true,"code":"F"}	X.691 19, 12, 30.5.2, 30.5.7, 11.9.3.3, 11.5.7.1; X.696 16, 9, 27.3, 27.4 a, 8.6
+main	FruitPadding	Pair-Code-Ranged	one	oer	FF0146	{"washed":true,"code":"F"}	X.691 19, 12, 30.5.2, 30.5.7, 11.9.3.3, 11.5.7.1; X.696 16, 9, 27.3, 27.4 a, 8.6
+main	FruitPadding	Wide-Count	lower-bound	uper	0000000000000000	1	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	lower-bound	aper	0000	1	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	lower-bound	oer	0000000000000001	1	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	one-octet-top	uper	00000000000000FF	256	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	one-octet-top	aper	00FF	256	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	one-octet-top	oer	0000000000000100	256	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	two-octets	uper	0000000000000100	257	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	two-octets	aper	200100	257	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	two-octets	oer	0000000000000101	257	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	upper-bound	uper	FFFFFFFFFFFFFFFE	18446744073709551615	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	upper-bound	aper	E0FFFFFFFFFFFFFFFE	18446744073709551615	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Wide-Count	upper-bound	oer	FFFFFFFFFFFFFFFF	18446744073709551615	X.691 13.2.5, 13.2.6 a, 11.5.6, 11.5.7.4, 11.9.3.3, 11.5.7.1; X.696 10.3 d
+main	FruitPadding	Empty-Crate	empty	uper	00	{}	X.691 19, 11.1.3.1, 11.1.4; X.696 16
+main	FruitPadding	Empty-Crate	empty	aper	00	{}	X.691 19, 11.1.3.1, 11.1.4; X.696 16
+main	FruitPadding	Empty-Crate	empty	oer		{}	X.691 19, 11.1.3.1, 11.1.4; X.696 16
+main	FruitPadding	Crate-Slot	kept	uper	00	{"kept":null}	X.691 23.4, 23.5, 23.8, 11.6.1, 11.2.1, 11.1.3.1, 11.1.4; X.696 20.1, 20.2, 30, 8.7.2, 10.3 a
+main	FruitPadding	Crate-Slot	kept	aper	00	{"kept":null}	X.691 23.4, 23.5, 23.8, 11.6.1, 11.2.1, 11.1.3.1, 11.1.4; X.696 20.1, 20.2, 30, 8.7.2, 10.3 a
+main	FruitPadding	Crate-Slot	kept	oer	80	{"kept":null}	X.691 23.4, 23.5, 23.8, 11.6.1, 11.2.1, 11.1.3.1, 11.1.4; X.696 20.1, 20.2, 30, 8.7.2, 10.3 a
+main	FruitPadding	Crate-Slot	empty	uper	800100	{"empty":{}}	X.691 23.4, 23.5, 23.8, 11.6.1, 11.2.1, 11.1.3.1, 11.1.4; X.696 20.1, 20.2, 30, 8.7.2, 10.3 a
+main	FruitPadding	Crate-Slot	empty	aper	800100	{"empty":{}}	X.691 23.4, 23.5, 23.8, 11.6.1, 11.2.1, 11.1.3.1, 11.1.4; X.696 20.1, 20.2, 30, 8.7.2, 10.3 a
+main	FruitPadding	Crate-Slot	empty	oer	8100	{"empty":{}}	X.691 23.4, 23.5, 23.8, 11.6.1, 11.2.1, 11.1.3.1, 11.1.4; X.696 20.1, 20.2, 30, 8.7.2, 10.3 a
+main	FruitPadding	Crate-Slot	lid	uper	810100	{"lid":4}	X.691 23.4, 23.5, 23.8, 11.6.1, 11.2.1, 11.1.3.1, 11.1.4; X.696 20.1, 20.2, 30, 8.7.2, 10.3 a; X.691 13.2.1
+main	FruitPadding	Crate-Slot	lid	aper	810100	{"lid":4}	X.691 23.4, 23.5, 23.8, 11.6.1, 11.2.1, 11.1.3.1, 11.1.4; X.696 20.1, 20.2, 30, 8.7.2, 10.3 a; X.691 13.2.1
+main	FruitPadding	Crate-Slot	lid	oer	820104	{"lid":4}	X.691 23.4, 23.5, 23.8, 11.6.1, 11.2.1, 11.1.3.1, 11.1.4; X.696 20.1, 20.2, 30, 8.7.2, 10.3 a; X.691 13.2.1
+main	FruitPadding	Peel-Note	sample-minimal	uper	00	{"washed":false,"note":"","waxed":false}	confirmed by independent implementations
+main	FruitPadding	Peel-Note	sample-minimal	oer	000000	{"washed":false,"note":"","waxed":false}	confirmed by independent implementations
+main	FruitPadding	Peel-Note	sample-full	uper	C00810182028303844	{"washed":true,"note":"0102030405060708","waxed":true}	confirmed by independent implementations
+main	FruitPadding	Peel-Note	sample-full	oer	FF080102030405060708FF	{"washed":true,"note":"0102030405060708","waxed":true}	confirmed by independent implementations
+main	FruitPadding	Rind-Note	sample-minimal	uper	0000	{"washed":false,"note":"","waxed":false}	confirmed by independent implementations
+main	FruitPadding	Rind-Note	sample-minimal	aper	000000	{"washed":false,"note":"","waxed":false}	confirmed by independent implementations
+main	FruitPadding	Rind-Note	sample-minimal	oer	000000	{"washed":false,"note":"","waxed":false}	confirmed by independent implementations
+main	FruitPadding	Rind-Note	sample-full	uper	84008101820283038440	{"washed":true,"note":"0102030405060708","waxed":true}	confirmed by independent implementations
+main	FruitPadding	Rind-Note	sample-full	aper	8008010203040506070880	{"washed":true,"note":"0102030405060708","waxed":true}	confirmed by independent implementations
+main	FruitPadding	Rind-Note	sample-full	oer	FF080102030405060708FF	{"washed":true,"note":"0102030405060708","waxed":true}	confirmed by independent implementations
+main	FruitPadding	Pair-Code	sample-minimal	uper	3062	{"washed":false,"code":"01"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code	sample-minimal	aper	181880	{"washed":false,"code":"01"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code	sample-minimal	oer	003031	{"washed":false,"code":"01"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code	sample-full	uper	B062	{"washed":true,"code":"01"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code	sample-full	aper	981880	{"washed":true,"code":"01"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code	sample-full	oer	FF3031	{"washed":true,"code":"01"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code-Ranged	sample-minimal	uper	1800	{"washed":false,"code":"0"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code-Ranged	sample-minimal	aper	0030	{"washed":false,"code":"0"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code-Ranged	sample-minimal	oer	000130	{"washed":false,"code":"0"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code-Ranged	sample-full	uper	D831	{"washed":true,"code":"01"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code-Ranged	sample-full	aper	C03031	{"washed":true,"code":"01"}	confirmed by independent implementations
+main	FruitPadding	Pair-Code-Ranged	sample-full	oer	FF023031	{"washed":true,"code":"01"}	confirmed by independent implementations

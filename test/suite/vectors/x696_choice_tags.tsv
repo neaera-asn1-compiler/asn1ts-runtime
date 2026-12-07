@@ -1,0 +1,37 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitChoiceTagsOer	Market-Stall	application-class	uper	2020A0	{"app":5}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 10.4 e; X.690 8.3
+main	FruitChoiceTagsOer	Market-Stall	application-class	aper	200105	{"app":5}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 10.4 e; X.690 8.3
+main	FruitChoiceTagsOer	Market-Stall	application-class	oer	410105	{"app":5}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 10.4 e; X.690 8.3
+main	FruitChoiceTagsOer	Market-Stall	application-class	der	6103020105	{"app":5}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 10.4 e; X.690 8.3
+main	FruitChoiceTagsOer	Market-Stall	private-class-62	uper	F0	{"priv":true}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 9; X.690 8.2
+main	FruitChoiceTagsOer	Market-Stall	private-class-62	aper	F0	{"priv":true}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 9; X.690 8.2
+main	FruitChoiceTagsOer	Market-Stall	private-class-62	oer	FEFF	{"priv":true}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 9; X.690 8.2
+main	FruitChoiceTagsOer	Market-Stall	private-class-62	der	FF3E030101FF	{"priv":true}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 9; X.690 8.2
+main	FruitChoiceTagsOer	Market-Stall	tag-63	uper	60	{"ctx":null}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4, 8.8
+main	FruitChoiceTagsOer	Market-Stall	tag-63	aper	60	{"ctx":null}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4, 8.8
+main	FruitChoiceTagsOer	Market-Stall	tag-63	oer	BF3F	{"ctx":null}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4, 8.8
+main	FruitChoiceTagsOer	Market-Stall	tag-63	der	BF3F020500	{"ctx":null}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4, 8.8
+main	FruitChoiceTagsOer	Market-Stall	tag-127	uper	8079B4E7	{"wide":"fig"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 30.5.7; X.696 27
+main	FruitChoiceTagsOer	Market-Stall	tag-127	aper	8003666967	{"wide":"fig"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 30.5.7; X.696 27
+main	FruitChoiceTagsOer	Market-Stall	tag-127	oer	BF7F03666967	{"wide":"fig"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 30.5.7; X.696 27
+main	FruitChoiceTagsOer	Market-Stall	tag-127	der	BF7F051603666967	{"wide":"fig"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 30.5.7; X.696 27
+main	FruitChoiceTagsOer	Market-Stall	tag-128	uper	A0541620	{"wider":"A0B1"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 17.8; X.696 14.2
+main	FruitChoiceTagsOer	Market-Stall	tag-128	aper	A002A0B1	{"wider":"A0B1"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 17.8; X.696 14.2
+main	FruitChoiceTagsOer	Market-Stall	tag-128	oer	BF810002A0B1	{"wider":"A0B1"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 17.8; X.696 14.2
+main	FruitChoiceTagsOer	Market-Stall	tag-128	der	BF8100040402A0B1	{"wider":"A0B1"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 17.8; X.696 14.2
+main	FruitChoiceTagsOer	Market-Stall	tag-16384	uper	C08E0CAC2E40	{"widest":"pear"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 30.6; X.696 27.3
+main	FruitChoiceTagsOer	Market-Stall	tag-16384	aper	C00470656172	{"widest":"pear"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 30.6; X.696 27.3
+main	FruitChoiceTagsOer	Market-Stall	tag-16384	oer	BF8180000470656172	{"widest":"pear"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 30.6; X.696 27.3
+main	FruitChoiceTagsOer	Market-Stall	tag-16384	der	BF818000060C0470656172	{"widest":"pear"}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 8.7.2.3; X.690 8.1.2.4; X.691 30.6; X.696 27.3
+main	FruitChoiceTagsOer	Market-Stall	universal-class	uper	0E	{"plain":7}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 10.3 a; X.690 8.3
+main	FruitChoiceTagsOer	Market-Stall	universal-class	aper	0E	{"plain":7}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 10.3 a; X.690 8.3
+main	FruitChoiceTagsOer	Market-Stall	universal-class	oer	0207	{"plain":7}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 10.3 a; X.690 8.3
+main	FruitChoiceTagsOer	Market-Stall	universal-class	der	020107	{"plain":7}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 10.3 a; X.690 8.3
+main	FruitChoiceTagsOer	Market-Stall	explicit-choice	uper	50	{"boxed":{"packed":null}}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 20.1 note 2; X.680 31.2.7 c
+main	FruitChoiceTagsOer	Market-Stall	explicit-choice	aper	50	{"boxed":{"packed":null}}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 20.1 note 2; X.680 31.2.7 c
+main	FruitChoiceTagsOer	Market-Stall	explicit-choice	oer	8581	{"boxed":{"packed":null}}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 20.1 note 2; X.680 31.2.7 c
+main	FruitChoiceTagsOer	Market-Stall	explicit-choice	der	A504A1020500	{"boxed":{"packed":null}}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 20.1 note 2; X.680 31.2.7 c
+main	FruitChoiceTagsOer	Market-Stall	sample-minimal	oer	410100	{"app":0}	confirmed by independent implementations
+main	FruitChoiceTagsOer	Market-Stall	sample-minimal	der	6103020100	{"app":0}	confirmed by independent implementations
+main	FruitChoiceTagsOer	Market-Stall	sample-full	oer	41012A	{"app":42}	confirmed by independent implementations
+main	FruitChoiceTagsOer	Market-Stall	sample-full	der	610302012A	{"app":42}	confirmed by independent implementations

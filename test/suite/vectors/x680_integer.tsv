@@ -1,0 +1,424 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitInteger	Seed-Count	named-number	uper	010C	12	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	named-number	aper	010C	12	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	named-number	oer	010C	12	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	named-number	der	02010C	12	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	negative-name	uper	01FF	-1	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	negative-name	aper	01FF	-1	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	negative-name	oer	01FF	-1	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	negative-name	der	0201FF	-1	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	unnamed	uper	0107	7	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	unnamed	aper	0107	7	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	unnamed	oer	0107	7	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Seed-Count	unnamed	der	020107	7	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Box-Count	upper-bound	uper	C0	48	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Box-Count	upper-bound	aper	C0	48	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Box-Count	upper-bound	oer	30	48	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Box-Count	upper-bound	der	020130	48	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Harvest-Total	zero	uper	0100	0	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	zero	aper	0100	0	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	zero	oer	0100	0	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	zero	der	020100	0	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	plus-128	uper	020080	128	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	plus-128	aper	020080	128	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	plus-128	oer	020080	128	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	plus-128	der	02020080	128	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	minus-129	uper	02FF7F	-129	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	minus-129	aper	02FF7F	-129	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	minus-129	oer	02FF7F	-129	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	minus-129	der	0202FF7F	-129	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int32-low	uper	0480000000	-2147483648	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int32-low	aper	0480000000	-2147483648	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int32-low	oer	0480000000	-2147483648	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int32-low	der	020480000000	-2147483648	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int64-high	uper	087FFFFFFFFFFFFFFF	9223372036854775807	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int64-high	aper	087FFFFFFFFFFFFFFF	9223372036854775807	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int64-high	oer	087FFFFFFFFFFFFFFF	9223372036854775807	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int64-high	der	02087FFFFFFFFFFFFFFF	9223372036854775807	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int64-low	uper	088000000000000000	-9223372036854775808	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int64-low	aper	088000000000000000	-9223372036854775808	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int64-low	oer	088000000000000000	-9223372036854775808	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	int64-low	der	02088000000000000000	-9223372036854775808	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	uint64-high	uper	0900FFFFFFFFFFFFFFFF	18446744073709551615	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	uint64-high	aper	0900FFFFFFFFFFFFFFFF	18446744073709551615	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	uint64-high	oer	0900FFFFFFFFFFFFFFFF	18446744073709551615	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	uint64-high	der	020900FFFFFFFFFFFFFFFF	18446744073709551615	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	beyond-uint128	uper	110100000000000000000000000000000000	340282366920938463463374607431768211456	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	beyond-uint128	aper	110100000000000000000000000000000000	340282366920938463463374607431768211456	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	beyond-uint128	oer	110100000000000000000000000000000000	340282366920938463463374607431768211456	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Harvest-Total	beyond-uint128	der	02110100000000000000000000000000000000	340282366920938463463374607431768211456	X.691 13.2.4, 11.8, 11.4; X.696 10.4 e, 31.4; X.690 8.3
+main	FruitInteger	Crate-Version	only-value	uper	00	3	X.691 13.2.1, 11.1.3.1; X.696 10.3 a
+main	FruitInteger	Crate-Version	only-value	aper	00	3	X.691 13.2.1, 11.1.3.1; X.696 10.3 a
+main	FruitInteger	Crate-Version	only-value	oer	03	3	X.691 13.2.1, 11.1.3.1; X.696 10.3 a
+main	FruitInteger	Crate-Version	only-value	der	020103	3	X.691 13.2.1, 11.1.3.1; X.696 10.3 a
+main	FruitInteger	Pick-Range-One	only-value	uper	00	7	X.691 11.5.4, 11.1.3.1; X.696 10.3 a
+main	FruitInteger	Pick-Range-One	only-value	aper	00	7	X.691 11.5.4, 11.1.3.1; X.696 10.3 a
+main	FruitInteger	Pick-Range-One	only-value	oer	07	7	X.691 11.5.4, 11.1.3.1; X.696 10.3 a
+main	FruitInteger	Pick-Range-One	only-value	der	020107	7	X.691 11.5.4, 11.1.3.1; X.696 10.3 a
+main	FruitInteger	Pick-Range-2	lower-bound	uper	00	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-2	lower-bound	aper	00	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-2	lower-bound	oer	00	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-2	lower-bound	der	020100	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-2	upper-bound	uper	80	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-2	upper-bound	aper	80	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-2	upper-bound	oer	01	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-2	upper-bound	der	020101	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-255	lower-bound	uper	00	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-255	lower-bound	aper	00	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-255	lower-bound	oer	01	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-255	lower-bound	der	020101	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-255	upper-bound	uper	FE	255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-255	upper-bound	aper	FE	255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-255	upper-bound	oer	FF	255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-255	upper-bound	der	020200FF	255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-256	upper-bound	uper	FF	255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-256	upper-bound	aper	FF	255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-256	upper-bound	oer	FF	255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-256	upper-bound	der	020200FF	255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-257	lower-bound	uper	0000	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-257	lower-bound	aper	0000	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-257	lower-bound	oer	0000	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-257	lower-bound	der	020100	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-257	upper-bound	uper	8000	256	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-257	upper-bound	aper	0100	256	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-257	upper-bound	oer	0100	256	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-257	upper-bound	der	02020100	256	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-64K	upper-bound	uper	FFFF	65535	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-64K	upper-bound	aper	FFFF	65535	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-64K	upper-bound	oer	FFFF	65535	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-64K	upper-bound	der	020300FFFF	65535	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-Above-64K	lower-bound	uper	000000	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	lower-bound	aper	0000	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	lower-bound	oer	00000000	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	lower-bound	der	020100	0	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	two-octets	uper	008000	256	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	two-octets	aper	400100	256	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	two-octets	oer	00000100	256	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	two-octets	der	02020100	256	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	upper-bound	uper	800000	65536	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	upper-bound	aper	80010000	65536	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	upper-bound	oer	00010000	65536	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Above-64K	upper-bound	der	0203010000	65536	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.691 13.2.6 a
+main	FruitInteger	Pick-Range-Offset	lower-bound	uper	00	1000	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-Offset	lower-bound	aper	00	1000	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-Offset	lower-bound	oer	03E8	1000	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-Offset	lower-bound	der	020203E8	1000	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-Offset	upper-bound	uper	FF	1255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-Offset	upper-bound	aper	FF	1255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-Offset	upper-bound	oer	04E7	1255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Pick-Range-Offset	upper-bound	der	020204E7	1255	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Oer-Unsigned-1	upper-bound	uper	FF	255	X.691 11.5.6, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitInteger	Oer-Unsigned-1	upper-bound	aper	FF	255	X.691 11.5.6, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitInteger	Oer-Unsigned-1	upper-bound	oer	FF	255	X.691 11.5.6, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitInteger	Oer-Unsigned-1	upper-bound	der	020200FF	255	X.691 11.5.6, 11.5.7.2; X.696 10.3 a; X.690 8.3
+main	FruitInteger	Oer-Unsigned-2	upper-bound	uper	8000	256	X.691 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+main	FruitInteger	Oer-Unsigned-2	upper-bound	aper	0100	256	X.691 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+main	FruitInteger	Oer-Unsigned-2	upper-bound	oer	0100	256	X.691 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+main	FruitInteger	Oer-Unsigned-2	upper-bound	der	02020100	256	X.691 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+main	FruitInteger	Oer-Unsigned-2-Top	upper-bound	uper	FFFF	65535	X.691 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+main	FruitInteger	Oer-Unsigned-2-Top	upper-bound	aper	FFFF	65535	X.691 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+main	FruitInteger	Oer-Unsigned-2-Top	upper-bound	oer	FFFF	65535	X.691 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+main	FruitInteger	Oer-Unsigned-2-Top	upper-bound	der	020300FFFF	65535	X.691 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+main	FruitInteger	Oer-Unsigned-4	upper-bound	uper	800000	65536	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 c; X.690 8.3
+main	FruitInteger	Oer-Unsigned-4	upper-bound	aper	80010000	65536	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 c; X.690 8.3
+main	FruitInteger	Oer-Unsigned-4	upper-bound	oer	00010000	65536	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 c; X.690 8.3
+main	FruitInteger	Oer-Unsigned-4	upper-bound	der	0203010000	65536	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 c; X.690 8.3
+main	FruitInteger	Oer-Unsigned-4-Top	upper-bound	uper	FFFFFFFF	4294967295	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 c; X.690 8.3
+main	FruitInteger	Oer-Unsigned-4-Top	upper-bound	aper	C0FFFFFFFF	4294967295	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 c; X.690 8.3
+main	FruitInteger	Oer-Unsigned-4-Top	upper-bound	oer	FFFFFFFF	4294967295	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 c; X.690 8.3
+main	FruitInteger	Oer-Unsigned-4-Top	upper-bound	der	020500FFFFFFFF	4294967295	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 c; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8	upper-bound	uper	8000000000	4294967296	X.691 11.5.6, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8	upper-bound	aper	800100000000	4294967296	X.691 11.5.6, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8	upper-bound	oer	0000000100000000	4294967296	X.691 11.5.6, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8	upper-bound	der	02050100000000	4294967296	X.691 11.5.6, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8-Top	lower-bound	uper	0000000000000000	0	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8-Top	lower-bound	aper	0000	0	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8-Top	lower-bound	oer	0000000000000000	0	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8-Top	lower-bound	der	020100	0	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8-Top	upper-bound	uper	FFFFFFFFFFFFFFFF	18446744073709551615	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8-Top	upper-bound	aper	E0FFFFFFFFFFFFFFFF	18446744073709551615	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8-Top	upper-bound	oer	FFFFFFFFFFFFFFFF	18446744073709551615	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-8-Top	upper-bound	der	020900FFFFFFFFFFFFFFFF	18446744073709551615	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.3 d; X.690 8.3
+main	FruitInteger	Oer-Unsigned-Beyond	small	uper	000000000000000280	5	X.691 11.5.6, 13.2.6 a; X.696 10.3 e
+main	FruitInteger	Oer-Unsigned-Beyond	small	aper	0005	5	X.691 11.5.6, 13.2.6 a; X.696 10.3 e
+main	FruitInteger	Oer-Unsigned-Beyond	small	oer	0105	5	X.691 11.5.6, 13.2.6 a; X.696 10.3 e
+main	FruitInteger	Oer-Unsigned-Beyond	small	der	020105	5	X.691 11.5.6, 13.2.6 a; X.696 10.3 e
+main	FruitInteger	Oer-Unsigned-Beyond	upper-bound	uper	800000000000000000	18446744073709551616	X.691 11.5.6, 13.2.6 a; X.696 10.3 e
+main	FruitInteger	Oer-Unsigned-Beyond	upper-bound	aper	80010000000000000000	18446744073709551616	X.691 11.5.6, 13.2.6 a; X.696 10.3 e
+main	FruitInteger	Oer-Unsigned-Beyond	upper-bound	oer	09010000000000000000	18446744073709551616	X.691 11.5.6, 13.2.6 a; X.696 10.3 e
+main	FruitInteger	Oer-Unsigned-Beyond	upper-bound	der	0209010000000000000000	18446744073709551616	X.691 11.5.6, 13.2.6 a; X.696 10.3 e
+main	FruitInteger	Oer-Signed-1	lower-bound	uper	00	-128	X.691 11.5.7.2; X.696 10.4 a
+main	FruitInteger	Oer-Signed-1	lower-bound	aper	00	-128	X.691 11.5.7.2; X.696 10.4 a
+main	FruitInteger	Oer-Signed-1	lower-bound	oer	80	-128	X.691 11.5.7.2; X.696 10.4 a
+main	FruitInteger	Oer-Signed-1	lower-bound	der	020180	-128	X.691 11.5.7.2; X.696 10.4 a
+main	FruitInteger	Oer-Signed-2	lower-bound	uper	0000	-129	X.691 11.5.6, 11.5.7.3; X.696 10.4 b
+main	FruitInteger	Oer-Signed-2	lower-bound	aper	0000	-129	X.691 11.5.6, 11.5.7.3; X.696 10.4 b
+main	FruitInteger	Oer-Signed-2	lower-bound	oer	FF7F	-129	X.691 11.5.6, 11.5.7.3; X.696 10.4 b
+main	FruitInteger	Oer-Signed-2	lower-bound	der	0202FF7F	-129	X.691 11.5.6, 11.5.7.3; X.696 10.4 b
+main	FruitInteger	Oer-Signed-2-Top	lower-bound	uper	0000	-32768	X.691 11.5.7.3; X.696 10.4 b; X.690 8.3
+main	FruitInteger	Oer-Signed-2-Top	lower-bound	aper	0000	-32768	X.691 11.5.7.3; X.696 10.4 b; X.690 8.3
+main	FruitInteger	Oer-Signed-2-Top	lower-bound	oer	8000	-32768	X.691 11.5.7.3; X.696 10.4 b; X.690 8.3
+main	FruitInteger	Oer-Signed-2-Top	lower-bound	der	02028000	-32768	X.691 11.5.7.3; X.696 10.4 b; X.690 8.3
+main	FruitInteger	Oer-Signed-4	upper-bound	uper	800000	32768	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 c; X.690 8.3
+main	FruitInteger	Oer-Signed-4	upper-bound	aper	80010000	32768	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 c; X.690 8.3
+main	FruitInteger	Oer-Signed-4	upper-bound	oer	00008000	32768	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 c; X.690 8.3
+main	FruitInteger	Oer-Signed-4	upper-bound	der	0203008000	32768	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 c; X.690 8.3
+main	FruitInteger	Oer-Signed-4-Top	lower-bound	uper	00000000	-2147483648	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 c; X.690 8.3
+main	FruitInteger	Oer-Signed-4-Top	lower-bound	aper	0000	-2147483648	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 c; X.690 8.3
+main	FruitInteger	Oer-Signed-4-Top	lower-bound	oer	80000000	-2147483648	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 c; X.690 8.3
+main	FruitInteger	Oer-Signed-4-Top	lower-bound	der	020480000000	-2147483648	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 c; X.690 8.3
+main	FruitInteger	Oer-Signed-8	lower-bound	uper	0000000000	-2147483649	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 d; X.690 8.3
+main	FruitInteger	Oer-Signed-8	lower-bound	aper	0000	-2147483649	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 d; X.690 8.3
+main	FruitInteger	Oer-Signed-8	lower-bound	oer	FFFFFFFF7FFFFFFF	-2147483649	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 d; X.690 8.3
+main	FruitInteger	Oer-Signed-8	lower-bound	der	0205FF7FFFFFFF	-2147483649	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 d; X.690 8.3
+main	FruitInteger	Oer-Signed-8-Top	lower-bound	uper	0000000000000000	-9223372036854775808	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 d; X.690 8.3
+main	FruitInteger	Oer-Signed-8-Top	lower-bound	aper	0000	-9223372036854775808	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 d; X.690 8.3
+main	FruitInteger	Oer-Signed-8-Top	lower-bound	oer	8000000000000000	-9223372036854775808	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 d; X.690 8.3
+main	FruitInteger	Oer-Signed-8-Top	lower-bound	der	02088000000000000000	-9223372036854775808	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 d; X.690 8.3
+main	FruitInteger	Oer-Signed-Beyond	lower-bound	uper	0000000000000000	-9223372036854775809	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 e
+main	FruitInteger	Oer-Signed-Beyond	lower-bound	aper	0000	-9223372036854775809	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 e
+main	FruitInteger	Oer-Signed-Beyond	lower-bound	oer	09FF7FFFFFFFFFFFFFFF	-9223372036854775809	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 e
+main	FruitInteger	Oer-Signed-Beyond	lower-bound	der	0209FF7FFFFFFFFFFFFFFF	-9223372036854775809	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 e
+main	FruitInteger	Oer-Signed-Beyond	upper-bound	uper	8000000000000001	0	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 e
+main	FruitInteger	Oer-Signed-Beyond	upper-bound	aper	E08000000000000001	0	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 e
+main	FruitInteger	Oer-Signed-Beyond	upper-bound	oer	0100	0	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 e
+main	FruitInteger	Oer-Signed-Beyond	upper-bound	der	020100	0	X.691 11.5.6, 11.5.7.4, 13.2.6 a; X.696 10.4 e
+main	FruitInteger	Frost-Depth	lower-bound	uper	00	-60	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Frost-Depth	lower-bound	aper	00	-60	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Frost-Depth	lower-bound	oer	C4	-60	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Frost-Depth	lower-bound	der	0201C4	-60	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Frost-Depth	upper-bound	uper	EC	-1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Frost-Depth	upper-bound	aper	EC	-1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Frost-Depth	upper-bound	oer	FF	-1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Frost-Depth	upper-bound	der	0201FF	-1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Seeds-Planted	lower-bound	uper	0100	0	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Seeds-Planted	lower-bound	aper	0100	0	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Seeds-Planted	lower-bound	oer	0100	0	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Seeds-Planted	lower-bound	der	020100	0	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Seeds-Planted	two-octets	uper	020100	256	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Seeds-Planted	two-octets	aper	020100	256	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Seeds-Planted	two-octets	oer	020100	256	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Seeds-Planted	two-octets	der	02020100	256	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Degrees-Above-Freezing	lower-bound	uper	0100	-40	X.691 13.2.3, 11.7; X.696 10.4 e
+main	FruitInteger	Degrees-Above-Freezing	lower-bound	aper	0100	-40	X.691 13.2.3, 11.7; X.696 10.4 e
+main	FruitInteger	Degrees-Above-Freezing	lower-bound	oer	01D8	-40	X.691 13.2.3, 11.7; X.696 10.4 e
+main	FruitInteger	Degrees-Above-Freezing	lower-bound	der	0201D8	-40	X.691 13.2.3, 11.7; X.696 10.4 e
+main	FruitInteger	Degrees-Above-Freezing	above-zero	uper	017F	87	X.691 13.2.3, 11.7; X.696 10.4 e
+main	FruitInteger	Degrees-Above-Freezing	above-zero	aper	017F	87	X.691 13.2.3, 11.7; X.696 10.4 e
+main	FruitInteger	Degrees-Above-Freezing	above-zero	oer	0157	87	X.691 13.2.3, 11.7; X.696 10.4 e
+main	FruitInteger	Degrees-Above-Freezing	above-zero	der	020157	87	X.691 13.2.3, 11.7; X.696 10.4 e
+main	FruitInteger	Grams-From-Target	lower-bound	uper	0100	5	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Grams-From-Target	lower-bound	aper	0100	5	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Grams-From-Target	lower-bound	oer	0105	5	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Grams-From-Target	lower-bound	der	020105	5	X.691 13.2.3, 11.7; X.696 10.3 e
+main	FruitInteger	Days-Late	upper-bound	uper	011E	30	X.691 13.2.4; X.696 10.4 e
+main	FruitInteger	Days-Late	upper-bound	aper	011E	30	X.691 13.2.4; X.696 10.4 e
+main	FruitInteger	Days-Late	upper-bound	oer	011E	30	X.691 13.2.4; X.696 10.4 e
+main	FruitInteger	Days-Late	upper-bound	der	02011E	30	X.691 13.2.4; X.696 10.4 e
+main	FruitInteger	Days-Late	negative	uper	01FF	-1	X.691 13.2.4; X.696 10.4 e
+main	FruitInteger	Days-Late	negative	aper	01FF	-1	X.691 13.2.4; X.696 10.4 e
+main	FruitInteger	Days-Late	negative	oer	01FF	-1	X.691 13.2.4; X.696 10.4 e
+main	FruitInteger	Days-Late	negative	der	0201FF	-1	X.691 13.2.4; X.696 10.4 e
+main	FruitInteger	Open-Ended	lowest	uper	00	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Open-Ended	lowest	aper	00	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Open-Ended	lowest	oer	01	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Open-Ended	lowest	der	020101	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Open-Ended	highest	uper	80	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Open-Ended	highest	aper	80	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Open-Ended	highest	oer	09	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Open-Ended	highest	der	020109	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Lower-Open	highest	uper	90	10	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Lower-Open	highest	aper	90	10	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Lower-Open	highest	oer	0A	10	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Lower-Open	highest	der	02010A	10	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Upper-Open	highest	uper	90	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Upper-Open	highest	aper	90	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Upper-Open	highest	oer	09	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Upper-Open	highest	der	020109	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.680 51.4
+main	FruitInteger	Shelf	highest	uper	E0	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Shelf	highest	aper	E0	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Shelf	highest	oer	09	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Shelf	highest	der	020109	9	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3
+main	FruitInteger	Tray-Slots	root-top	uper	78	15	X.691 13.1, 13.2.2; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots	root-top	aper	78	15	X.691 13.1, 13.2.2; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots	root-top	oer	010F	15	X.691 13.1, 13.2.2; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots	root-top	der	02010F	15	X.691 13.1, 13.2.2; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots	outside-root	uper	808800	16	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots	outside-root	aper	800110	16	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots	outside-root	oer	0110	16	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots	outside-root	der	020110	16	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Added	addition	uper	808800	16	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Added	addition	aper	800110	16	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Added	addition	oer	0110	16	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Added	addition	der	020110	16	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Added	addition-top	uper	808F80	31	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Added	addition-top	aper	80011F	31	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Added	addition-top	oer	011F	31	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Added	addition-top	der	02011F	31	X.691 13.1, 13.2.4; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Unbounded	in-root	uper	008280	5	X.691 13.1, 13.2.3; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Unbounded	in-root	aper	000105	5	X.691 13.1, 13.2.3; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Unbounded	in-root	oer	0105	5	X.691 13.1, 13.2.3; X.696 10.4 note 2
+main	FruitInteger	Tray-Slots-Unbounded	in-root	der	020105	5	X.691 13.1, 13.2.3; X.696 10.4 note 2
+main	FruitInteger	Sizes-Sold	lowest	uper	00	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.696 8.2.7
+main	FruitInteger	Sizes-Sold	lowest	aper	00	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.696 8.2.7
+main	FruitInteger	Sizes-Sold	lowest	oer	01	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.696 8.2.7
+main	FruitInteger	Sizes-Sold	lowest	der	020101	1	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.696 8.2.7
+main	FruitInteger	Sizes-Sold	highest	uper	98	20	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.696 8.2.7
+main	FruitInteger	Sizes-Sold	highest	aper	98	20	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.696 8.2.7
+main	FruitInteger	Sizes-Sold	highest	oer	14	20	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.696 8.2.7
+main	FruitInteger	Sizes-Sold	highest	der	020114	20	X.691 13.2.2, 11.5.6, 11.5.7, 11.3; X.696 10.3, 10.4; X.690 8.3; X.696 8.2.7
+main	FruitInteger	Orchard-Count	trees-only	uper	0800	{"trees":256}	X.691 19.2, 19.3; X.696 16.2; X.690 8.9
+main	FruitInteger	Orchard-Count	trees-only	aper	000100	{"trees":256}	X.691 19.2, 19.3; X.696 16.2; X.690 8.9
+main	FruitInteger	Orchard-Count	trees-only	oer	000100	{"trees":256}	X.691 19.2, 19.3; X.696 16.2; X.690 8.9
+main	FruitInteger	Orchard-Count	trees-only	der	300480020100	{"trees":256}	X.691 19.2, 19.3; X.696 16.2; X.690 8.9
+main	FruitInteger	Orchard-Count	defaults-given	uper	0000	{"trees":0,"seeds":12,"shelf":2,"slots":4}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitInteger	Orchard-Count	defaults-given	aper	000000	{"trees":0,"seeds":12,"shelf":2,"slots":4}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitInteger	Orchard-Count	defaults-given	oer	000000	{"trees":0,"seeds":12,"shelf":2,"slots":4}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitInteger	Orchard-Count	defaults-given	der	3003800100	{"trees":0,"seeds":12,"shelf":2,"slots":4}	X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitInteger	Orchard-Count	all-given	uper	F008083F280FF8	{"trees":1,"seeds":7,"shelf":9,"slots":5,"total":-1}	X.691 19.2, 19.3, 13; X.696 16.2, 10; X.690 8.9
+main	FruitInteger	Orchard-Count	all-given	aper	F000010107E501FF	{"trees":1,"seeds":7,"shelf":9,"slots":5,"total":-1}	X.691 19.2, 19.3, 13; X.696 16.2, 10; X.690 8.9
+main	FruitInteger	Orchard-Count	all-given	oer	F00001010709010501FF	{"trees":1,"seeds":7,"shelf":9,"slots":5,"total":-1}	X.691 19.2, 19.3, 13; X.696 16.2, 10; X.690 8.9
+main	FruitInteger	Orchard-Count	all-given	der	300F8001018101078201098301058401FF	{"trees":1,"seeds":7,"shelf":9,"slots":5,"total":-1}	X.691 19.2, 19.3, 13; X.696 16.2, 10; X.690 8.9
+main	FruitInteger	Seed-Count	sample-minimal	uper	0100	0	confirmed by independent implementations
+main	FruitInteger	Seed-Count	sample-minimal	aper	0100	0	confirmed by independent implementations
+main	FruitInteger	Seed-Count	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitInteger	Seed-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Seed-Count	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitInteger	Seed-Count	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitInteger	Seed-Count	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitInteger	Seed-Count	sample-full	der	02012A	42	confirmed by independent implementations
+main	FruitInteger	Box-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitInteger	Box-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitInteger	Box-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitInteger	Box-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Harvest-Total	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitInteger	Harvest-Total	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitInteger	Harvest-Total	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitInteger	Harvest-Total	sample-full	der	02012A	42	confirmed by independent implementations
+main	FruitInteger	Pick-Range-256	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitInteger	Pick-Range-256	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitInteger	Pick-Range-256	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitInteger	Pick-Range-256	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Pick-Range-64K	sample-minimal	uper	0000	0	confirmed by independent implementations
+main	FruitInteger	Pick-Range-64K	sample-minimal	aper	0000	0	confirmed by independent implementations
+main	FruitInteger	Pick-Range-64K	sample-minimal	oer	0000	0	confirmed by independent implementations
+main	FruitInteger	Pick-Range-64K	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-1	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-1	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-1	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-1	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-2	sample-minimal	uper	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-2	sample-minimal	aper	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-2	sample-minimal	oer	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-2	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-2-Top	sample-minimal	uper	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-2-Top	sample-minimal	aper	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-2-Top	sample-minimal	oer	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-2-Top	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-4	sample-minimal	uper	000000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-4	sample-minimal	aper	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-4	sample-minimal	oer	00000000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-4	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-4-Top	sample-minimal	uper	00000000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-4-Top	sample-minimal	aper	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-4-Top	sample-minimal	oer	00000000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-4-Top	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-8	sample-minimal	uper	0000000000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-8	sample-minimal	aper	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-8	sample-minimal	oer	0000000000000000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-8	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-Beyond	sample-minimal	uper	000000000000000000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-Beyond	sample-minimal	aper	0000	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-Beyond	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitInteger	Oer-Unsigned-Beyond	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-1	sample-full	uper	FF	127	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-1	sample-full	aper	FF	127	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-1	sample-full	oer	7F	127	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-1	sample-full	der	02017F	127	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-2	sample-full	uper	8000	127	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-2	sample-full	aper	0100	127	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-2	sample-full	oer	007F	127	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-2	sample-full	der	02017F	127	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-2-Top	sample-full	uper	FFFF	32767	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-2-Top	sample-full	aper	FFFF	32767	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-2-Top	sample-full	oer	7FFF	32767	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-2-Top	sample-full	der	02027FFF	32767	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-4	sample-minimal	uper	000000	-32768	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-4	sample-minimal	aper	0000	-32768	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-4	sample-minimal	oer	FFFF8000	-32768	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-4	sample-minimal	der	02028000	-32768	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-4-Top	sample-full	uper	FFFFFFFF	2147483647	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-4-Top	sample-full	aper	C0FFFFFFFF	2147483647	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-4-Top	sample-full	oer	7FFFFFFF	2147483647	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-4-Top	sample-full	der	02047FFFFFFF	2147483647	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-8	sample-full	uper	8000000000	2147483647	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-8	sample-full	aper	800100000000	2147483647	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-8	sample-full	oer	000000007FFFFFFF	2147483647	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-8	sample-full	der	02047FFFFFFF	2147483647	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-8-Top	sample-full	uper	FFFFFFFFFFFFFFFF	9223372036854775807	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-8-Top	sample-full	aper	E0FFFFFFFFFFFFFFFF	9223372036854775807	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-8-Top	sample-full	oer	7FFFFFFFFFFFFFFF	9223372036854775807	confirmed by independent implementations
+main	FruitInteger	Oer-Signed-8-Top	sample-full	der	02087FFFFFFFFFFFFFFF	9223372036854775807	confirmed by independent implementations
+main	FruitInteger	Seeds-Planted	sample-full	uper	012A	42	confirmed by independent implementations
+main	FruitInteger	Seeds-Planted	sample-full	aper	012A	42	confirmed by independent implementations
+main	FruitInteger	Seeds-Planted	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitInteger	Seeds-Planted	sample-full	der	02012A	42	confirmed by independent implementations
+main	FruitInteger	Degrees-Above-Freezing	sample-full	uper	0152	42	confirmed by independent implementations
+main	FruitInteger	Degrees-Above-Freezing	sample-full	aper	0152	42	confirmed by independent implementations
+main	FruitInteger	Degrees-Above-Freezing	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitInteger	Degrees-Above-Freezing	sample-full	der	02012A	42	confirmed by independent implementations
+main	FruitInteger	Grams-From-Target	sample-full	uper	0125	42	confirmed by independent implementations
+main	FruitInteger	Grams-From-Target	sample-full	aper	0125	42	confirmed by independent implementations
+main	FruitInteger	Grams-From-Target	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitInteger	Grams-From-Target	sample-full	der	02012A	42	confirmed by independent implementations
+main	FruitInteger	Days-Late	sample-minimal	uper	0100	0	confirmed by independent implementations
+main	FruitInteger	Days-Late	sample-minimal	aper	0100	0	confirmed by independent implementations
+main	FruitInteger	Days-Late	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitInteger	Days-Late	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Lower-Open	sample-minimal	uper	00	1	confirmed by independent implementations
+main	FruitInteger	Lower-Open	sample-minimal	aper	00	1	confirmed by independent implementations
+main	FruitInteger	Lower-Open	sample-minimal	oer	01	1	confirmed by independent implementations
+main	FruitInteger	Lower-Open	sample-minimal	der	020101	1	confirmed by independent implementations
+main	FruitInteger	Upper-Open	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitInteger	Upper-Open	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitInteger	Upper-Open	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitInteger	Upper-Open	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Shelf	sample-minimal	uper	00	2	confirmed by independent implementations
+main	FruitInteger	Shelf	sample-minimal	aper	00	2	confirmed by independent implementations
+main	FruitInteger	Shelf	sample-minimal	oer	02	2	confirmed by independent implementations
+main	FruitInteger	Shelf	sample-minimal	der	020102	2	confirmed by independent implementations
+main	FruitInteger	Tray-Slots	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Added	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Added	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Added	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Added	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Added	sample-full	uper	78	15	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Added	sample-full	aper	78	15	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Added	sample-full	oer	010F	15	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Added	sample-full	der	02010F	15	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Unbounded	sample-minimal	uper	008000	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Unbounded	sample-minimal	aper	000100	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Unbounded	sample-minimal	oer	0100	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Unbounded	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Unbounded	sample-full	uper	009500	42	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Unbounded	sample-full	aper	00012A	42	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Unbounded	sample-full	oer	012A	42	confirmed by independent implementations
+main	FruitInteger	Tray-Slots-Unbounded	sample-full	der	02012A	42	confirmed by independent implementations
+main	FruitInteger	Orchard-Count	sample-full	uper	F8000957780950	{"trees":256,"seeds":42,"shelf":9,"slots":15,"total":42}	confirmed by independent implementations
+main	FruitInteger	Orchard-Count	sample-full	aper	F00100012AEF012A	{"trees":256,"seeds":42,"shelf":9,"slots":15,"total":42}	confirmed by independent implementations
+main	FruitInteger	Orchard-Count	sample-full	der	30108002010081012A82010983010F84012A	{"trees":256,"seeds":42,"shelf":9,"slots":15,"total":42}	confirmed by independent implementations
+decode-only	FruitInteger	Harvest-Total	two-octets	oer	020005	5	X.696 10.4 e note 1, 31.4
+decode-only	FruitInteger	Harvest-Total	two-octets-negative	oer	02FF80	-128	X.696 10.4 e note 1, 31.4
+decode-only	FruitInteger	Seeds-Planted	padded-seven	oer	020007	7	X.696 10.3 e, 10.4 note 1, 31.4
+reject	FruitInteger	Harvest-Total	leading-zero	ber	02020005		X.690 8.3.2 b
+reject	FruitInteger	Harvest-Total	leading-ones	ber	0202FF80		X.690 8.3.2 a
+reject	FruitInteger	Harvest-Total	no-octets	ber	0200		X.690 8.3.1
+reject	FruitInteger	Box-Count	past-upper-bound	uper	C4		X.680 51.4; X.691 13.2.5, 11.5.6
+reject	FruitInteger	Box-Count	past-upper-bound	oer	31		X.680 51.4; X.696 10.3 a
+reject	FruitInteger	Box-Count	past-upper-bound	ber	020131		X.680 51.4; X.690 8.3
+reject	FruitInteger	Box-Count	value-49	uper	-	49	X.680 51.4
+reject	FruitInteger	Box-Count	value-49	oer	-	49	X.680 51.4
+reject	FruitInteger	Box-Count	value-49	der	-	49	X.680 51.4

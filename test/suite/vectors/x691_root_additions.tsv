@@ -1,0 +1,21 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitRootAdditions	Crate-Count	root-and-addition	uper	28	5	X.691 10.4.3, 13.1, 13.2.5, 11.5.7.1
+main	FruitRootAdditions	Crate-Count	root-and-addition	aper	28	5	X.691 10.4.3, 13.1, 13.2.5, 11.5.7.1
+main	FruitRootAdditions	Crate-Count	root-and-addition-high	uper	40	8	X.691 10.4.3, 13.1, 13.2.5, 11.5.7.1
+main	FruitRootAdditions	Crate-Count	root-and-addition-high	aper	40	8	X.691 10.4.3, 13.1, 13.2.5, 11.5.7.1
+main	FruitRootAdditions	Crate-Count	root-only	uper	50	10	X.691 10.4.3, 13.1, 13.2.5, 11.5.7.1
+main	FruitRootAdditions	Crate-Count	root-only	aper	50	10	X.691 10.4.3, 13.1, 13.2.5, 11.5.7.1
+main	FruitRootAdditions	Crate-Count	addition-only	uper	808600	12	X.691 13.1, 13.2.4, 11.8
+main	FruitRootAdditions	Crate-Count	addition-only	aper	80010C	12	X.691 13.1, 13.2.4, 11.8
+main	FruitRootAdditions	Grade-Mark	size-in-both	uper	70E2	"ab"	X.691 10.4.3, 30.4, 30.5.7, 11.9.4.1
+main	FruitRootAdditions	Grade-Mark	size-in-both	aper	406162	"ab"	X.691 10.4.3, 30.4, 30.5.7, 11.9.4.1
+main	FruitRootAdditions	Grade-Mark	root-size	uper	3080	"a"	X.691 10.4.3, 30.4, 30.5.7, 11.9.4.1
+main	FruitRootAdditions	Grade-Mark	root-size	aper	0061	"a"	X.691 10.4.3, 30.4, 30.5.7, 11.9.4.1
+main	FruitRootAdditions	Grade-Mark	addition-size	uper	81E1C58C	"abc"	X.691 30.4, 30.5.7, 11.9.3.5
+main	FruitRootAdditions	Grade-Mark	addition-size	aper	8003616263	"abc"	X.691 30.4, 30.5.7, 11.9.3.5
+main	FruitRootAdditions	Crate-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitRootAdditions	Crate-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitRootAdditions	Grade-Mark	sample-minimal	uper	1800	"0"	confirmed by independent implementations
+main	FruitRootAdditions	Grade-Mark	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+main	FruitRootAdditions	Grade-Mark	sample-full	uper	5831	"01"	confirmed by independent implementations
+main	FruitRootAdditions	Grade-Mark	sample-full	aper	403031	"01"	confirmed by independent implementations

@@ -1,0 +1,66 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitBooleanNull	Ripe	true	uper	80	true	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Ripe	true	aper	80	true	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Ripe	true	oer	FF	true	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Ripe	true	der	0101FF	true	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Ripe	false	uper	00	false	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Ripe	false	aper	00	false	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Ripe	false	oer	00	false	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Ripe	false	der	010100	false	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Pitted	null	uper	00	null	X.691 11.1.3.1, 18; X.696 15; X.690 8.8; X.697 26
+main	FruitBooleanNull	Pitted	null	aper	00	null	X.691 11.1.3.1, 18; X.696 15; X.690 8.8; X.697 26
+main	FruitBooleanNull	Pitted	null	oer		null	X.691 11.1.3.1, 18; X.696 15; X.690 8.8; X.697 26
+main	FruitBooleanNull	Pitted	null	der	0500	null	X.691 11.1.3.1, 18; X.696 15; X.690 8.8; X.697 26
+main	FruitBooleanNull	Always-Fresh	only-value	uper	80	true	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Always-Fresh	only-value	aper	80	true	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Always-Fresh	only-value	oer	FF	true	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Always-Fresh	only-value	der	0101FF	true	X.691 12.1; X.696 9, 31.3; X.690 8.2, 11.1
+main	FruitBooleanNull	Basket-Flags	mandatory-only	uper	10	{"washed":true,"lid":null}	X.691 19.2, 19.5; X.696 16, 31.9; X.690 8.9, 11.5
+main	FruitBooleanNull	Basket-Flags	mandatory-only	aper	10	{"washed":true,"lid":null}	X.691 19.2, 19.5; X.696 16, 31.9; X.690 8.9, 11.5
+main	FruitBooleanNull	Basket-Flags	mandatory-only	oer	00FF	{"washed":true,"lid":null}	X.691 19.2, 19.5; X.696 16, 31.9; X.690 8.9, 11.5
+main	FruitBooleanNull	Basket-Flags	mandatory-only	der	30058001FF8300	{"washed":true,"lid":null}	X.691 19.2, 19.5; X.696 16, 31.9; X.690 8.9, 11.5
+main	FruitBooleanNull	Basket-Flags	all-given	uper	E8	{"washed":false,"waxed":true,"sorted":false,"lid":null,"tag":null}	X.691 19.2, 19.5; X.696 16, 31.9; X.690 8.9, 11.5
+main	FruitBooleanNull	Basket-Flags	all-given	aper	E8	{"washed":false,"waxed":true,"sorted":false,"lid":null,"tag":null}	X.691 19.2, 19.5; X.696 16, 31.9; X.690 8.9, 11.5
+main	FruitBooleanNull	Basket-Flags	all-given	oer	E000FF00	{"washed":false,"waxed":true,"sorted":false,"lid":null,"tag":null}	X.691 19.2, 19.5; X.696 16, 31.9; X.690 8.9, 11.5
+main	FruitBooleanNull	Basket-Flags	all-given	der	300D8001008101FF82010083008400	{"washed":false,"waxed":true,"sorted":false,"lid":null,"tag":null}	X.691 19.2, 19.5; X.696 16, 31.9; X.690 8.9, 11.5
+main	FruitBooleanNull	Empty-Crates	empty	uper	00	[]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	empty	aper	00	[]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	empty	oer	0100	[]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	empty	der	3000	[]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	three	uper	30	[null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	three	aper	30	[null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	three	oer	0103	[null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	three	der	3006050005000500	[null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	upper-bound	uper	A0	[null,null,null,null,null,null,null,null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	upper-bound	aper	A0	[null,null,null,null,null,null,null,null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	upper-bound	oer	010A	[null,null,null,null,null,null,null,null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Empty-Crates	upper-bound	der	30140500050005000500050005000500050005000500	[null,null,null,null,null,null,null,null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10
+main	FruitBooleanNull	Ripe-Checks	two	uper	0280	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10
+main	FruitBooleanNull	Ripe-Checks	two	aper	0280	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10
+main	FruitBooleanNull	Ripe-Checks	two	oer	0102FF00	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10
+main	FruitBooleanNull	Ripe-Checks	two	der	30060101FF010100	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10
+main	FruitBooleanNull	Basket-Flags	sample-minimal	uper	00	{"washed":false,"lid":null}	confirmed by independent implementations
+main	FruitBooleanNull	Basket-Flags	sample-minimal	aper	00	{"washed":false,"lid":null}	confirmed by independent implementations
+main	FruitBooleanNull	Basket-Flags	sample-minimal	der	30058001008300	{"washed":false,"lid":null}	confirmed by independent implementations
+main	FruitBooleanNull	Basket-Flags	sample-full	uper	B8	{"washed":true,"waxed":true,"sorted":true,"lid":null,"tag":null}	confirmed by independent implementations
+main	FruitBooleanNull	Basket-Flags	sample-full	aper	B8	{"washed":true,"waxed":true,"sorted":true,"lid":null,"tag":null}	confirmed by independent implementations
+main	FruitBooleanNull	Basket-Flags	sample-full	oer	A0FFFF	{"washed":true,"waxed":true,"sorted":true,"lid":null,"tag":null}	confirmed by independent implementations
+main	FruitBooleanNull	Basket-Flags	sample-full	der	300A8001FF8101FF83008400	{"washed":true,"waxed":true,"sorted":true,"lid":null,"tag":null}	confirmed by independent implementations
+main	FruitBooleanNull	Ripe-Checks	sample-minimal	uper	00	[]	confirmed by independent implementations
+main	FruitBooleanNull	Ripe-Checks	sample-minimal	aper	00	[]	confirmed by independent implementations
+main	FruitBooleanNull	Ripe-Checks	sample-minimal	oer	0100	[]	confirmed by independent implementations
+main	FruitBooleanNull	Ripe-Checks	sample-minimal	der	3000	[]	confirmed by independent implementations
+main	FruitBooleanNull	Ripe-Checks	sample-full	uper	03E0	[true,true,true]	confirmed by independent implementations
+main	FruitBooleanNull	Ripe-Checks	sample-full	aper	03E0	[true,true,true]	confirmed by independent implementations
+main	FruitBooleanNull	Ripe-Checks	sample-full	oer	0103FFFFFF	[true,true,true]	confirmed by independent implementations
+main	FruitBooleanNull	Ripe-Checks	sample-full	der	30090101FF0101FF0101FF	[true,true,true]	confirmed by independent implementations
+decode-only	FruitBooleanNull	Ripe	true-as-01	oer	01	true	X.696 9 note, 31.3
+decode-only	FruitBooleanNull	Ripe	true-as-7f	oer	7F	true	X.696 9 note, 31.3
+decode-only	FruitBooleanNull	Ripe	true-as-01	ber	010101	true	X.690 8.2.2
+decode-only	FruitBooleanNull	Ripe	true-as-7f	ber	01017F	true	X.690 8.2.2
+reject	FruitBooleanNull	Ripe	two-octets	ber	0102FF00		X.690 8.2.1
+reject	FruitBooleanNull	Ripe	no-octets	ber	0100		X.690 8.2.1
+reject	FruitBooleanNull	Pitted	with-contents	ber	050100		X.690 8.8.2
+reject	FruitBooleanNull	Always-Fresh	false	uper	-	false	X.680 51.2
+reject	FruitBooleanNull	Always-Fresh	false	oer	-	false	X.680 51.2
+reject	FruitBooleanNull	Always-Fresh	false	der	-	false	X.680 51.2

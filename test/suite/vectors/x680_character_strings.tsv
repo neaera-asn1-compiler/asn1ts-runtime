@@ -1,0 +1,289 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitCharacterStrings	Every-String	one-character-each	uper	010041014101410182030404806080A080A0808000002080A080A080C1	{"bmp":"A","general":"41","graphic":"41","ia5":"A","iso646":"A","numeric":"1","printable":"A","t61":"41","teletex":"41","universal":"A","utf8":"A","videotex":"41","visible":"A"}	X.680 41, table 8; X.691 30.5, 30.6; X.696 27; X.697 38; X.690 8.23
+main	FruitCharacterStrings	Every-String	one-character-each	aper	010041014101410141014101200141014101410100000041014101410141	{"bmp":"A","general":"41","graphic":"41","ia5":"A","iso646":"A","numeric":"1","printable":"A","t61":"41","teletex":"41","universal":"A","utf8":"A","videotex":"41","visible":"A"}	X.680 41, table 8; X.691 30.5, 30.6; X.696 27; X.697 38; X.690 8.23
+main	FruitCharacterStrings	Every-String	one-character-each	oer	020041014101410141014101310141014101410400000041014101410141	{"bmp":"A","general":"41","graphic":"41","ia5":"A","iso646":"A","numeric":"1","printable":"A","t61":"41","teletex":"41","universal":"A","utf8":"A","videotex":"41","visible":"A"}	X.680 41, table 8; X.691 30.5, 30.6; X.696 27; X.697 38; X.690 8.23
+main	FruitCharacterStrings	Every-String	one-character-each	der	302B800200418101418201418301418401418501318601418701418801418904000000418A01418B01418C0141	{"bmp":"A","general":"41","graphic":"41","ia5":"A","iso646":"A","numeric":"1","printable":"A","t61":"41","teletex":"41","universal":"A","utf8":"A","videotex":"41","visible":"A"}	X.680 41, table 8; X.691 30.5, 30.6; X.696 27; X.697 38; X.690 8.23
+main	FruitCharacterStrings	Note	plain	uper	07A1970E3D197980	"Peaches"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Note	plain	aper	0750656163686573	"Peaches"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Note	plain	oer	0750656163686573	"Peaches"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Note	plain	der	160750656163686573	"Peaches"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Note	control-character	uper	03C22710	"a\tb"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41, table 8; X.697 7.6.3
+main	FruitCharacterStrings	Note	control-character	aper	03610962	"a\tb"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41, table 8; X.697 7.6.3
+main	FruitCharacterStrings	Note	control-character	oer	03610962	"a\tb"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41, table 8; X.697 7.6.3
+main	FruitCharacterStrings	Note	control-character	der	1603610962	"a\tb"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41, table 8; X.697 7.6.3
+main	FruitCharacterStrings	Name	plain	uper	0E506F6D6D65206465207465727265	"Pomme de terre"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Name	plain	aper	0E506F6D6D65206465207465727265	"Pomme de terre"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Name	plain	oer	0E506F6D6D65206465207465727265	"Pomme de terre"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Name	plain	der	0C0E506F6D6D65206465207465727265	"Pomme de terre"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Name	two-octet-character	uper	05436166C3A9	"Café"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	two-octet-character	aper	05436166C3A9	"Café"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	two-octet-character	oer	05436166C3A9	"Café"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	two-octet-character	der	0C05436166C3A9	"Café"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	four-octet-character	uper	04F09F8D91	"🍑"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	four-octet-character	aper	04F09F8D91	"🍑"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	four-octet-character	oer	04F09F8D91	"🍑"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	four-octet-character	der	0C04F09F8D91	"🍑"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	mixed-scripts	uper	1B4D616E646172696E612C20E6A998E5AD902C20CEBCCEAECEBBCEBF	"Mandarina, 橘子, μήλο"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	mixed-scripts	aper	1B4D616E646172696E612C20E6A998E5AD902C20CEBCCEAECEBBCEBF	"Mandarina, 橘子, μήλο"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	mixed-scripts	oer	1B4D616E646172696E612C20E6A998E5AD902C20CEBCCEAECEBBCEBF	"Mandarina, 橘子, μήλο"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Name	mixed-scripts	der	0C1B4D616E646172696E612C20E6A998E5AD902C20CEBCCEAECEBBCEBF	"Mandarina, 橘子, μήλο"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+main	FruitCharacterStrings	Wide-Name	euro-sign	uper	06004B006900770069002020AC	"Kiwi €"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41.15
+main	FruitCharacterStrings	Wide-Name	euro-sign	aper	06004B006900770069002020AC	"Kiwi €"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41.15
+main	FruitCharacterStrings	Wide-Name	euro-sign	oer	0C004B006900770069002020AC	"Kiwi €"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41.15
+main	FruitCharacterStrings	Wide-Name	euro-sign	der	1E0C004B006900770069002020AC	"Kiwi €"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41.15
+main	FruitCharacterStrings	Universal-Name	astral	uper	070000004700000072000000610000007000000065000000200001F347	"Grape 🍇"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Universal-Name	astral	aper	070000004700000072000000610000007000000065000000200001F347	"Grape 🍇"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Universal-Name	astral	oer	1C0000004700000072000000610000007000000065000000200001F347	"Grape 🍇"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Universal-Name	astral	der	1C1C0000004700000072000000610000007000000065000000200001F347	"Grape 🍇"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+main	FruitCharacterStrings	Grade-Code	fixed-two	uper	8304	"AA"	X.691 30.5.6; X.696 27.1; X.690 8.23
+main	FruitCharacterStrings	Grade-Code	fixed-two	aper	4141	"AA"	X.691 30.5.6; X.696 27.1; X.690 8.23
+main	FruitCharacterStrings	Grade-Code	fixed-two	oer	4141	"AA"	X.691 30.5.6; X.696 27.1; X.690 8.23
+main	FruitCharacterStrings	Grade-Code	fixed-two	der	13024141	"AA"	X.691 30.5.6; X.696 27.1; X.690 8.23
+main	FruitCharacterStrings	Plot-Number	upper-bound	uper	A468ACE0	"123456"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Plot-Number	upper-bound	aper	A0234567	"123456"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Plot-Number	upper-bound	oer	06313233343536	"123456"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Plot-Number	upper-bound	der	1206313233343536	"123456"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Plot-Number	lower-bound	uper	04	"1"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Plot-Number	lower-bound	aper	0020	"1"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Plot-Number	lower-bound	oer	0131	"1"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Plot-Number	lower-bound	der	120131	"1"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Short-Name	kiwi	uper	497A7BE9	"Kiwi"	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Short-Name	kiwi	aper	404B697769	"Kiwi"	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Short-Name	kiwi	oer	044B697769	"Kiwi"	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Short-Name	kiwi	der	1A044B697769	"Kiwi"	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Short-Name	empty	uper	00	""	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Short-Name	empty	aper	00	""	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Short-Name	empty	oer	00	""	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Short-Name	empty	der	1A00	""	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Wide-Code	fixed-three	uper	006100620063	"abc"	X.691 30.5.6; X.696 27.1; X.690 8.23
+main	FruitCharacterStrings	Wide-Code	fixed-three	aper	006100620063	"abc"	X.691 30.5.6; X.696 27.1; X.690 8.23
+main	FruitCharacterStrings	Wide-Code	fixed-three	oer	006100620063	"abc"	X.691 30.5.6; X.696 27.1; X.690 8.23
+main	FruitCharacterStrings	Wide-Code	fixed-three	der	1E06006100620063	"abc"	X.691 30.5.6; X.696 27.1; X.690 8.23
+main	FruitCharacterStrings	Full-Code	one-astral	uper	0000F9A880	"🍑"	X.691 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Full-Code	one-astral	aper	000001F351	"🍑"	X.691 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Full-Code	one-astral	oer	040001F351	"🍑"	X.691 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Full-Code	one-astral	der	1C040001F351	"🍑"	X.691 30.5.7; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Short-Utf8	size-not-visible	uper	03466967	"Fig"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7
+main	FruitCharacterStrings	Short-Utf8	size-not-visible	aper	03466967	"Fig"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7
+main	FruitCharacterStrings	Short-Utf8	size-not-visible	oer	03466967	"Fig"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7
+main	FruitCharacterStrings	Short-Utf8	size-not-visible	der	0C03466967	"Fig"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7
+main	FruitCharacterStrings	Short-General	size-not-visible	uper	0441424344	"41424344"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7; X.696 8.2.1 c, 31.10; X.697 38.2; X.690 11.4
+main	FruitCharacterStrings	Short-General	size-not-visible	aper	0441424344	"41424344"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7; X.696 8.2.1 c, 31.10; X.697 38.2; X.690 11.4
+main	FruitCharacterStrings	Short-General	size-not-visible	oer	0441424344	"41424344"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7; X.696 8.2.1 c, 31.10; X.697 38.2; X.690 11.4
+main	FruitCharacterStrings	Short-General	size-not-visible	der	1B0441424344	"41424344"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7; X.696 8.2.1 c, 31.10; X.697 38.2; X.690 11.4
+main	FruitCharacterStrings	Dna-Base	two-bit-characters	uper	078F10	"GATTACA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Dna-Base	two-bit-characters	aper	078F10	"GATTACA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Dna-Base	two-bit-characters	oer	0747415454414341	"GATTACA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Dna-Base	two-bit-characters	der	160747415454414341	"GATTACA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Digits	renumbered	uper	042026	"2026"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Digits	renumbered	aper	042026	"2026"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Digits	renumbered	oer	0432303236	"2026"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Digits	renumbered	der	160432303236	"2026"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Upper-Letters	renumbered-in-uper-only	uper	04522C80	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+main	FruitCharacterStrings	Upper-Letters	renumbered-in-uper-only	aper	044B495749	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+main	FruitCharacterStrings	Upper-Letters	renumbered-in-uper-only	oer	044B495749	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+main	FruitCharacterStrings	Upper-Letters	renumbered-in-uper-only	der	1A044B495749	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+main	FruitCharacterStrings	Hex-Digits	union-alphabet	uper	04BEEF	"BEEF"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Hex-Digits	union-alphabet	aper	04BEEF	"BEEF"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Hex-Digits	union-alphabet	oer	0442454546	"BEEF"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Hex-Digits	union-alphabet	der	130442454546	"BEEF"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+main	FruitCharacterStrings	Wide-Letters	bmp-alphabet	uper	04522C80	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+main	FruitCharacterStrings	Wide-Letters	bmp-alphabet	aper	044B495749	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+main	FruitCharacterStrings	Wide-Letters	bmp-alphabet	oer	08004B004900570049	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+main	FruitCharacterStrings	Wide-Letters	bmp-alphabet	der	1E08004B004900570049	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+main	FruitCharacterStrings	Low-Ascii	values-kept	uper	03C72FC0	"12?"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a; X.680 41.8
+main	FruitCharacterStrings	Low-Ascii	values-kept	aper	0331323F	"12?"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a; X.680 41.8
+main	FruitCharacterStrings	Low-Ascii	values-kept	oer	0331323F	"12?"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a; X.680 41.8
+main	FruitCharacterStrings	Low-Ascii	values-kept	der	160331323F	"12?"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a; X.680 41.8
+main	FruitCharacterStrings	Plu-Code	size-and-alphabet	uper	200880	"4011"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 50
+main	FruitCharacterStrings	Plu-Code	size-and-alphabet	aper	004011	"4011"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 50
+main	FruitCharacterStrings	Plu-Code	size-and-alphabet	oer	0434303131	"4011"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 50
+main	FruitCharacterStrings	Plu-Code	size-and-alphabet	der	120434303131	"4011"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 50
+main	FruitCharacterStrings	Bin-Code	alphabet-and-size	uper	081A0680	"BANANA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50
+main	FruitCharacterStrings	Bin-Code	alphabet-and-size	aper	42414E414E41	"BANANA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50
+main	FruitCharacterStrings	Bin-Code	alphabet-and-size	oer	42414E414E41	"BANANA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50
+main	FruitCharacterStrings	Bin-Code	alphabet-and-size	der	160642414E414E41	"BANANA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50
+main	FruitCharacterStrings	Tray-Code	serial	uper	2180	"BAD"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50.11
+main	FruitCharacterStrings	Tray-Code	serial	aper	1030	"BAD"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50.11
+main	FruitCharacterStrings	Tray-Code	serial	oer	424144	"BAD"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50.11
+main	FruitCharacterStrings	Tray-Code	serial	der	1303424144	"BAD"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50.11
+main	FruitCharacterStrings	Lot-Code	intersection	uper	2840	"A1"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 51.5, 51.7
+main	FruitCharacterStrings	Lot-Code	intersection	aper	00A1	"A1"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 51.5, 51.7
+main	FruitCharacterStrings	Lot-Code	intersection	oer	024131	"A1"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 51.5, 51.7
+main	FruitCharacterStrings	Lot-Code	intersection	der	16024131	"A1"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 51.5, 51.7
+main	FruitCharacterStrings	Brand	in-root	uper	0E375D5A40	"Fuji"	X.691 30.5.7, 30.3; X.696 8.2.1 c, 27; X.690 8.23
+main	FruitCharacterStrings	Brand	in-root	aper	0C46756A69	"Fuji"	X.691 30.5.7, 30.3; X.696 8.2.1 c, 27; X.690 8.23
+main	FruitCharacterStrings	Brand	in-root	oer	0446756A69	"Fuji"	X.691 30.5.7, 30.3; X.696 8.2.1 c, 27; X.690 8.23
+main	FruitCharacterStrings	Brand	in-root	der	1A0446756A69	"Fuji"	X.691 30.5.7, 30.3; X.696 8.2.1 c, 27; X.690 8.23
+main	FruitCharacterStrings	Brand	outside-root	uper	8AE1C3870E1C3870E1C3870E1C3870E1C3870E10	"aaaaaaaaaaaaaaaaaaaaa"	X.691 30.3, 30.5.7, 11.9.3.5; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Brand	outside-root	aper	8015616161616161616161616161616161616161616161	"aaaaaaaaaaaaaaaaaaaaa"	X.691 30.3, 30.5.7, 11.9.3.5; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Brand	outside-root	oer	15616161616161616161616161616161616161616161	"aaaaaaaaaaaaaaaaaaaaa"	X.691 30.3, 30.5.7, 11.9.3.5; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Brand	outside-root	der	1A15616161616161616161616161616161616161616161	"aaaaaaaaaaaaaaaaaaaaa"	X.691 30.3, 30.5.7, 11.9.3.5; X.696 27; X.690 8.23
+main	FruitCharacterStrings	Sticker	extensible-alphabet	uper	04D7A7BE90	"kiwi"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.11
+main	FruitCharacterStrings	Sticker	extensible-alphabet	aper	046B697769	"kiwi"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.11
+main	FruitCharacterStrings	Sticker	extensible-alphabet	oer	046B697769	"kiwi"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.11
+main	FruitCharacterStrings	Sticker	extensible-alphabet	der	16046B697769	"kiwi"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.11
+main	FruitCharacterStrings	Fruit-Word	single-value	uper	04E1970F20	"pear"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.17
+main	FruitCharacterStrings	Fruit-Word	single-value	aper	0470656172	"pear"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.17
+main	FruitCharacterStrings	Fruit-Word	single-value	oer	0470656172	"pear"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.17
+main	FruitCharacterStrings	Fruit-Word	single-value	der	130470656172	"pear"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.17
+main	FruitCharacterStrings	Label-Set	empty	uper	00	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitCharacterStrings	Label-Set	empty	aper	00	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitCharacterStrings	Label-Set	empty	oer	00	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitCharacterStrings	Label-Set	empty	der	3000	{}	X.691 19; X.696 16; X.690 8.9
+main	FruitCharacterStrings	Label-Set	mixed	uper	8E14202104E1B3AED0	{"grade":"BB","dna":"AC","word":"plum"}	X.691 19, 30.5; X.696 16, 27; X.690 8.9
+main	FruitCharacterStrings	Label-Set	mixed	aper	8D0908021004706C756D	{"grade":"BB","dna":"AC","word":"plum"}	X.691 19, 30.5; X.696 16, 27; X.690 8.9
+main	FruitCharacterStrings	Label-Set	mixed	oer	8C424202414304706C756D	{"grade":"BB","dna":"AC","word":"plum"}	X.691 19, 30.5; X.696 16, 27; X.690 8.9
+main	FruitCharacterStrings	Label-Set	mixed	der	300E80024242840241438504706C756D	{"grade":"BB","dna":"AC","word":"plum"}	X.691 19, 30.5; X.696 16, 27; X.690 8.9
+main	FruitCharacterStrings	Note	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Note	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Note	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Note	sample-minimal	der	1600	""	confirmed by independent implementations
+main	FruitCharacterStrings	Note	sample-full	uper	0860C593368D5B37	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Note	sample-full	aper	083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Note	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Note	sample-full	der	16083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Name	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Name	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Name	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Name	sample-minimal	der	0C00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Name	sample-full	uper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Name	sample-full	aper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Name	sample-full	oer	086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Name	sample-full	der	0C086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Name	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Name	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Name	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Name	sample-minimal	der	1E00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Name	sample-full	uper	0800610062006300640065006600670068	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Name	sample-full	aper	0800610062006300640065006600670068	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Name	sample-full	oer	1000610062006300640065006600670068	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Name	sample-full	der	1E1000610062006300640065006600670068	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Universal-Name	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Universal-Name	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Universal-Name	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Universal-Name	sample-minimal	der	1C00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Universal-Name	sample-full	uper	080000006100000062000000630000006400000065000000660000006700000068	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Universal-Name	sample-full	aper	080000006100000062000000630000006400000065000000660000006700000068	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Universal-Name	sample-full	oer	200000006100000062000000630000006400000065000000660000006700000068	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Universal-Name	sample-full	der	1C200000006100000062000000630000006400000065000000660000006700000068	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Grade-Code	sample-minimal	uper	60C4	"01"	confirmed by independent implementations
+main	FruitCharacterStrings	Grade-Code	sample-minimal	aper	3031	"01"	confirmed by independent implementations
+main	FruitCharacterStrings	Grade-Code	sample-minimal	oer	3031	"01"	confirmed by independent implementations
+main	FruitCharacterStrings	Grade-Code	sample-minimal	der	13023031	"01"	confirmed by independent implementations
+main	FruitCharacterStrings	Plot-Number	sample-minimal	uper	02	"0"	confirmed by independent implementations
+main	FruitCharacterStrings	Plot-Number	sample-minimal	aper	0010	"0"	confirmed by independent implementations
+main	FruitCharacterStrings	Plot-Number	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+main	FruitCharacterStrings	Plot-Number	sample-minimal	der	120130	"0"	confirmed by independent implementations
+main	FruitCharacterStrings	Plot-Number	sample-full	uper	A2468AC0	"012345"	confirmed by independent implementations
+main	FruitCharacterStrings	Plot-Number	sample-full	aper	A0123456	"012345"	confirmed by independent implementations
+main	FruitCharacterStrings	Plot-Number	sample-full	oer	06303132333435	"012345"	confirmed by independent implementations
+main	FruitCharacterStrings	Plot-Number	sample-full	der	1206303132333435	"012345"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Name	sample-full	uper	860C593368D5B370	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Name	sample-full	aper	803031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Name	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Name	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Full-Code	sample-minimal	uper	0000003080	"a"	confirmed by independent implementations
+main	FruitCharacterStrings	Full-Code	sample-minimal	aper	0000000061	"a"	confirmed by independent implementations
+main	FruitCharacterStrings	Full-Code	sample-minimal	oer	0400000061	"a"	confirmed by independent implementations
+main	FruitCharacterStrings	Full-Code	sample-minimal	der	1C0400000061	"a"	confirmed by independent implementations
+main	FruitCharacterStrings	Full-Code	sample-full	uper	800000308000003100	"ab"	confirmed by independent implementations
+main	FruitCharacterStrings	Full-Code	sample-full	aper	800000006100000062	"ab"	confirmed by independent implementations
+main	FruitCharacterStrings	Full-Code	sample-full	oer	080000006100000062	"ab"	confirmed by independent implementations
+main	FruitCharacterStrings	Full-Code	sample-full	der	1C080000006100000062	"ab"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Utf8	sample-minimal	uper	0161	"a"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Utf8	sample-minimal	aper	0161	"a"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Utf8	sample-minimal	oer	0161	"a"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Utf8	sample-minimal	der	0C0161	"a"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Utf8	sample-full	uper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Utf8	sample-full	aper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Utf8	sample-full	oer	086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Short-Utf8	sample-full	der	0C086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Dna-Base	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Dna-Base	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Dna-Base	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Dna-Base	sample-minimal	der	1600	""	confirmed by independent implementations
+main	FruitCharacterStrings	Dna-Base	sample-full	uper	081B1B	"ACGTACGT"	confirmed by independent implementations
+main	FruitCharacterStrings	Dna-Base	sample-full	aper	081B1B	"ACGTACGT"	confirmed by independent implementations
+main	FruitCharacterStrings	Dna-Base	sample-full	oer	084143475441434754	"ACGTACGT"	confirmed by independent implementations
+main	FruitCharacterStrings	Dna-Base	sample-full	der	16084143475441434754	"ACGTACGT"	confirmed by independent implementations
+main	FruitCharacterStrings	Digits	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Digits	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Digits	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Digits	sample-minimal	der	1600	""	confirmed by independent implementations
+main	FruitCharacterStrings	Digits	sample-full	uper	0801234567	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Digits	sample-full	aper	0801234567	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Digits	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Digits	sample-full	der	16083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Upper-Letters	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Upper-Letters	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Upper-Letters	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Upper-Letters	sample-minimal	der	1A00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Upper-Letters	sample-full	uper	0800443214C7	"ABCDEFGH"	confirmed by independent implementations
+main	FruitCharacterStrings	Upper-Letters	sample-full	aper	084142434445464748	"ABCDEFGH"	confirmed by independent implementations
+main	FruitCharacterStrings	Upper-Letters	sample-full	oer	084142434445464748	"ABCDEFGH"	confirmed by independent implementations
+main	FruitCharacterStrings	Upper-Letters	sample-full	der	1A084142434445464748	"ABCDEFGH"	confirmed by independent implementations
+main	FruitCharacterStrings	Hex-Digits	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Hex-Digits	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Hex-Digits	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Hex-Digits	sample-minimal	der	1300	""	confirmed by independent implementations
+main	FruitCharacterStrings	Hex-Digits	sample-full	uper	0801234567	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Hex-Digits	sample-full	aper	0801234567	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Hex-Digits	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Hex-Digits	sample-full	der	13083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Letters	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Letters	sample-minimal	der	1E00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Letters	sample-full	oer	1000410042004300440045004600470048	"ABCDEFGH"	confirmed by independent implementations
+main	FruitCharacterStrings	Wide-Letters	sample-full	der	1E1000410042004300440045004600470048	"ABCDEFGH"	confirmed by independent implementations
+main	FruitCharacterStrings	Plu-Code	sample-minimal	uper	009180	"0123"	confirmed by independent implementations
+main	FruitCharacterStrings	Plu-Code	sample-minimal	aper	000123	"0123"	confirmed by independent implementations
+main	FruitCharacterStrings	Plu-Code	sample-minimal	oer	0430313233	"0123"	confirmed by independent implementations
+main	FruitCharacterStrings	Plu-Code	sample-minimal	der	120430313233	"0123"	confirmed by independent implementations
+main	FruitCharacterStrings	Plu-Code	sample-full	uper	8091A0	"01234"	confirmed by independent implementations
+main	FruitCharacterStrings	Plu-Code	sample-full	aper	80012340	"01234"	confirmed by independent implementations
+main	FruitCharacterStrings	Plu-Code	sample-full	oer	053031323334	"01234"	confirmed by independent implementations
+main	FruitCharacterStrings	Plu-Code	sample-full	der	12053031323334	"01234"	confirmed by independent implementations
+main	FruitCharacterStrings	Bin-Code	sample-minimal	uper	00443214	"ABCDEF"	confirmed by independent implementations
+main	FruitCharacterStrings	Bin-Code	sample-minimal	aper	414243444546	"ABCDEF"	confirmed by independent implementations
+main	FruitCharacterStrings	Bin-Code	sample-minimal	oer	414243444546	"ABCDEF"	confirmed by independent implementations
+main	FruitCharacterStrings	Bin-Code	sample-minimal	der	1606414243444546	"ABCDEF"	confirmed by independent implementations
+main	FruitCharacterStrings	Tray-Code	sample-minimal	uper	0500	"ABC"	confirmed by independent implementations
+main	FruitCharacterStrings	Tray-Code	sample-minimal	aper	0120	"ABC"	confirmed by independent implementations
+main	FruitCharacterStrings	Tray-Code	sample-minimal	oer	414243	"ABC"	confirmed by independent implementations
+main	FruitCharacterStrings	Tray-Code	sample-minimal	der	1303414243	"ABC"	confirmed by independent implementations
+main	FruitCharacterStrings	Lot-Code	sample-minimal	uper	0040	"01"	confirmed by independent implementations
+main	FruitCharacterStrings	Lot-Code	sample-minimal	aper	0001	"01"	confirmed by independent implementations
+main	FruitCharacterStrings	Lot-Code	sample-minimal	oer	023031	"01"	confirmed by independent implementations
+main	FruitCharacterStrings	Lot-Code	sample-minimal	der	16023031	"01"	confirmed by independent implementations
+main	FruitCharacterStrings	Lot-Code	sample-full	uper	8048C0	"0123"	confirmed by independent implementations
+main	FruitCharacterStrings	Lot-Code	sample-full	aper	800123	"0123"	confirmed by independent implementations
+main	FruitCharacterStrings	Lot-Code	sample-full	oer	0430313233	"0123"	confirmed by independent implementations
+main	FruitCharacterStrings	Lot-Code	sample-full	der	160430313233	"0123"	confirmed by independent implementations
+main	FruitCharacterStrings	Brand	sample-minimal	uper	0180	"0"	confirmed by independent implementations
+main	FruitCharacterStrings	Brand	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+main	FruitCharacterStrings	Brand	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+main	FruitCharacterStrings	Brand	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+main	FruitCharacterStrings	Brand	sample-full	uper	1D83164CDA356CDC	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Brand	sample-full	aper	1C3031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Brand	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Brand	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitCharacterStrings	Sticker	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Sticker	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Sticker	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitCharacterStrings	Sticker	sample-minimal	der	1600	""	confirmed by independent implementations
+main	FruitCharacterStrings	Sticker	sample-full	uper	08C38B1E4CB9B3E8	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Sticker	sample-full	aper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Sticker	sample-full	oer	086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Sticker	sample-full	der	16086162636465666768	"abcdefgh"	confirmed by independent implementations
+main	FruitCharacterStrings	Fruit-Word	sample-minimal	uper	05C3C386CCA0	"apple"	confirmed by independent implementations
+main	FruitCharacterStrings	Fruit-Word	sample-minimal	aper	056170706C65	"apple"	confirmed by independent implementations
+main	FruitCharacterStrings	Fruit-Word	sample-minimal	oer	056170706C65	"apple"	confirmed by independent implementations
+main	FruitCharacterStrings	Fruit-Word	sample-minimal	der	13056170706C65	"apple"	confirmed by independent implementations
+main	FruitCharacterStrings	Fruit-Word	sample-full	uper	04E1B3AED0	"plum"	confirmed by independent implementations
+main	FruitCharacterStrings	Fruit-Word	sample-full	aper	04706C756D	"plum"	confirmed by independent implementations
+main	FruitCharacterStrings	Fruit-Word	sample-full	oer	04706C756D	"plum"	confirmed by independent implementations
+main	FruitCharacterStrings	Fruit-Word	sample-full	der	1304706C756D	"plum"	confirmed by independent implementations
+main	FruitCharacterStrings	Label-Set	sample-full	uper	FD831A2468AC10C2C4C6C8CACCCED01000C200C400C600C800CA00CC00CE00D010363609C3675DA0	{"grade":"01","plot":"012345","name":"abcdefgh","wide":"abcdefgh","dna":"ACGTACGT","word":"plum"}	confirmed by independent implementations
+main	FruitCharacterStrings	Label-Set	sample-full	aper	FCC0C6801234560861626364656667680800610062006300640065006600670068081B1B04706C756D	{"grade":"01","plot":"012345","name":"abcdefgh","wide":"abcdefgh","dna":"ACGTACGT","word":"plum"}	confirmed by independent implementations
+main	FruitCharacterStrings	Label-Set	sample-full	oer	FC303106303132333435086162636465666768100061006200630064006500660067006808414347544143475404706C756D	{"grade":"01","plot":"012345","name":"abcdefgh","wide":"abcdefgh","dna":"ACGTACGT","word":"plum"}	confirmed by independent implementations
+main	FruitCharacterStrings	Label-Set	sample-full	der	303880023031810630313233343582086162636465666768831000610062006300640065006600670068840841434754414347548504706C756D	{"grade":"01","plot":"012345","name":"abcdefgh","wide":"abcdefgh","dna":"ACGTACGT","word":"plum"}	confirmed by independent implementations

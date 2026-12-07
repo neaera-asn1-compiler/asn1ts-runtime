@@ -1,0 +1,8 @@
+Fruit-Basket DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Basket ::= SEQUENCE {
+  apples INTEGER (0..20),
+  pears  INTEGER (0..20) OPTIONAL
+}
+
+END

@@ -1,0 +1,85 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitObjectIdentifier	Variety-Id	three-arcs	uper	03883701	"2.999.1"	X.690 8.19; X.691 24; X.696 21; X.697 32
+main	FruitObjectIdentifier	Variety-Id	three-arcs	aper	03883701	"2.999.1"	X.690 8.19; X.691 24; X.696 21; X.697 32
+main	FruitObjectIdentifier	Variety-Id	three-arcs	oer	03883701	"2.999.1"	X.690 8.19; X.691 24; X.696 21; X.697 32
+main	FruitObjectIdentifier	Variety-Id	three-arcs	der	0603883701	"2.999.1"	X.690 8.19; X.691 24; X.696 21; X.697 32
+main	FruitObjectIdentifier	Variety-Id	four-arcs	uper	0488370105	"2.999.1.5"	X.690 8.19; X.691 24; X.696 21; X.697 32
+main	FruitObjectIdentifier	Variety-Id	four-arcs	aper	0488370105	"2.999.1.5"	X.690 8.19; X.691 24; X.696 21; X.697 32
+main	FruitObjectIdentifier	Variety-Id	four-arcs	oer	0488370105	"2.999.1.5"	X.690 8.19; X.691 24; X.696 21; X.697 32
+main	FruitObjectIdentifier	Variety-Id	four-arcs	der	060488370105	"2.999.1.5"	X.690 8.19; X.691 24; X.696 21; X.697 32
+main	FruitObjectIdentifier	Variety-Id	from-another-value	uper	06883701050101	"2.999.1.5.1.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3, 32.13
+main	FruitObjectIdentifier	Variety-Id	from-another-value	aper	06883701050101	"2.999.1.5.1.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3, 32.13
+main	FruitObjectIdentifier	Variety-Id	from-another-value	oer	06883701050101	"2.999.1.5.1.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3, 32.13
+main	FruitObjectIdentifier	Variety-Id	from-another-value	der	0606883701050101	"2.999.1.5.1.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3, 32.13
+main	FruitObjectIdentifier	Variety-Id	named-letter	uper	0400188528	"0.0.24.680"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.7
+main	FruitObjectIdentifier	Variety-Id	named-letter	aper	0400188528	"0.0.24.680"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.7
+main	FruitObjectIdentifier	Variety-Id	named-letter	oer	0400188528	"0.0.24.680"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.7
+main	FruitObjectIdentifier	Variety-Id	named-letter	der	060400188528	"0.0.24.680"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.7
+main	FruitObjectIdentifier	Variety-Id	under-iso	uper	022B04	"1.3.4"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	under-iso	aper	022B04	"1.3.4"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	under-iso	oer	022B04	"1.3.4"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	under-iso	der	06022B04	"1.3.4"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	under-itu	uper	022701	"0.39.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	under-itu	aper	022701	"0.39.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	under-itu	oer	022701	"0.39.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	under-itu	der	06022701	"0.39.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	second-arc-large	uper	028837	"2.999"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	second-arc-large	aper	028837	"2.999"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	second-arc-large	oer	028837	"2.999"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	second-arc-large	der	06028837	"2.999"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	second-arc-larger	uper	0481804F07	"2.16383.7"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	second-arc-larger	aper	0481804F07	"2.16383.7"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	second-arc-larger	oer	0481804F07	"2.16383.7"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	second-arc-larger	der	060481804F07	"2.16383.7"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.690 8.19.4
+main	FruitObjectIdentifier	Variety-Id	arc-past-64-bits	uper	0D88370182808080808080808000	"2.999.1.18446744073709551616"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3
+main	FruitObjectIdentifier	Variety-Id	arc-past-64-bits	aper	0D88370182808080808080808000	"2.999.1.18446744073709551616"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3
+main	FruitObjectIdentifier	Variety-Id	arc-past-64-bits	oer	0D88370182808080808080808000	"2.999.1.18446744073709551616"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3
+main	FruitObjectIdentifier	Variety-Id	arc-past-64-bits	der	060D88370182808080808080808000	"2.999.1.18446744073709551616"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3
+main	FruitObjectIdentifier	Variety-Id	arc-of-128-bits	uper	1688370183FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF7F	"2.999.1.340282366920938463463374607431768211455"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3
+main	FruitObjectIdentifier	Variety-Id	arc-of-128-bits	aper	1688370183FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF7F	"2.999.1.340282366920938463463374607431768211455"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3
+main	FruitObjectIdentifier	Variety-Id	arc-of-128-bits	oer	1688370183FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF7F	"2.999.1.340282366920938463463374607431768211455"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3
+main	FruitObjectIdentifier	Variety-Id	arc-of-128-bits	der	061688370183FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF7F	"2.999.1.340282366920938463463374607431768211455"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.3
+main	FruitObjectIdentifier	Variety-Id	relative-component	uper	0788370105010407	"2.999.1.5.1.4.7"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.6
+main	FruitObjectIdentifier	Variety-Id	relative-component	aper	0788370105010407	"2.999.1.5.1.4.7"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.6
+main	FruitObjectIdentifier	Variety-Id	relative-component	oer	0788370105010407	"2.999.1.5.1.4.7"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.6
+main	FruitObjectIdentifier	Variety-Id	relative-component	der	060788370105010407	"2.999.1.5.1.4.7"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.6
+main	FruitObjectIdentifier	Branch	one-arc	uper	0101	"1"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	one-arc	aper	0101	"1"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	one-arc	oer	0101	"1"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	one-arc	der	0D0101	"1"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	three-arcs	uper	060C8768868D1F	"12.1000.99999"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	three-arcs	aper	060C8768868D1F	"12.1000.99999"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	three-arcs	oer	060C8768868D1F	"12.1000.99999"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	three-arcs	der	0D060C8768868D1F	"12.1000.99999"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	named	uper	02030E	"3.14"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.680 33.3
+main	FruitObjectIdentifier	Branch	named	aper	02030E	"3.14"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.680 33.3
+main	FruitObjectIdentifier	Branch	named	oer	02030E	"3.14"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.680 33.3
+main	FruitObjectIdentifier	Branch	named	der	0D02030E	"3.14"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.680 33.3
+main	FruitObjectIdentifier	Branch	arc-past-64-bits	uper	0B0082808080808080808000	"0.18446744073709551616"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	arc-past-64-bits	aper	0B0082808080808080808000	"0.18446744073709551616"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	arc-past-64-bits	oer	0B0082808080808080808000	"0.18446744073709551616"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	arc-past-64-bits	der	0D0B0082808080808080808000	"0.18446744073709551616"	X.690 8.20; X.691 25; X.696 22; X.697 33
+main	FruitObjectIdentifier	Apple-Variety	single-value	uper	058837010501	"2.999.1.5.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.691 10.3
+main	FruitObjectIdentifier	Apple-Variety	single-value	aper	058837010501	"2.999.1.5.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.691 10.3
+main	FruitObjectIdentifier	Apple-Variety	single-value	oer	058837010501	"2.999.1.5.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.691 10.3
+main	FruitObjectIdentifier	Apple-Variety	single-value	der	06058837010501	"2.999.1.5.1"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.691 10.3
+main	FruitObjectIdentifier	Small-Branch	single-value	uper	0102	"2"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.691 10.3
+main	FruitObjectIdentifier	Small-Branch	single-value	aper	0102	"2"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.691 10.3
+main	FruitObjectIdentifier	Small-Branch	single-value	oer	0102	"2"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.691 10.3
+main	FruitObjectIdentifier	Small-Branch	single-value	der	0D0102	"2"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.691 10.3
+main	FruitObjectIdentifier	Variety-Record	list-only	uper	0000	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9
+main	FruitObjectIdentifier	Variety-Record	list-only	aper	0000	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9
+main	FruitObjectIdentifier	Variety-Record	list-only	oer	000100	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9
+main	FruitObjectIdentifier	Variety-Record	list-only	der	3002A200	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9
+main	FruitObjectIdentifier	Variety-Record	id-and-kinds	uper	81620DC041404040E20DC040	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19
+main	FruitObjectIdentifier	Variety-Record	id-and-kinds	aper	800588370105010103883701	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19
+main	FruitObjectIdentifier	Variety-Record	id-and-kinds	oer	80058837010501010103883701	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19
+main	FruitObjectIdentifier	Variety-Record	id-and-kinds	der	300E80058837010501A2050603883701	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19
+main	FruitObjectIdentifier	Branch	sample-minimal	uper	03C27B01	"8571.1"	confirmed by independent implementations
+main	FruitObjectIdentifier	Branch	sample-minimal	aper	03C27B01	"8571.1"	confirmed by independent implementations
+main	FruitObjectIdentifier	Branch	sample-minimal	oer	03C27B01	"8571.1"	confirmed by independent implementations
+main	FruitObjectIdentifier	Branch	sample-minimal	der	0D03C27B01	"8571.1"	confirmed by independent implementations
+main	FruitObjectIdentifier	Variety-Record	sample-full	uper	C0E20DC040F09EC040C0E20DC040E20DC040E20DC040	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations
+main	FruitObjectIdentifier	Variety-Record	sample-full	aper	C00388370103C27B0103038837010388370103883701	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations
+main	FruitObjectIdentifier	Variety-Record	sample-full	oer	C00388370103C27B010103038837010388370103883701	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations
+main	FruitObjectIdentifier	Variety-Record	sample-full	der	301B80038837018103C27B01A20F060388370106038837010603883701	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations

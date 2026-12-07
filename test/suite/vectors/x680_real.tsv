@@ -1,0 +1,101 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitReal	Sugar-Content	plus-zero	uper	00	0	X.690 8.5.2, 11.3; X.691 15; X.696 12.4; X.697 23.3
+main	FruitReal	Sugar-Content	plus-zero	aper	00	0	X.690 8.5.2, 11.3; X.691 15; X.696 12.4; X.697 23.3
+main	FruitReal	Sugar-Content	plus-zero	oer	00	0	X.690 8.5.2, 11.3; X.691 15; X.696 12.4; X.697 23.3
+main	FruitReal	Sugar-Content	plus-zero	der	0900	0	X.690 8.5.2, 11.3; X.691 15; X.696 12.4; X.697 23.3
+main	FruitReal	Sugar-Content	minus-zero	uper	0143	"-0"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	minus-zero	aper	0143	"-0"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	minus-zero	oer	0143	"-0"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	minus-zero	der	090143	"-0"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	half	uper	0380FF01	0.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	half	aper	0380FF01	0.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	half	oer	0380FF01	0.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	half	der	090380FF01	0.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	negative	uper	03C0FF05	-2.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	negative	aper	03C0FF05	-2.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	negative	oer	03C0FF05	-2.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	negative	der	0903C0FF05	-2.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	large	uper	05800A59682F	6000000000	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	large	aper	05800A59682F	6000000000	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	large	oer	05800A59682F	6000000000	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	large	der	0905800A59682F	6000000000	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4
+main	FruitReal	Sugar-Content	two-octet-exponent	uper	048103E801	1.0715086071862673e+301	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.690 8.5.7.4 b
+main	FruitReal	Sugar-Content	two-octet-exponent	aper	048103E801	1.0715086071862673e+301	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.690 8.5.7.4 b
+main	FruitReal	Sugar-Content	two-octet-exponent	oer	048103E801	1.0715086071862673e+301	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.690 8.5.7.4 b
+main	FruitReal	Sugar-Content	two-octet-exponent	der	09048103E801	1.0715086071862673e+301	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.690 8.5.7.4 b
+main	FruitReal	Sugar-Content	plus-infinity	uper	0140	"INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	plus-infinity	aper	0140	"INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	plus-infinity	oer	0140	"INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	plus-infinity	der	090140	"INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	minus-infinity	uper	0141	"-INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	minus-infinity	aper	0141	"-INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	minus-infinity	oer	0141	"-INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	minus-infinity	der	090141	"-INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	not-a-number	uper	0142	"NaN"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	not-a-number	aper	0142	"NaN"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	not-a-number	oer	0142	"NaN"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	not-a-number	der	090142	"NaN"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2
+main	FruitReal	Sugar-Content	base-10	uper	0603312E452D31	{"base10Value":0.1}	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Sugar-Content	base-10	aper	0603312E452D31	{"base10Value":0.1}	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Sugar-Content	base-10	oer	0603312E452D31	{"base10Value":0.1}	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Sugar-Content	base-10	der	090603312E452D31	{"base10Value":0.1}	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Binary-Weight	base-2	uper	0380FE03	0.75	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.1 b
+main	FruitReal	Binary-Weight	base-2	aper	0380FE03	0.75	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.1 b
+main	FruitReal	Binary-Weight	base-2	oer	0380FE03	0.75	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.1 b
+main	FruitReal	Binary-Weight	base-2	der	090380FE03	0.75	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.1 b
+main	FruitReal	Decimal-Price	base-10-fraction	uper	08033132352E452D32	1.25	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Decimal-Price	base-10-fraction	aper	08033132352E452D32	1.25	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Decimal-Price	base-10-fraction	oer	08033132352E452D32	1.25	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Decimal-Price	base-10-fraction	der	0908033132352E452D32	1.25	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Decimal-Price	base-10-whole	uper	0503312E4532	100	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Decimal-Price	base-10-whole	aper	0503312E4532	100	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Decimal-Price	base-10-whole	oer	0503312E4532	100	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Decimal-Price	base-10-whole	der	090503312E4532	100	X.680 21.3, 21.8; X.690 8.5.8, 11.3.2; X.691 15; X.696 12.4; X.697 23.1.4, 23.4
+main	FruitReal	Single-Precision	binary32	uper	0380FF03	1.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.2
+main	FruitReal	Single-Precision	binary32	aper	0380FF03	1.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.2
+main	FruitReal	Single-Precision	binary32	oer	3FC00000	1.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.2
+main	FruitReal	Single-Precision	binary32	der	090380FF03	1.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.2
+main	FruitReal	Single-Precision	binary32-negative	uper	03C0FB05	-0.15625	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.2
+main	FruitReal	Single-Precision	binary32-negative	aper	03C0FB05	-0.15625	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.2
+main	FruitReal	Single-Precision	binary32-negative	oer	BE200000	-0.15625	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.2
+main	FruitReal	Single-Precision	binary32-negative	der	0903C0FB05	-0.15625	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.2
+main	FruitReal	Double-Precision	binary64	uper	0380FF03	1.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.3
+main	FruitReal	Double-Precision	binary64	aper	0380FF03	1.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.3
+main	FruitReal	Double-Precision	binary64	oer	3FF8000000000000	1.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.3
+main	FruitReal	Double-Precision	binary64	der	090380FF03	1.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.3
+main	FruitReal	Double-Precision	binary64-negative	uper	03C0FF05	-2.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.3
+main	FruitReal	Double-Precision	binary64-negative	aper	03C0FF05	-2.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.3
+main	FruitReal	Double-Precision	binary64-negative	oer	C004000000000000	-2.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.3
+main	FruitReal	Double-Precision	binary64-negative	der	0903C0FF05	-2.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.696 12.3
+main	FruitReal	Float-With-Specials	number	uper	03800101	2	X.690 8.5.7, 11.3.1; X.691 15
+main	FruitReal	Float-With-Specials	number	aper	03800101	2	X.690 8.5.7, 11.3.1; X.691 15
+main	FruitReal	Float-With-Specials	number	der	0903800101	2	X.690 8.5.7, 11.3.1; X.691 15
+main	FruitReal	Float-With-Specials	plus-infinity	uper	0140	"INF"	X.690 8.5.9; X.691 15
+main	FruitReal	Float-With-Specials	plus-infinity	aper	0140	"INF"	X.690 8.5.9; X.691 15
+main	FruitReal	Float-With-Specials	plus-infinity	der	090140	"INF"	X.690 8.5.9; X.691 15
+main	FruitReal	Ripeness-Index	half	uper	0380FF01	0.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.691 10.3.14; X.696 8.2.1
+main	FruitReal	Ripeness-Index	half	aper	0380FF01	0.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.691 10.3.14; X.696 8.2.1
+main	FruitReal	Ripeness-Index	half	oer	0380FF01	0.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.691 10.3.14; X.696 8.2.1
+main	FruitReal	Ripeness-Index	half	der	090380FF01	0.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.691 10.3.14; X.696 8.2.1
+main	FruitReal	Acidity	base-2	uper	0380FF07	3.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.697 23.1.3 a
+main	FruitReal	Acidity	base-2	aper	0380FF07	3.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.697 23.1.3 a
+main	FruitReal	Acidity	base-2	oer	0380FF07	3.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.697 23.1.3 a
+main	FruitReal	Acidity	base-2	der	090380FF07	3.5	X.690 8.5.7, 11.3.1; X.691 15; X.696 12.4; X.697 23.1.3 a
+main	FruitReal	Unbounded-Limit	minus-infinity	uper	0141	"-INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2; X.696 8.2.1 b, 12.1 a
+main	FruitReal	Unbounded-Limit	minus-infinity	aper	0141	"-INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2; X.696 8.2.1 b, 12.1 a
+main	FruitReal	Unbounded-Limit	minus-infinity	oer	0141	"-INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2; X.696 8.2.1 b, 12.1 a
+main	FruitReal	Unbounded-Limit	minus-infinity	der	090141	"-INF"	X.690 8.5.9; X.691 15; X.696 12.4; X.697 23.2; X.696 8.2.1 b, 12.1 a
+main	FruitReal	Juice-Profile	sugar-only	uper	001C07F808	{"sugar":0.5}	X.691 19, 15; X.696 16, 12; X.690 8.9
+main	FruitReal	Juice-Profile	sugar-only	aper	000380FF01	{"sugar":0.5}	X.691 19, 15; X.696 16, 12; X.690 8.9
+main	FruitReal	Juice-Profile	sugar-only	oer	000380FF01	{"sugar":0.5}	X.691 19, 15; X.696 16, 12; X.690 8.9
+main	FruitReal	Juice-Profile	sugar-only	der	3005800380FF01	{"sugar":0.5}	X.691 19, 15; X.696 16, 12; X.690 8.9
+main	FruitReal	Juice-Profile	base-2-not-the-default	uper	801C07F8081C07F838	{"sugar":0.5,"acid":3.5}	X.680 21.3, 21.8; X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitReal	Juice-Profile	base-2-not-the-default	aper	800380FF010380FF07	{"sugar":0.5,"acid":3.5}	X.680 21.3, 21.8; X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitReal	Juice-Profile	base-2-not-the-default	oer	800380FF010380FF07	{"sugar":0.5,"acid":3.5}	X.680 21.3, 21.8; X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitReal	Juice-Profile	base-2-not-the-default	der	300A800380FF01810380FF07	{"sugar":0.5,"acid":3.5}	X.680 21.3, 21.8; X.691 19.5; X.696 31.9; X.690 11.5
+main	FruitReal	Juice-Profile	binary32-component	uper	101C07F8081C07F818	{"sugar":0.5,"weight":1.5}	X.691 19, 15; X.696 16, 12.2; X.690 8.9
+main	FruitReal	Juice-Profile	binary32-component	aper	100380FF010380FF03	{"sugar":0.5,"weight":1.5}	X.691 19, 15; X.696 16, 12.2; X.690 8.9
+main	FruitReal	Juice-Profile	binary32-component	oer	100380FF013FC00000	{"sugar":0.5,"weight":1.5}	X.691 19, 15; X.696 16, 12.2; X.690 8.9
+main	FruitReal	Juice-Profile	binary32-component	der	300A800380FF01840380FF03	{"sugar":0.5,"weight":1.5}	X.691 19, 15; X.696 16, 12.2; X.690 8.9
+main	FruitReal	Float-With-Specials	number	oer	-	2	X.696 12.1 d makes the constraint of a union the hull of its members, and does not say whether a special value widens it
+main	FruitReal	Float-With-Specials	plus-infinity	oer	-	"INF"	X.696 12.1 d makes the constraint of a union the hull of its members, and does not say whether a special value widens it

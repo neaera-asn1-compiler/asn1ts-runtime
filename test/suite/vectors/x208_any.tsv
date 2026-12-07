@@ -1,0 +1,46 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitAny1988	Loose-Item	ia5-string	der	16046B697769	"16046B697769"	X.208 27; X.690 8.23
+main	FruitAny1988	Loose-Item	null	der	0500	"0500"	X.208 27; X.690 8.8
+main	FruitAny1988	Bin-Label	kind-1	der	30080201011603666967	{"kind":1,"contents":"1603666967"}	X.208 27; X.690 8.9, 8.3, 8.23
+main	FruitAny1988	Bin-Label	kind-3	der	300B0201033006020102020109	{"kind":3,"contents":"3006020102020109"}	X.208 27; X.690 8.9, 8.3, 8.23
+main	FruitAny1988	Tagged-Label	note	der	3008020102A003020107	{"kind":2,"note":"020107"}	X.208 26.7 c, 27; X.690 8.14, 8.9, 8.3, 8.23
+main	FruitAny1988	Tagged-Label	extra	der	300B020101A10616046C696D65	{"kind":1,"extra":"16046C696D65"}	X.208 26.7 c, 27; X.690 8.14, 8.9, 8.3, 8.23
+main	FruitAny1988	Loose-Items	two	der	30060201040101FF	["020104","0101FF"]	X.208 21, 27; X.690 8.10, 8.3, 8.2
+main	FruitAny1988	Loose-Items	empty	der	3000	[]	X.208 21, 27; X.690 8.10, 8.3, 8.2
+main	FruitAny1988	Crate-Weight	sample-minimal	uper	01000100	{"pounds":0,"ounces":0}	confirmed by independent implementations
+main	FruitAny1988	Crate-Weight	sample-minimal	aper	01000100	{"pounds":0,"ounces":0}	confirmed by independent implementations
+main	FruitAny1988	Crate-Weight	sample-minimal	oer	01000100	{"pounds":0,"ounces":0}	confirmed by independent implementations
+main	FruitAny1988	Crate-Weight	sample-full	uper	012A012A	{"pounds":42,"ounces":42}	confirmed by independent implementations
+main	FruitAny1988	Crate-Weight	sample-full	aper	012A012A	{"pounds":42,"ounces":42}	confirmed by independent implementations
+main	FruitAny1988	Crate-Weight	sample-full	oer	012A012A	{"pounds":42,"ounces":42}	confirmed by independent implementations
+main	FruitAny1988	Tagged-Label	sample-minimal	der	3003020100	{"kind":0}	confirmed by independent implementations
+main	FruitAny1988	Bin-Label	kind-1	aper	-	{"kind":1,"contents":"1603666967"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Bin-Label	kind-3	aper	-	{"kind":3,"contents":"3006020102020109"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Bin-Label	kind-1	oer	-	{"kind":1,"contents":"1603666967"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Bin-Label	kind-3	oer	-	{"kind":3,"contents":"3006020102020109"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Bin-Label	kind-1	uper	-	{"kind":1,"contents":"1603666967"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Bin-Label	kind-3	uper	-	{"kind":3,"contents":"3006020102020109"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Item	ia5-string	aper	-	"16046B697769"	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Item	null	aper	-	"0500"	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Item	ia5-string	oer	-	"16046B697769"	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Item	null	oer	-	"0500"	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Item	ia5-string	uper	-	"16046B697769"	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Item	null	uper	-	"0500"	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Items	empty	aper	-	[]	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Items	sample-minimal	aper	-	[]	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Items	two	aper	-	["020104","0101FF"]	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Items	empty	oer	-	[]	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Items	sample-minimal	oer	-	[]	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Items	two	oer	-	["020104","0101FF"]	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Items	empty	uper	-	[]	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Items	sample-minimal	uper	-	[]	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Loose-Items	two	uper	-	["020104","0101FF"]	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Tagged-Label	extra	aper	-	{"kind":1,"extra":"16046C696D65"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Tagged-Label	note	aper	-	{"kind":2,"note":"020107"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Tagged-Label	sample-minimal	aper	-	{"kind":0}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Tagged-Label	extra	oer	-	{"kind":1,"extra":"16046C696D65"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Tagged-Label	note	oer	-	{"kind":2,"note":"020107"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Tagged-Label	sample-minimal	oer	-	{"kind":0}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Tagged-Label	extra	uper	-	{"kind":1,"extra":"16046C696D65"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Tagged-Label	note	uper	-	{"kind":2,"note":"020107"}	X.691, X.696 and X.693 give no encoding of the any type of X.208
+main	FruitAny1988	Tagged-Label	sample-minimal	uper	-	{"kind":0}	X.691, X.696 and X.693 give no encoding of the any type of X.208

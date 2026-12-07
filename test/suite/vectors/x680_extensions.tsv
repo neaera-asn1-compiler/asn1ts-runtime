@@ -1,0 +1,192 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitExtensions	Plain-Jar	no-additions	uper	01A334B380	{"jam":"Fig"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Plain-Jar	no-additions	aper	0003466967	{"jam":"Fig"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Plain-Jar	no-additions	oer	0003466967	{"jam":"Fig"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Plain-Jar	no-additions	der	30058003466967	{"jam":"Fig"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	root-only	uper	0A	{"apples":10}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	root-only	aper	0A	{"apples":10}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	root-only	oer	000A	{"apples":10}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	root-only	der	300380010A	{"apples":10}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	with-pears	uper	8A05004100	{"apples":10,"pears":2}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	with-pears	aper	8A05000104	{"apples":10,"pears":2}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	with-pears	oer	800A0205800102	{"apples":10,"pears":2}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	with-pears	der	300680010A810102	{"apples":10,"pears":2}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	all-additions	uper	8A05C0410071806000	{"apples":10,"pears":2,"plums":99,"figs":true}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	all-additions	aper	8A05C0010401C60180	{"apples":10,"pears":2,"plums":99,"figs":true}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	all-additions	oer	800A0205E00102016301FF	{"apples":10,"pears":2,"plums":99,"figs":true}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Fruit-Crate	all-additions	der	300C80010A8101028201638301FF	{"apples":10,"pears":2,"plums":99,"figs":true}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Gift-Box	first-group	uper	82A832B0B93983801400	{"name":"Pears","ribbon":true}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Gift-Box	first-group	aper	8005506561727307000140	{"name":"Pears","ribbon":true}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Gift-Box	first-group	oer	800550656172730204800200FF	{"name":"Pears","ribbon":true}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Gift-Box	first-group	der	300A800550656172738101FF	{"name":"Pears","ribbon":true}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Gift-Box	group-of-null	uper	8003101000	{"name":"","seal":null}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 11.1.3.1
+main	FruitExtensions	Gift-Box	group-of-null	aper	800006200100	{"name":"","seal":null}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 11.1.3.1
+main	FruitExtensions	Gift-Box	group-of-null	oer	800002041000	{"name":"","seal":null}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 11.1.3.1
+main	FruitExtensions	Gift-Box	group-of-null	der	300480008500	{"name":"","seal":null}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 11.1.3.1
+main	FruitExtensions	Gift-Box	single-addition	uper	80A0832029C400	{"name":"A","weight":5000}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Gift-Box	single-addition	aper	8001410640021388	{"name":"A","weight":5000}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Gift-Box	single-addition	oer	800141020420021388	{"name":"A","weight":5000}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Gift-Box	single-addition	der	300780014184021388	{"name":"A","weight":5000}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Recipe-Card	group-absent	uper	01A530B680	{"title":"Jam"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Recipe-Card	group-absent	aper	00034A616D	{"title":"Jam"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Recipe-Card	group-absent	oer	00034A616D	{"title":"Jam"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Recipe-Card	group-absent	der	300580034A616D	{"title":"Jam"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Recipe-Card	optional-in-group	uper	81A530B68081216000	{"title":"Jam","minutes":45}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 11.5.7.3
+main	FruitExtensions	Recipe-Card	optional-in-group	aper	80034A616D010340002C	{"title":"Jam","minutes":45}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 11.5.7.3
+main	FruitExtensions	Recipe-Card	optional-in-group	oer	80034A616D0207800340002D	{"title":"Jam","minutes":45}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 11.5.7.3
+main	FruitExtensions	Recipe-Card	optional-in-group	der	300880034A616D82012D	{"title":"Jam","minutes":45}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 11.5.7.3
+main	FruitExtensions	Market-Ticket	with-row	uper	8181F402040284	{"stall":4,"row":"B","price":250}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.1; X.690 8.9.3
+main	FruitExtensions	Market-Ticket	with-row	aper	818000FA01020142	{"stall":4,"row":"B","price":250}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.1; X.690 8.9.3
+main	FruitExtensions	Market-Ticket	with-row	oer	800400FA020780020142	{"stall":4,"row":"B","price":250}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.1; X.690 8.9.3
+main	FruitExtensions	Market-Ticket	with-row	der	300A800104820142810200FA	{"stall":4,"row":"B","price":250}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.1; X.690 8.9.3
+main	FruitExtensions	Market-Ticket	root-after-marker	uper	63CE20	{"stall":200,"price":10000}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.1
+main	FruitExtensions	Market-Ticket	root-after-marker	aper	63802710	{"stall":200,"price":10000}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.1
+main	FruitExtensions	Market-Ticket	root-after-marker	oer	00C82710	{"stall":200,"price":10000}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.1
+main	FruitExtensions	Market-Ticket	root-after-marker	der	3008800200C881022710	{"stall":200,"price":10000}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.1
+main	FruitExtensions	Fruit-Basket	root	uper	74	{"items":30}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 52.2
+main	FruitExtensions	Fruit-Basket	root	aper	74	{"items":30}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 52.2
+main	FruitExtensions	Fruit-Basket	root	oer	001E	{"items":30}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 52.2
+main	FruitExtensions	Fruit-Basket	root	der	300380011E	{"items":30}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 52.2
+main	FruitExtensions	Fruit-Basket	addition	uper	F4040805E0	{"items":30,"note":"x"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 52.2
+main	FruitExtensions	Fruit-Basket	addition	aper	F404020178	{"items":30,"note":"x"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 52.2
+main	FruitExtensions	Fruit-Basket	addition	oer	801E020780020178	{"items":30,"note":"x"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 52.2
+main	FruitExtensions	Fruit-Basket	addition	der	300680011E810178	{"items":30,"note":"x"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 52.2
+main	FruitExtensions	Basket-Kind	root	uper	00	{"wicker":null}	X.691 23.4, 23.5, 23.7; X.696 20; X.690 8.13
+main	FruitExtensions	Basket-Kind	root	aper	00	{"wicker":null}	X.691 23.4, 23.5, 23.7; X.696 20; X.690 8.13
+main	FruitExtensions	Basket-Kind	root	oer	80	{"wicker":null}	X.691 23.4, 23.5, 23.7; X.696 20; X.690 8.13
+main	FruitExtensions	Basket-Kind	root	der	8000	{"wicker":null}	X.691 23.4, 23.5, 23.7; X.696 20; X.690 8.13
+main	FruitExtensions	Stall-Report	root	uper	008080	{"sold":1}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 21
+main	FruitExtensions	Stall-Report	root	aper	000101	{"sold":1}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 21
+main	FruitExtensions	Stall-Report	root	oer	000101	{"sold":1}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 21
+main	FruitExtensions	Stall-Report	root	der	3103800101	{"sold":1}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 21
+main	FruitExtensions	Stall-Report	group	uper	80808140C0204000	{"sold":1,"donated":2}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 21
+main	FruitExtensions	Stall-Report	group	aper	800101028003000102	{"sold":1,"donated":2}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 21
+main	FruitExtensions	Stall-Report	group	oer	80010102064003000102	{"sold":1,"donated":2}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 21
+main	FruitExtensions	Stall-Report	group	der	3106800101820102	{"sold":1,"donated":2}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.691 21
+main	FruitExtensions	Stand-Notice	root	uper	005E00	{"order":"x"}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13
+main	FruitExtensions	Stand-Notice	root	aper	000178	{"order":"x"}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13
+main	FruitExtensions	Stand-Notice	root	oer	800178	{"order":"x"}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13
+main	FruitExtensions	Stand-Notice	root	der	800178	{"order":"x"}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13
+main	FruitExtensions	Stand-Notice	alternative-in-group	uper	810F0E706C756D7320666F722066696773	{"exchange":"plums for figs"}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.691 23.2
+main	FruitExtensions	Stand-Notice	alternative-in-group	aper	810F0E706C756D7320666F722066696773	{"exchange":"plums for figs"}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.691 23.2
+main	FruitExtensions	Stand-Notice	alternative-in-group	oer	830F0E706C756D7320666F722066696773	{"exchange":"plums for figs"}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.691 23.2
+main	FruitExtensions	Stand-Notice	alternative-in-group	der	830E706C756D7320666F722066696773	{"exchange":"plums for figs"}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.691 23.2
+main	FruitExtensions	Stand-Notice	after-group	uper	830180	{"gift":true}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.691 23.2
+main	FruitExtensions	Stand-Notice	after-group	aper	830180	{"gift":true}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.691 23.2
+main	FruitExtensions	Stand-Notice	after-group	oer	8501FF	{"gift":true}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.691 23.2
+main	FruitExtensions	Stand-Notice	after-group	der	8501FF	{"gift":true}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.691 23.2
+main	FruitExtensions	Delivery-Note	root	uper	0080	{"crate":{"apples":1}}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Delivery-Note	root	aper	0080	{"crate":{"apples":1}}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Delivery-Note	root	oer	000001	{"crate":{"apples":1}}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Delivery-Note	root	der	3005A003800101	{"crate":{"apples":1}}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Delivery-Note	choice-in-group	uper	8081404800	{"crate":{"apples":1},"message":{"cancel":null}}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Delivery-Note	choice-in-group	aper	8081400120	{"crate":{"apples":1},"message":{"cancel":null}}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Delivery-Note	choice-in-group	oer	800001020640020081	{"crate":{"apples":1},"message":{"cancel":null}}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Delivery-Note	choice-in-group	der	3009A003800101A2028100	{"crate":{"apples":1},"message":{"cancel":null}}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13
+main	FruitExtensions	Tray	upper-bound	uper	24	{"slots":10}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1; X.696 8.2.1 a
+main	FruitExtensions	Tray	upper-bound	aper	24	{"slots":10}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1; X.696 8.2.1 a
+main	FruitExtensions	Tray	upper-bound	oer	00010A	{"slots":10}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1; X.696 8.2.1 a
+main	FruitExtensions	Tray	upper-bound	der	300380010A	{"slots":10}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1; X.696 8.2.1 a
+main	FruitExtensions	Tray	outside-range	uper	4042C0	{"slots":11}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1, 13.2.4; X.696 8.2.1 a
+main	FruitExtensions	Tray	outside-range	aper	40010B	{"slots":11}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1, 13.2.4; X.696 8.2.1 a
+main	FruitExtensions	Tray	outside-range	oer	00010B	{"slots":11}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1, 13.2.4; X.696 8.2.1 a
+main	FruitExtensions	Tray	outside-range	der	300380010B	{"slots":11}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1, 13.2.4; X.696 8.2.1 a
+main	FruitExtensions	Tray	addition	uper	80040540	{"slots":1,"extra-slots":5}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1
+main	FruitExtensions	Tray	addition	aper	80040150	{"slots":1,"extra-slots":5}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1
+main	FruitExtensions	Tray	addition	oer	800101020780020105	{"slots":1,"extra-slots":5}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1
+main	FruitExtensions	Tray	addition	der	3006800101810105	{"slots":1,"extra-slots":5}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.691 13.2.1
+main	FruitExtensions	Long-Ledger	root	uper	008080	{"id":1}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Long-Ledger	root	aper	000101	{"id":1}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Long-Ledger	root	oer	000101	{"id":1}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensions	Long-Ledger	root	der	3003800101	{"id":1}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9
+main	FruitExtensionVersions	Orchard-Survey	version-three	uper	82580B00C0009000	{"trees":300,"irrigated":true,"soil":"loam"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.680 25.16
+main	FruitExtensionVersions	Orchard-Survey	version-three	aper	80012C058001800120	{"trees":300,"irrigated":true,"soil":"loam"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.680 25.16
+main	FruitExtensionVersions	Orchard-Survey	version-three	oer	80012C0205C001FF020001	{"trees":300,"irrigated":true,"soil":"loam"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.680 25.16
+main	FruitExtensionVersions	Orchard-Survey	version-three	der	300A8002012C8101FF820101	{"trees":300,"irrigated":true,"soil":"loam"}	X.691 19.1, 19.6 to 19.9, 11.9.3.4, 10.2; X.696 16.2, 16.4, 16.5; X.690 8.9; X.680 25.13; X.680 25.16
+main	FruitExtensionVersions	Survey-Answer	versioned-group	uper	8101E8	{"later":30}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.680 29.6
+main	FruitExtensionVersions	Survey-Answer	versioned-group	aper	8101E8	{"later":30}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.680 29.6
+main	FruitExtensionVersions	Survey-Answer	versioned-group	oer	83011E	{"later":30}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.680 29.6
+main	FruitExtensionVersions	Survey-Answer	versioned-group	der	83011E	{"later":30}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.680 29.6
+main	FruitExtensionVersions	Survey-Answer	second-in-group	uper	820100	{"never":null}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.680 29.6; X.691 11.1.3.1
+main	FruitExtensionVersions	Survey-Answer	second-in-group	aper	820100	{"never":null}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.680 29.6; X.691 11.1.3.1
+main	FruitExtensionVersions	Survey-Answer	second-in-group	oer	8400	{"never":null}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.680 29.6; X.691 11.1.3.1
+main	FruitExtensionVersions	Survey-Answer	second-in-group	der	8400	{"never":null}	X.691 23.5, 23.8, 10.2; X.696 20.2; X.690 8.13; X.680 29.6; X.691 11.1.3.1
+main	FruitExtensions	Plain-Jar	sample-minimal	uper	0000	{"jam":""}	confirmed by independent implementations
+main	FruitExtensions	Plain-Jar	sample-minimal	aper	0000	{"jam":""}	confirmed by independent implementations
+main	FruitExtensions	Plain-Jar	sample-minimal	oer	0000	{"jam":""}	confirmed by independent implementations
+main	FruitExtensions	Plain-Jar	sample-minimal	der	30028000	{"jam":""}	confirmed by independent implementations
+main	FruitExtensions	Plain-Jar	sample-full	uper	0430B131B232B333B400	{"jam":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Plain-Jar	sample-full	aper	00086162636465666768	{"jam":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Plain-Jar	sample-full	oer	00086162636465666768	{"jam":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Plain-Jar	sample-full	der	300A80086162636465666768	{"jam":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Crate	sample-minimal	oer	0000	{"apples":0}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Crate	sample-minimal	der	3003800100	{"apples":0}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Crate	sample-full	oer	80630205E00163016301FF	{"apples":99,"pears":99,"plums":99,"figs":true}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Crate	sample-full	der	300C8001638101638201638301FF	{"apples":99,"pears":99,"plums":99,"figs":true}	confirmed by independent implementations
+main	FruitExtensions	Gift-Box	sample-minimal	uper	0000	{"name":""}	confirmed by independent implementations
+main	FruitExtensions	Gift-Box	sample-minimal	aper	0000	{"name":""}	confirmed by independent implementations
+main	FruitExtensions	Gift-Box	sample-minimal	der	30028000	{"name":""}	confirmed by independent implementations
+main	FruitExtensions	Gift-Box	sample-full	der	3020800861626364656667688101FF82086162636465666768830101840213888500	{"name":"abcdefgh","ribbon":true,"card":"abcdefgh","wrap-color":"gold","weight":5000,"seal":null}	confirmed by independent implementations
+main	FruitExtensions	Recipe-Card	sample-minimal	uper	0000	{"title":""}	confirmed by independent implementations
+main	FruitExtensions	Recipe-Card	sample-minimal	aper	0000	{"title":""}	confirmed by independent implementations
+main	FruitExtensions	Recipe-Card	sample-minimal	oer	0000	{"title":""}	confirmed by independent implementations
+main	FruitExtensions	Recipe-Card	sample-minimal	der	30028000	{"title":""}	confirmed by independent implementations
+main	FruitExtensions	Recipe-Card	sample-full	uper	8430B131B232B333B40081772B80	{"title":"abcdefgh","serves":12,"minutes":600}	confirmed by independent implementations
+main	FruitExtensions	Recipe-Card	sample-full	aper	800861626364656667680103EC0257	{"title":"abcdefgh","serves":12,"minutes":600}	confirmed by independent implementations
+main	FruitExtensions	Recipe-Card	sample-full	oer	8008616263646566676802078004C00C0258	{"title":"abcdefgh","serves":12,"minutes":600}	confirmed by independent implementations
+main	FruitExtensions	Recipe-Card	sample-full	der	30118008616263646566676881010C82020258	{"title":"abcdefgh","serves":12,"minutes":600}	confirmed by independent implementations
+main	FruitExtensions	Market-Ticket	sample-minimal	uper	000000	{"stall":1,"price":0}	confirmed by independent implementations
+main	FruitExtensions	Market-Ticket	sample-minimal	aper	00000000	{"stall":1,"price":0}	confirmed by independent implementations
+main	FruitExtensions	Market-Ticket	sample-minimal	der	3006800101810100	{"stall":1,"price":0}	confirmed by independent implementations
+main	FruitExtensions	Market-Ticket	sample-full	uper	E3CE20021210C2C4C6C8CACCCED0	{"stall":200,"row":"abcdefgh","price":10000}	confirmed by independent implementations
+main	FruitExtensions	Market-Ticket	sample-full	aper	E38027100109086162636465666768	{"stall":200,"row":"abcdefgh","price":10000}	confirmed by independent implementations
+main	FruitExtensions	Market-Ticket	sample-full	der	3012800200C88208616263646566676881022710	{"stall":200,"row":"abcdefgh","price":10000}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Basket	sample-minimal	uper	00	{"items":1}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Basket	sample-minimal	aper	00	{"items":1}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Basket	sample-minimal	oer	0001	{"items":1}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Basket	sample-minimal	der	3003800101	{"items":1}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Basket	sample-full	uper	F404242185898D9195999DA0	{"items":30,"note":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Basket	sample-full	aper	F40409086162636465666768	{"items":30,"note":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Basket	sample-full	oer	801E02078009086162636465666768	{"items":30,"note":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Fruit-Basket	sample-full	der	300D80011E81086162636465666768	{"items":30,"note":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Stall-Report	sample-minimal	uper	008000	{"sold":0}	confirmed by independent implementations
+main	FruitExtensions	Stall-Report	sample-minimal	aper	000100	{"sold":0}	confirmed by independent implementations
+main	FruitExtensions	Stall-Report	sample-minimal	oer	000100	{"sold":0}	confirmed by independent implementations
+main	FruitExtensions	Stall-Report	sample-minimal	der	3103800100	{"sold":0}	confirmed by independent implementations
+main	FruitExtensions	Stall-Report	sample-full	der	310C80012A81012A82012A83012A	{"sold":42,"spoiled":42,"donated":42,"composted":42}	confirmed by independent implementations
+main	FruitExtensions	Stand-Notice	sample-minimal	uper	0000	{"order":""}	confirmed by independent implementations
+main	FruitExtensions	Stand-Notice	sample-minimal	aper	0000	{"order":""}	confirmed by independent implementations
+main	FruitExtensions	Stand-Notice	sample-minimal	oer	8000	{"order":""}	confirmed by independent implementations
+main	FruitExtensions	Stand-Notice	sample-minimal	der	8000	{"order":""}	confirmed by independent implementations
+main	FruitExtensions	Stand-Notice	sample-full	uper	02185898D9195999DA00	{"order":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Stand-Notice	sample-full	aper	00086162636465666768	{"order":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Stand-Notice	sample-full	oer	80086162636465666768	{"order":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Stand-Notice	sample-full	der	80086162636465666768	{"order":"abcdefgh"}	confirmed by independent implementations
+main	FruitExtensions	Delivery-Note	sample-minimal	der	3005A003800100	{"crate":{"apples":0}}	confirmed by independent implementations
+main	FruitExtensions	Delivery-Note	sample-full	der	304FA00C8001638101638201638301FFA120800861626364656667688101FF82086162636465666768830101840213888500A20A80086162636465666768A3118008616263646566676881010C82020258	{"crate":{"apples":99,"pears":99,"plums":99,"figs":true},"box":{"name":"abcdefgh","ribbon":true,"card":"abcdefgh","wrap-color":"gold","weight":5000,"seal":null},"message":{"order":"abcdefgh"},"recipe":{"title":"abcdefgh","serves":12,"minutes":600}}	confirmed by independent implementations
+main	FruitExtensions	Tray	sample-minimal	uper	00	{"slots":1}	confirmed by independent implementations
+main	FruitExtensions	Tray	sample-minimal	aper	00	{"slots":1}	confirmed by independent implementations
+main	FruitExtensions	Tray	sample-minimal	oer	000101	{"slots":1}	confirmed by independent implementations
+main	FruitExtensions	Tray	sample-minimal	der	3003800101	{"slots":1}	confirmed by independent implementations
+main	FruitExtensions	Tray	sample-full	uper	A4040540	{"slots":10,"extra-slots":5}	confirmed by independent implementations
+main	FruitExtensions	Tray	sample-full	aper	A4040150	{"slots":10,"extra-slots":5}	confirmed by independent implementations
+main	FruitExtensions	Tray	sample-full	oer	80010A020780020105	{"slots":10,"extra-slots":5}	confirmed by independent implementations
+main	FruitExtensions	Tray	sample-full	der	300680010A810105	{"slots":10,"extra-slots":5}	confirmed by independent implementations
+main	FruitExtensions	Long-Ledger	sample-minimal	uper	008000	{"id":0}	confirmed by independent implementations
+main	FruitExtensions	Long-Ledger	sample-minimal	aper	000100	{"id":0}	confirmed by independent implementations
+main	FruitExtensions	Long-Ledger	sample-minimal	oer	000100	{"id":0}	confirmed by independent implementations
+main	FruitExtensions	Long-Ledger	sample-minimal	der	3003800100	{"id":0}	confirmed by independent implementations
+main	FruitExtensions	Long-Ledger	sample-full	uper	809551BFFFFFFFFFFFFFFFFF0100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100	{"id":42,"a1":null,"a2":null,"a3":null,"a4":null,"a5":null,"a6":null,"a7":null,"a8":null,"a9":null,"a10":null,"a11":null,"a12":null,"a13":null,"a14":null,"a15":null,"a16":null,"a17":null,"a18":null,"a19":null,"a20":null,"a21":null,"a22":null,"a23":null,"a24":null,"a25":null,"a26":null,"a27":null,"a28":null,"a29":null,"a30":null,"a31":null,"a32":null,"a33":null,"a34":null,"a35":null,"a36":null,"a37":null,"a38":null,"a39":null,"a40":null,"a41":null,"a42":null,"a43":null,"a44":null,"a45":null,"a46":null,"a47":null,"a48":null,"a49":null,"a50":null,"a51":null,"a52":null,"a53":null,"a54":null,"a55":null,"a56":null,"a57":null,"a58":null,"a59":null,"a60":null,"a61":null,"a62":null,"a63":null,"a64":null,"a65":null,"a66":null,"a67":null,"a68":null,"a69":null,"a70":null}	confirmed by independent implementations
+main	FruitExtensions	Long-Ledger	sample-full	aper	80012A8046FFFFFFFFFFFFFFFFFC0100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100	{"id":42,"a1":null,"a2":null,"a3":null,"a4":null,"a5":null,"a6":null,"a7":null,"a8":null,"a9":null,"a10":null,"a11":null,"a12":null,"a13":null,"a14":null,"a15":null,"a16":null,"a17":null,"a18":null,"a19":null,"a20":null,"a21":null,"a22":null,"a23":null,"a24":null,"a25":null,"a26":null,"a27":null,"a28":null,"a29":null,"a30":null,"a31":null,"a32":null,"a33":null,"a34":null,"a35":null,"a36":null,"a37":null,"a38":null,"a39":null,"a40":null,"a41":null,"a42":null,"a43":null,"a44":null,"a45":null,"a46":null,"a47":null,"a48":null,"a49":null,"a50":null,"a51":null,"a52":null,"a53":null,"a54":null,"a55":null,"a56":null,"a57":null,"a58":null,"a59":null,"a60":null,"a61":null,"a62":null,"a63":null,"a64":null,"a65":null,"a66":null,"a67":null,"a68":null,"a69":null,"a70":null}	confirmed by independent implementations
+main	FruitExtensions	Long-Ledger	sample-full	oer	80012A0A02FFFFFFFFFFFFFFFFFC00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000	{"id":42,"a1":null,"a2":null,"a3":null,"a4":null,"a5":null,"a6":null,"a7":null,"a8":null,"a9":null,"a10":null,"a11":null,"a12":null,"a13":null,"a14":null,"a15":null,"a16":null,"a17":null,"a18":null,"a19":null,"a20":null,"a21":null,"a22":null,"a23":null,"a24":null,"a25":null,"a26":null,"a27":null,"a28":null,"a29":null,"a30":null,"a31":null,"a32":null,"a33":null,"a34":null,"a35":null,"a36":null,"a37":null,"a38":null,"a39":null,"a40":null,"a41":null,"a42":null,"a43":null,"a44":null,"a45":null,"a46":null,"a47":null,"a48":null,"a49":null,"a50":null,"a51":null,"a52":null,"a53":null,"a54":null,"a55":null,"a56":null,"a57":null,"a58":null,"a59":null,"a60":null,"a61":null,"a62":null,"a63":null,"a64":null,"a65":null,"a66":null,"a67":null,"a68":null,"a69":null,"a70":null}	confirmed by independent implementations
+main	FruitExtensions	Long-Ledger	sample-full	der	3081B780012A8100820083008400850086008700880089008A008B008C008D008E008F0090009100920093009400950096009700980099009A009B009C009D009E009F1F009F20009F21009F22009F23009F24009F25009F26009F27009F28009F29009F2A009F2B009F2C009F2D009F2E009F2F009F30009F31009F32009F33009F34009F35009F36009F37009F38009F39009F3A009F3B009F3C009F3D009F3E009F3F009F40009F41009F42009F43009F44009F45009F4600	{"id":42,"a1":null,"a2":null,"a3":null,"a4":null,"a5":null,"a6":null,"a7":null,"a8":null,"a9":null,"a10":null,"a11":null,"a12":null,"a13":null,"a14":null,"a15":null,"a16":null,"a17":null,"a18":null,"a19":null,"a20":null,"a21":null,"a22":null,"a23":null,"a24":null,"a25":null,"a26":null,"a27":null,"a28":null,"a29":null,"a30":null,"a31":null,"a32":null,"a33":null,"a34":null,"a35":null,"a36":null,"a37":null,"a38":null,"a39":null,"a40":null,"a41":null,"a42":null,"a43":null,"a44":null,"a45":null,"a46":null,"a47":null,"a48":null,"a49":null,"a50":null,"a51":null,"a52":null,"a53":null,"a54":null,"a55":null,"a56":null,"a57":null,"a58":null,"a59":null,"a60":null,"a61":null,"a62":null,"a63":null,"a64":null,"a65":null,"a66":null,"a67":null,"a68":null,"a69":null,"a70":null}	confirmed by independent implementations
+main	FruitExtensionVersions	Orchard-Survey	sample-full	uper	CE200B80C0016B4000E000	{"trees":10000,"irrigated":true,"soil":"sand","slope":45,"organic":true}	confirmed by independent implementations
+main	FruitExtensionVersions	Orchard-Survey	sample-full	aper	80271005C0018002D68001C0	{"trees":10000,"irrigated":true,"soil":"sand","slope":45,"organic":true}	confirmed by independent implementations
+main	FruitExtensionVersions	Orchard-Survey	sample-full	der	3010800227108101FF82010283012D8401FF	{"trees":10000,"irrigated":true,"soil":"sand","slope":45,"organic":true}	confirmed by independent implementations
+main	FruitExtensionVersions	Survey-Answer	sample-minimal	uper	00	{"yes":null}	confirmed by independent implementations
+main	FruitExtensionVersions	Survey-Answer	sample-minimal	aper	00	{"yes":null}	confirmed by independent implementations
+main	FruitExtensionVersions	Survey-Answer	sample-minimal	der	8000	{"yes":null}	confirmed by independent implementations
+decode-only	FruitExtensions	Plain-Jar	unknown-addition	uper	81B334B38080C000	{"jam":"fig"}	X.680 6; X.691 19.1, 19.7, 19.8, 19.9, 11.2.1, 11.9.3.4
+decode-only	FruitExtensions	Plain-Jar	unknown-addition	aper	8003666967010180	{"jam":"fig"}	X.680 6; X.691 19.1, 19.7, 19.8, 19.9, 11.2.1, 11.9.3.4
+decode-only	FruitExtensions	Plain-Jar	unknown-addition	oer	800366696702078001FF	{"jam":"fig"}	X.680 6; X.696 16.2.2, 16.4.1, 16.4.2, 16.4.3, 16.5.1, 30
+decode-only	FruitExtensions	Plain-Jar	unknown-addition	ber	300880036669678101FF	{"jam":"fig"}	X.680 6; X.690 8.9

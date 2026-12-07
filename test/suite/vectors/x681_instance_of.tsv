@@ -1,0 +1,29 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitInstanceOf	Reading	firm	der	280E060788370185290301A0030A0101	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.4
+main	FruitInstanceOf	Reading	sugar	der	280E060788370185290302A00302010C	{"type-id":"2.999.1.681.3.2","value":12}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3
+main	FruitInstanceOf	Logged-Reading	sugar-at-seven	der	3013A00E060788370185290302A00302011E810107	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3; X.680 31.2.7
+main	FruitInstanceOf	Firmness	sample-minimal	uper	00	"soft"	confirmed by independent implementations
+main	FruitInstanceOf	Firmness	sample-minimal	aper	00	"soft"	confirmed by independent implementations
+main	FruitInstanceOf	Firmness	sample-minimal	oer	00	"soft"	confirmed by independent implementations
+main	FruitInstanceOf	Firmness	sample-minimal	der	0A0100	"soft"	confirmed by independent implementations
+main	FruitInstanceOf	Firmness	sample-full	uper	80	"firm"	confirmed by independent implementations
+main	FruitInstanceOf	Firmness	sample-full	aper	80	"firm"	confirmed by independent implementations
+main	FruitInstanceOf	Firmness	sample-full	oer	01	"firm"	confirmed by independent implementations
+main	FruitInstanceOf	Firmness	sample-full	der	0A0101	"firm"	confirmed by independent implementations
+main	FruitInstanceOf	Sugar-Level	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitInstanceOf	Sugar-Level	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitInstanceOf	Sugar-Level	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitInstanceOf	Sugar-Level	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitInstanceOf	Sugar-Level	sample-full	uper	A0	40	confirmed by independent implementations
+main	FruitInstanceOf	Sugar-Level	sample-full	aper	A0	40	confirmed by independent implementations
+main	FruitInstanceOf	Sugar-Level	sample-full	oer	28	40	confirmed by independent implementations
+main	FruitInstanceOf	Sugar-Level	sample-full	der	020128	40	confirmed by independent implementations
+main	FruitInstanceOf	Logged-Reading	sugar-at-seven	aper	-	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.691 10.6.1, X.696 8.4.1 and X.697 give no encoding of the instance-of type
+main	FruitInstanceOf	Logged-Reading	sugar-at-seven	oer	-	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.691 10.6.1, X.696 8.4.1 and X.697 give no encoding of the instance-of type
+main	FruitInstanceOf	Logged-Reading	sugar-at-seven	uper	-	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.691 10.6.1, X.696 8.4.1 and X.697 give no encoding of the instance-of type
+main	FruitInstanceOf	Reading	firm	aper	-	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.691 10.6.1, X.696 8.4.1 and X.697 give no encoding of the instance-of type
+main	FruitInstanceOf	Reading	sugar	aper	-	{"type-id":"2.999.1.681.3.2","value":12}	X.691 10.6.1, X.696 8.4.1 and X.697 give no encoding of the instance-of type
+main	FruitInstanceOf	Reading	firm	oer	-	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.691 10.6.1, X.696 8.4.1 and X.697 give no encoding of the instance-of type
+main	FruitInstanceOf	Reading	sugar	oer	-	{"type-id":"2.999.1.681.3.2","value":12}	X.691 10.6.1, X.696 8.4.1 and X.697 give no encoding of the instance-of type
+main	FruitInstanceOf	Reading	firm	uper	-	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.691 10.6.1, X.696 8.4.1 and X.697 give no encoding of the instance-of type
+main	FruitInstanceOf	Reading	sugar	uper	-	{"type-id":"2.999.1.681.3.2","value":12}	X.691 10.6.1, X.696 8.4.1 and X.697 give no encoding of the instance-of type

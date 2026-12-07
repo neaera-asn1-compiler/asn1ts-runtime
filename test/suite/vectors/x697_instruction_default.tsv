@@ -1,0 +1,9 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitJerDefault	Tray-Size	four-by-six	uper	74	[4,6]	X.697 14, 27.2; X.680 13.5, 31.3.3; X.691 10.6.4, 19, 13.2.5; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerDefault	Tray-Size	four-by-six	aper	74	[4,6]	X.697 14, 27.2; X.680 13.5, 31.3.3; X.691 10.6.4, 19, 13.2.5; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerDefault	Tray-Size	four-by-six	oer	0406	[4,6]	X.697 14, 27.2; X.680 13.5, 31.3.3; X.691 10.6.4, 19, 13.2.5; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerDefault	Tray-Size	four-by-six	der	3006800104810106	[4,6]	X.697 14, 27.2; X.680 13.5, 31.3.3; X.691 10.6.4, 19, 13.2.5; X.696 8.4.3, 16, 10; X.690 8.9
+main	FruitJerDefault	Tray	with-handle	uper	5C	{"slots":12,"handle":true}	X.697 16, 27.3.2 a; X.680 13.5, 31.3.3, 31.2.2, 25.2, 25.3; X.691 10.6.4, 19, 13.2.5, 12; X.696 8.4.3, 16, 10, 9; X.690 8.9, 8.14
+main	FruitJerDefault	Tray	with-handle	aper	5C	{"slots":12,"handle":true}	X.697 16, 27.3.2 a; X.680 13.5, 31.3.3, 31.2.2, 25.2, 25.3; X.691 10.6.4, 19, 13.2.5, 12; X.696 8.4.3, 16, 10, 9; X.690 8.9, 8.14
+main	FruitJerDefault	Tray	with-handle	oer	0CFF	{"slots":12,"handle":true}	X.697 16, 27.3.2 a; X.680 13.5, 31.3.3, 31.2.2, 25.2, 25.3; X.691 10.6.4, 19, 13.2.5, 12; X.696 8.4.3, 16, 10, 9; X.690 8.9, 8.14
+main	FruitJerDefault	Tray	with-handle	der	300602010C8501FF	{"slots":12,"handle":true}	X.697 16, 27.3.2 a; X.680 13.5, 31.3.3, 31.2.2, 25.2, 25.3; X.691 10.6.4, 19, 13.2.5, 12; X.696 8.4.3, 16, 10, 9; X.690 8.9, 8.14

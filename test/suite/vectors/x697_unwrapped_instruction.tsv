@@ -1,0 +1,37 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitJerUnwrapped	Crate-Content	count	uper	1F40	1000	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	count	aper	0003E8	1000	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	count	oer	8003E8	1000	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	count	der	800203E8	1000	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	label	uper	20896D2EED20	"Kiwi"	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	label	aper	20044B697769	"Kiwi"	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	label	oer	81044B697769	"Kiwi"	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	label	der	81044B697769	"Kiwi"	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	sealed	uper	50	true	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	sealed	aper	50	true	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	sealed	oer	82FF	true	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	sealed	der	8201FF	true	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	empty	uper	60	null	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	empty	aper	60	null	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	empty	oer	83	null	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	empty	der	8300	null	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	sizes	uper	8830A0	[3,5]	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	sizes	aper	8830A0	[3,5]	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	sizes	oer	8401020305	[3,5]	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Crate-Content	sizes	der	A406020103020105	[3,5]	X.697 19, 31.2; X.691 10.6.4, 23, 13.2, 30.6, 12, 20.6; X.696 8.4.3, 20, 10, 27, 9, 17; X.690 8.13
+main	FruitJerUnwrapped	Picker	person	uper	01A4BB3C80	{"name":"Ivy"}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	person	aper	0003497679	{"name":"Ivy"}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	person	oer	8003497679	{"name":"Ivy"}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	person	der	A0058003497679	{"name":"Ivy"}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	robot-with-arm	uper	C02920	{"serial":42,"arm":2}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	robot-with-arm	aper	C0002920	{"serial":42,"arm":2}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	robot-with-arm	oer	8180002A02	{"serial":42,"arm":2}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	robot-with-arm	der	A10680012A810102	{"serial":42,"arm":2}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	robot-alone	uper	8006	{"serial":7}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	robot-alone	aper	800006	{"serial":7}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	robot-alone	oer	81000007	{"serial":7}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Picker	robot-alone	der	A103800107	{"serial":7}	X.697 19.2.3, 31.2, 27.3; X.691 10.6.4, 23, 19, 30.6, 13.2; X.696 8.4.3, 20, 16, 27, 10; X.690 8.13, 8.9
+main	FruitJerUnwrapped	Crate-Note	label	uper	059044B6977690	{"crate":12,"content":"Kiwi"}	X.697 31.2, 27.3; X.680 31.2.7 c; X.691 10.6.4, 19, 23, 13.2, 30.6; X.696 8.4.3, 16, 20; X.690 8.9, 8.13, 8.14
+main	FruitJerUnwrapped	Crate-Note	label	aper	000B20044B697769	{"crate":12,"content":"Kiwi"}	X.697 31.2, 27.3; X.680 31.2.7 c; X.691 10.6.4, 19, 23, 13.2, 30.6; X.696 8.4.3, 16, 20; X.690 8.9, 8.13, 8.14
+main	FruitJerUnwrapped	Crate-Note	label	oer	000C81044B697769	{"crate":12,"content":"Kiwi"}	X.697 31.2, 27.3; X.680 31.2.7 c; X.691 10.6.4, 19, 23, 13.2, 30.6; X.696 8.4.3, 16, 20; X.690 8.9, 8.13, 8.14
+main	FruitJerUnwrapped	Crate-Note	label	der	300B80010CA10681044B697769	{"crate":12,"content":"Kiwi"}	X.697 31.2, 27.3; X.680 31.2.7 c; X.691 10.6.4, 19, 23, 13.2, 30.6; X.696 8.4.3, 16, 20; X.690 8.9, 8.13, 8.14

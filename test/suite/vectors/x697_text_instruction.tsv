@@ -1,0 +1,25 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitJerText	Ripeness	new-string	uper	00	"green"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	new-string	aper	00	"green"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	new-string	oer	00	"green"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	new-string	der	0A0100	"green"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	upper-cased	uper	40	"RIPE"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	upper-cased	aper	40	"RIPE"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	upper-cased	oer	01	"RIPE"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	upper-cased	der	0A0101	"RIPE"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	upper-cased-hyphen	uper	80	"OVER-RIPE"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	upper-cased-hyphen	aper	80	"OVER-RIPE"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	upper-cased-hyphen	oer	02	"OVER-RIPE"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Ripeness	upper-cased-hyphen	der	0A0102	"OVER-RIPE"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	capitalized	uper	00	"Smooth"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	capitalized	aper	00	"Smooth"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	capitalized	oer	00	"Smooth"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	capitalized	der	0A0100	"Smooth"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	new-string	uper	40	"Fuzz"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	new-string	aper	40	"Fuzz"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	new-string	oer	01	"Fuzz"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	new-string	der	0A0101	"Fuzz"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	unchanged-addition	uper	80	"waxy"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	unchanged-addition	aper	80	"waxy"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	unchanged-addition	oer	02	"waxy"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4
+main	FruitJerText	Skin	unchanged-addition	der	0A0102	"waxy"	X.697 18.1.4, 18.1.5, 22.2; X.691 10.6.4, 14.2, 14.3; X.696 8.4.3, 11; X.690 8.4

@@ -1,0 +1,53 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitUserConstraints	Even-Count	four	uper	04	4	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+main	FruitUserConstraints	Even-Count	four	aper	04	4	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+main	FruitUserConstraints	Even-Count	four	oer	04	4	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+main	FruitUserConstraints	Even-Count	four	der	020104	4	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+main	FruitUserConstraints	Even-Count	top	uper	FE	254	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+main	FruitUserConstraints	Even-Count	top	aper	FE	254	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+main	FruitUserConstraints	Even-Count	top	oer	FE	254	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+main	FruitUserConstraints	Even-Count	top	der	020200FE	254	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+main	FruitUserConstraints	Sealed-Count	one-octet	uper	0105	"05"	X.682 9.3; X.691 10.3.3, 17.8, 11.9; X.696 8.2.2 c, 14.2; X.690 8.7
+main	FruitUserConstraints	Sealed-Count	one-octet	aper	0105	"05"	X.682 9.3; X.691 10.3.3, 17.8, 11.9; X.696 8.2.2 c, 14.2; X.690 8.7
+main	FruitUserConstraints	Sealed-Count	one-octet	oer	0105	"05"	X.682 9.3; X.691 10.3.3, 17.8, 11.9; X.696 8.2.2 c, 14.2; X.690 8.7
+main	FruitUserConstraints	Sealed-Count	one-octet	der	040105	"05"	X.682 9.3; X.691 10.3.3, 17.8, 11.9; X.696 8.2.2 c, 14.2; X.690 8.7
+main	FruitUserConstraints	Basket	negative	uper	01FB323480	{"count":-5,"label":"Hi"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+main	FruitUserConstraints	Basket	negative	aper	01FB204869	{"count":-5,"label":"Hi"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+main	FruitUserConstraints	Basket	negative	oer	01FB024869	{"count":-5,"label":"Hi"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+main	FruitUserConstraints	Basket	negative	der	30078001FB81024869	{"count":-5,"label":"Hi"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+main	FruitUserConstraints	Basket	two-octets	uper	02012C7234ECD8	{"count":300,"label":"Hill"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+main	FruitUserConstraints	Basket	two-octets	aper	02012C6048696C6C	{"count":300,"label":"Hill"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+main	FruitUserConstraints	Basket	two-octets	oer	02012C0448696C6C	{"count":300,"label":"Hill"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+main	FruitUserConstraints	Basket	two-octets	der	300A8002012C810448696C6C	{"count":300,"label":"Hill"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+main	FruitUserConstraints	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitUserConstraints	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitUserConstraints	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitUserConstraints	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitUserConstraints	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations
+main	FruitUserConstraints	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations
+main	FruitUserConstraints	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations
+main	FruitUserConstraints	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations
+main	FruitUserConstraints	Even-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitUserConstraints	Even-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitUserConstraints	Even-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitUserConstraints	Even-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitUserConstraints	Even-Count	sample-full	uper	FF	255	confirmed by independent implementations
+main	FruitUserConstraints	Even-Count	sample-full	aper	FF	255	confirmed by independent implementations
+main	FruitUserConstraints	Even-Count	sample-full	oer	FF	255	confirmed by independent implementations
+main	FruitUserConstraints	Even-Count	sample-full	der	020200FF	255	confirmed by independent implementations
+main	FruitUserConstraints	Sealed-Count	sample-minimal	uper	00	""	confirmed by independent implementations
+main	FruitUserConstraints	Sealed-Count	sample-minimal	aper	00	""	confirmed by independent implementations
+main	FruitUserConstraints	Sealed-Count	sample-minimal	oer	00	""	confirmed by independent implementations
+main	FruitUserConstraints	Sealed-Count	sample-minimal	der	0400	""	confirmed by independent implementations
+main	FruitUserConstraints	Sealed-Count	sample-full	uper	080102030405060708	"0102030405060708"	confirmed by independent implementations
+main	FruitUserConstraints	Sealed-Count	sample-full	aper	080102030405060708	"0102030405060708"	confirmed by independent implementations
+main	FruitUserConstraints	Sealed-Count	sample-full	oer	080102030405060708	"0102030405060708"	confirmed by independent implementations
+main	FruitUserConstraints	Sealed-Count	sample-full	der	04080102030405060708	"0102030405060708"	confirmed by independent implementations
+main	FruitUserConstraints	Basket	sample-minimal	uper	01000C00	{"count":0,"label":"0"}	confirmed by independent implementations
+main	FruitUserConstraints	Basket	sample-minimal	aper	01000030	{"count":0,"label":"0"}	confirmed by independent implementations
+main	FruitUserConstraints	Basket	sample-minimal	oer	01000130	{"count":0,"label":"0"}	confirmed by independent implementations
+main	FruitUserConstraints	Basket	sample-minimal	der	3006800100810130	{"count":0,"label":"0"}	confirmed by independent implementations
+main	FruitUserConstraints	Basket	sample-full	uper	012AEC18B266D1AB66E0	{"count":42,"label":"01234567"}	confirmed by independent implementations
+main	FruitUserConstraints	Basket	sample-full	aper	012AE03031323334353637	{"count":42,"label":"01234567"}	confirmed by independent implementations
+main	FruitUserConstraints	Basket	sample-full	oer	012A083031323334353637	{"count":42,"label":"01234567"}	confirmed by independent implementations
+main	FruitUserConstraints	Basket	sample-full	der	300D80012A81083031323334353637	{"count":42,"label":"01234567"}	confirmed by independent implementations

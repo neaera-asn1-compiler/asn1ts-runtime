@@ -1,0 +1,25 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitOpenTypeAdditions	Crate	apples	uper	8808100D40	{"code":1,"contents":42}	X.682 10.10, 10.19; X.681 14.3; X.691 19.7, 19.8, 19.9, 11.9.3.4, 11.2, 13.2.5, 11.5.7.1; X.696 16.2, 16.4, 16.5, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3; X.680 25.3, 31.2.7 c
+main	FruitOpenTypeAdditions	Crate	apples	aper	88080201A8	{"code":1,"contents":42}	X.682 10.10, 10.19; X.681 14.3; X.691 19.7, 19.8, 19.9, 11.9.3.4, 11.2, 13.2.5, 11.5.7.1; X.696 16.2, 16.4, 16.5, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3; X.680 25.3, 31.2.7 c
+main	FruitOpenTypeAdditions	Crate	apples	oer	800102078002012A	{"code":1,"contents":42}	X.682 10.10, 10.19; X.681 14.3; X.691 19.7, 19.8, 19.9, 11.9.3.4, 11.2, 13.2.5, 11.5.7.1; X.696 16.2, 16.4, 16.5, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3; X.680 25.3, 31.2.7 c
+main	FruitOpenTypeAdditions	Crate	apples	der	3008800101A10302012A	{"code":1,"contents":42}	X.682 10.10, 10.19; X.681 14.3; X.691 19.7, 19.8, 19.9, 11.9.3.4, 11.2, 13.2.5, 11.5.7.1; X.696 16.2, 16.4, 16.5, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3; X.680 25.3, 31.2.7 c
+main	FruitOpenTypeAdditions	Crate	note	uper	9808282391A766C0	{"code":3,"contents":"Hill"}	X.682 10.10, 10.19; X.681 14.3; X.691 19.7, 19.8, 19.9, 11.9.3.4, 11.2, 13.2.5, 11.5.7.1; X.696 16.2, 16.4, 16.5, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3; X.680 25.3, 31.2.7 c; X.691 30.5; X.696 27; X.690 8.23
+main	FruitOpenTypeAdditions	Crate	note	aper	980806056048696C6C	{"code":3,"contents":"Hill"}	X.682 10.10, 10.19; X.681 14.3; X.691 19.7, 19.8, 19.9, 11.9.3.4, 11.2, 13.2.5, 11.5.7.1; X.696 16.2, 16.4, 16.5, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3; X.680 25.3, 31.2.7 c; X.691 30.5; X.696 27; X.690 8.23
+main	FruitOpenTypeAdditions	Crate	note	oer	800302078006050448696C6C	{"code":3,"contents":"Hill"}	X.682 10.10, 10.19; X.681 14.3; X.691 19.7, 19.8, 19.9, 11.9.3.4, 11.2, 13.2.5, 11.5.7.1; X.696 16.2, 16.4, 16.5, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3; X.680 25.3, 31.2.7 c; X.691 30.5; X.696 27; X.690 8.23
+main	FruitOpenTypeAdditions	Crate	note	der	300B800103A1061A0448696C6C	{"code":3,"contents":"Hill"}	X.682 10.10, 10.19; X.681 14.3; X.691 19.7, 19.8, 19.9, 11.9.3.4, 11.2, 13.2.5, 11.5.7.1; X.696 16.2, 16.4, 16.5, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3; X.680 25.3, 31.2.7 c; X.691 30.5; X.696 27; X.690 8.23
+main	FruitOpenTypeAdditions	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Crate-Note	sample-minimal	uper	0C00	"0"	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Crate-Note	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Crate-Note	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Crate-Note	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Crate-Note	sample-full	uper	EC18B266D1AB66E0	"01234567"	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Crate-Note	sample-full	aper	E03031323334353637	"01234567"	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Crate-Note	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+main	FruitOpenTypeAdditions	Crate-Note	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
