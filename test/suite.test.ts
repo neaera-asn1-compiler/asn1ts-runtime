@@ -74,13 +74,17 @@ function check(bridge: Bridge, row: Row): string | null {
   if (row.scope === "main") {
     const written = encode(row.jer);
     if (!written.ok) return `encode: ${written.error}`;
-    if (row.octets !== "-" && written.value !== octets) return `written as ${written.value}, where ${row.clause} gives ${octets}`;
-    const read = decode(written.value!);
-    if (!read.ok) return `decode: ${read.error}`;
-    if (read.violations!.length > 0) return `read with violations ${read.violations!.join("; ")}`;
-    const again = encode(read.value!);
-    if (!again.ok) return `encode again: ${again.error}`;
-    if (again.value !== written.value) return `read as ${read.value}, written again as ${again.value}`;
+    // Where the clauses let the sender choose, the row has each encoding, with | between them
+    const forms = row.octets === "-" ? [written.value!] : octets.split("|");
+    if (!forms.includes(written.value!)) return `written as ${written.value}, where ${row.clause} gives ${octets}`;
+    for (const form of forms) {
+      const read = decode(form);
+      if (!read.ok) return `decode: ${read.error}`;
+      if (read.violations!.length > 0) return `read with violations ${read.violations!.join("; ")}`;
+      const again = encode(read.value!);
+      if (!again.ok) return `encode again: ${again.error}`;
+      if (!forms.includes(again.value!)) return `read as ${read.value}, written again as ${again.value}`;
+    }
     return null;
   }
   if (row.scope === "decode-only") {

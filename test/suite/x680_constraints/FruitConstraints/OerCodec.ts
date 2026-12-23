@@ -110,11 +110,11 @@ export function encodeCrateSize(bits: BitBuffer, value: $.CrateSize): void {
 }
 
 export function decodeFixedCrate(bits: BitBuffer): $.FixedCrate {
-    return OerRuntime.consumeInteger(bits, true, 0);
+    return OerRuntime.consumeInteger(bits, false, 1);
 }
 
 export function encodeFixedCrate(bits: BitBuffer, value: $.FixedCrate): void {
-    OerRuntime.appendInteger(bits, value, true, 0, "FixedCrate");
+    OerRuntime.appendInteger(bits, value, false, 1, "FixedCrate");
 }
 
 export function decodeOpenCrate(bits: BitBuffer): $.OpenCrate {

@@ -67,19 +67,19 @@ main	FruitObjectIdentifier	Small-Branch	single-value	uper	0102	"2"	X.690 8.20; X
 main	FruitObjectIdentifier	Small-Branch	single-value	aper	0102	"2"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.691 10.3
 main	FruitObjectIdentifier	Small-Branch	single-value	oer	0102	"2"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.691 10.3
 main	FruitObjectIdentifier	Small-Branch	single-value	der	0D0102	"2"	X.690 8.20; X.691 25; X.696 22; X.697 33; X.691 10.3
-main	FruitObjectIdentifier	Variety-Record	list-only	uper	0000	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9
-main	FruitObjectIdentifier	Variety-Record	list-only	aper	0000	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9
-main	FruitObjectIdentifier	Variety-Record	list-only	oer	000100	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9
-main	FruitObjectIdentifier	Variety-Record	list-only	der	3002A200	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9
-main	FruitObjectIdentifier	Variety-Record	id-and-kinds	uper	81620DC041404040E20DC040	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19
-main	FruitObjectIdentifier	Variety-Record	id-and-kinds	aper	800588370105010103883701	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19
-main	FruitObjectIdentifier	Variety-Record	id-and-kinds	oer	80058837010501010103883701	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19
-main	FruitObjectIdentifier	Variety-Record	id-and-kinds	der	300E80058837010501A2050603883701	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19
-main	FruitObjectIdentifier	Branch	sample-minimal	uper	03C27B01	"8571.1"	confirmed by independent implementations
-main	FruitObjectIdentifier	Branch	sample-minimal	aper	03C27B01	"8571.1"	confirmed by independent implementations
-main	FruitObjectIdentifier	Branch	sample-minimal	oer	03C27B01	"8571.1"	confirmed by independent implementations
-main	FruitObjectIdentifier	Branch	sample-minimal	der	0D03C27B01	"8571.1"	confirmed by independent implementations
-main	FruitObjectIdentifier	Variety-Record	sample-full	uper	C0E20DC040F09EC040C0E20DC040E20DC040E20DC040	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations
-main	FruitObjectIdentifier	Variety-Record	sample-full	aper	C00388370103C27B0103038837010388370103883701	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations
-main	FruitObjectIdentifier	Variety-Record	sample-full	oer	C00388370103C27B010103038837010388370103883701	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations
-main	FruitObjectIdentifier	Variety-Record	sample-full	der	301B80038837018103C27B01A20F060388370106038837010603883701	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations
+main	FruitObjectIdentifier	Variety-Record	list-only	uper	0000	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9; X.697 27, 28
+main	FruitObjectIdentifier	Variety-Record	list-only	aper	0000	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9; X.697 27, 28
+main	FruitObjectIdentifier	Variety-Record	list-only	oer	000100	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9; X.697 27, 28
+main	FruitObjectIdentifier	Variety-Record	list-only	der	3002A200	{"kinds":[]}	X.691 19, 20; X.696 16, 17; X.690 8.9; X.697 27, 28
+main	FruitObjectIdentifier	Variety-Record	id-and-kinds	uper	81620DC041404040E20DC040	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19; X.697 32, 27, 28
+main	FruitObjectIdentifier	Variety-Record	id-and-kinds	aper	800588370105010103883701	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19; X.697 32, 27, 28
+main	FruitObjectIdentifier	Variety-Record	id-and-kinds	oer	80058837010501010103883701	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19; X.697 32, 27, 28
+main	FruitObjectIdentifier	Variety-Record	id-and-kinds	der	300E80058837010501A2050603883701	{"id":"2.999.1.5.1","kinds":["2.999.1"]}	X.691 19, 20, 24; X.696 16, 17, 21; X.690 8.9, 8.19; X.697 32, 27, 28
+main	FruitObjectIdentifier	Branch	sample-minimal	uper	03C27B01	"8571.1"	confirmed by independent implementations; X.691 25; X.697 33
+main	FruitObjectIdentifier	Branch	sample-minimal	aper	03C27B01	"8571.1"	confirmed by independent implementations; X.691 25; X.697 33
+main	FruitObjectIdentifier	Branch	sample-minimal	oer	03C27B01	"8571.1"	confirmed by independent implementations; X.696 22; X.697 33
+main	FruitObjectIdentifier	Branch	sample-minimal	der	0D03C27B01	"8571.1"	confirmed by independent implementations; X.690 8.20; X.697 33
+main	FruitObjectIdentifier	Variety-Record	sample-full	uper	C0E20DC040F09EC040C0E20DC040E20DC040E20DC040	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations; X.691 19, 24, 25, 20; X.697 27, 32, 33, 28
+main	FruitObjectIdentifier	Variety-Record	sample-full	aper	C00388370103C27B0103038837010388370103883701	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations; X.691 19, 24, 25, 20; X.697 27, 32, 33, 28
+main	FruitObjectIdentifier	Variety-Record	sample-full	oer	C00388370103C27B010103038837010388370103883701	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations; X.696 16, 21, 22, 17; X.697 27, 32, 33, 28
+main	FruitObjectIdentifier	Variety-Record	sample-full	der	301B80038837018103C27B01A20F060388370106038837010603883701	{"id":"2.999.1","branch":"8571.1","kinds":["2.999.1","2.999.1","2.999.1"]}	confirmed by independent implementations; X.690 8.9, 8.19, 8.20, 8.10; X.697 27, 32, 33, 28

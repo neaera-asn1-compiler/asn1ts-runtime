@@ -31,7 +31,7 @@ main	FruitChoiceTagsOer	Market-Stall	explicit-choice	uper	50	{"boxed":{"packed":
 main	FruitChoiceTagsOer	Market-Stall	explicit-choice	aper	50	{"boxed":{"packed":null}}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 20.1 note 2; X.680 31.2.7 c
 main	FruitChoiceTagsOer	Market-Stall	explicit-choice	oer	8581	{"boxed":{"packed":null}}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 20.1 note 2; X.680 31.2.7 c
 main	FruitChoiceTagsOer	Market-Stall	explicit-choice	der	A504A1020500	{"boxed":{"packed":null}}	X.696 20.1, 8.7.2; X.691 23.2, 23.6, 13.2.5, 11.5.7.1; X.680 8.6, 31.2.7; X.690 8.14, 8.1.2; X.696 20.1 note 2; X.680 31.2.7 c
-main	FruitChoiceTagsOer	Market-Stall	sample-minimal	oer	410100	{"app":0}	confirmed by independent implementations
-main	FruitChoiceTagsOer	Market-Stall	sample-minimal	der	6103020100	{"app":0}	confirmed by independent implementations
-main	FruitChoiceTagsOer	Market-Stall	sample-full	oer	41012A	{"app":42}	confirmed by independent implementations
-main	FruitChoiceTagsOer	Market-Stall	sample-full	der	610302012A	{"app":42}	confirmed by independent implementations
+main	FruitChoiceTagsOer	Market-Stall	sample-minimal	oer	410100	{"app":0}	confirmed by independent implementations; X.696 20, 10
+main	FruitChoiceTagsOer	Market-Stall	sample-minimal	der	6103020100	{"app":0}	confirmed by independent implementations; X.690 8.13, 8.3, 8.14
+main	FruitChoiceTagsOer	Market-Stall	sample-full	oer	41012A	{"app":42}	confirmed by independent implementations; X.696 20, 10
+main	FruitChoiceTagsOer	Market-Stall	sample-full	der	610302012A	{"app":42}	confirmed by independent implementations; X.690 8.13, 8.3, 8.14

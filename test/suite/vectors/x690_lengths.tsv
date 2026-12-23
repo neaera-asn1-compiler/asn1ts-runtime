@@ -23,22 +23,22 @@ main	FruitLengths	Pressing-Batch	long-first	uper	017E05121F2C394653606D7A8794A1A
 main	FruitLengths	Pressing-Batch	long-first	aper	017E05121F2C394653606D7A8794A1AEBBC8D5E2EFFC091623303D4A5764717E8B98A5B2BFCCD9E6F3000D1A2734414E5B6875828F9CA9B6C3D0DDEAF704111E2B3845525F6C798693A0ADBAC7D4E1EEFB0815222F3C495663707D8A97A4B1BECBD8E5F2FF0C192633404D5A6774818E9BA8B5C2CFDCE9F603101D2A3744515E	["05121F2C394653606D7A8794A1AEBBC8D5E2EFFC091623303D4A5764717E8B98A5B2BFCCD9E6F3000D1A2734414E5B6875828F9CA9B6C3D0DDEAF704111E2B3845525F6C798693A0ADBAC7D4E1EEFB0815222F3C495663707D8A97A4B1BECBD8E5F2FF0C192633404D5A6774818E9BA8B5C2CFDCE9F603101D2A3744515E"]	X.690 8.1.3, 8.10, 8.7, 10.1; X.691 20.6, 17.8, 11.9.3.6; X.696 17.2, 14.2, 8.6
 main	FruitLengths	Pressing-Batch	long-first	oer	01017E05121F2C394653606D7A8794A1AEBBC8D5E2EFFC091623303D4A5764717E8B98A5B2BFCCD9E6F3000D1A2734414E5B6875828F9CA9B6C3D0DDEAF704111E2B3845525F6C798693A0ADBAC7D4E1EEFB0815222F3C495663707D8A97A4B1BECBD8E5F2FF0C192633404D5A6774818E9BA8B5C2CFDCE9F603101D2A3744515E	["05121F2C394653606D7A8794A1AEBBC8D5E2EFFC091623303D4A5764717E8B98A5B2BFCCD9E6F3000D1A2734414E5B6875828F9CA9B6C3D0DDEAF704111E2B3845525F6C798693A0ADBAC7D4E1EEFB0815222F3C495663707D8A97A4B1BECBD8E5F2FF0C192633404D5A6774818E9BA8B5C2CFDCE9F603101D2A3744515E"]	X.690 8.1.3, 8.10, 8.7, 10.1; X.691 20.6, 17.8, 11.9.3.6; X.696 17.2, 14.2, 8.6
 main	FruitLengths	Pressing-Batch	long-first	der	308180047E05121F2C394653606D7A8794A1AEBBC8D5E2EFFC091623303D4A5764717E8B98A5B2BFCCD9E6F3000D1A2734414E5B6875828F9CA9B6C3D0DDEAF704111E2B3845525F6C798693A0ADBAC7D4E1EEFB0815222F3C495663707D8A97A4B1BECBD8E5F2FF0C192633404D5A6774818E9BA8B5C2CFDCE9F603101D2A3744515E	["05121F2C394653606D7A8794A1AEBBC8D5E2EFFC091623303D4A5764717E8B98A5B2BFCCD9E6F3000D1A2734414E5B6875828F9CA9B6C3D0DDEAF704111E2B3845525F6C798693A0ADBAC7D4E1EEFB0815222F3C495663707D8A97A4B1BECBD8E5F2FF0C192633404D5A6774818E9BA8B5C2CFDCE9F603101D2A3744515E"]	X.690 8.1.3, 8.10, 8.7, 10.1; X.691 20.6, 17.8, 11.9.3.6; X.696 17.2, 14.2, 8.6
-main	FruitLengths	Pressing-Log	sample-minimal	uper	00	""	confirmed by independent implementations
-main	FruitLengths	Pressing-Log	sample-minimal	aper	00	""	confirmed by independent implementations
-main	FruitLengths	Pressing-Log	sample-minimal	oer	00	""	confirmed by independent implementations
-main	FruitLengths	Pressing-Log	sample-minimal	der	0400	""	confirmed by independent implementations
-main	FruitLengths	Pressing-Log	sample-full	uper	080102030405060708	"0102030405060708"	confirmed by independent implementations
-main	FruitLengths	Pressing-Log	sample-full	aper	080102030405060708	"0102030405060708"	confirmed by independent implementations
-main	FruitLengths	Pressing-Log	sample-full	oer	080102030405060708	"0102030405060708"	confirmed by independent implementations
-main	FruitLengths	Pressing-Log	sample-full	der	04080102030405060708	"0102030405060708"	confirmed by independent implementations
-main	FruitLengths	Pressing-Batch	sample-minimal	uper	00	[]	confirmed by independent implementations
-main	FruitLengths	Pressing-Batch	sample-minimal	aper	00	[]	confirmed by independent implementations
-main	FruitLengths	Pressing-Batch	sample-minimal	oer	0100	[]	confirmed by independent implementations
-main	FruitLengths	Pressing-Batch	sample-minimal	der	3000	[]	confirmed by independent implementations
-main	FruitLengths	Pressing-Batch	sample-full	uper	03080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
-main	FruitLengths	Pressing-Batch	sample-full	aper	03080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
-main	FruitLengths	Pressing-Batch	sample-full	oer	0103080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
-main	FruitLengths	Pressing-Batch	sample-full	der	301E040801020304050607080408010203040506070804080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
+main	FruitLengths	Pressing-Log	sample-minimal	uper	00	""	confirmed by independent implementations; X.691 17
+main	FruitLengths	Pressing-Log	sample-minimal	aper	00	""	confirmed by independent implementations; X.691 17
+main	FruitLengths	Pressing-Log	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 14
+main	FruitLengths	Pressing-Log	sample-minimal	der	0400	""	confirmed by independent implementations; X.690 8.7
+main	FruitLengths	Pressing-Log	sample-full	uper	080102030405060708	"0102030405060708"	confirmed by independent implementations; X.691 17
+main	FruitLengths	Pressing-Log	sample-full	aper	080102030405060708	"0102030405060708"	confirmed by independent implementations; X.691 17
+main	FruitLengths	Pressing-Log	sample-full	oer	080102030405060708	"0102030405060708"	confirmed by independent implementations; X.696 14
+main	FruitLengths	Pressing-Log	sample-full	der	04080102030405060708	"0102030405060708"	confirmed by independent implementations; X.690 8.7
+main	FruitLengths	Pressing-Batch	sample-minimal	uper	00	[]	confirmed by independent implementations; X.691 20
+main	FruitLengths	Pressing-Batch	sample-minimal	aper	00	[]	confirmed by independent implementations; X.691 20
+main	FruitLengths	Pressing-Batch	sample-minimal	oer	0100	[]	confirmed by independent implementations; X.696 17
+main	FruitLengths	Pressing-Batch	sample-minimal	der	3000	[]	confirmed by independent implementations; X.690 8.10
+main	FruitLengths	Pressing-Batch	sample-full	uper	03080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations; X.691 20, 17
+main	FruitLengths	Pressing-Batch	sample-full	aper	03080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations; X.691 20, 17
+main	FruitLengths	Pressing-Batch	sample-full	oer	0103080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations; X.696 17, 14
+main	FruitLengths	Pressing-Batch	sample-full	der	301E040801020304050607080408010203040506070804080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations; X.690 8.10, 8.7
 decode-only	FruitLengths	Pressing-Log	long-form-length	oer	8103AABBCC	"AABBCC"	X.696 8.6.5 note, 31.2, 14.2
 decode-only	FruitLengths	Pressing-Log	long-form-two-octets	oer	820003AABBCC	"AABBCC"	X.696 8.6.5 note, 31.2, 14.2
 decode-only	FruitLengths	Pressing-Batch	quantity-two-octets	oer	02000101AA	["AA"]	X.696 17.2 note, 31.7, 14.2

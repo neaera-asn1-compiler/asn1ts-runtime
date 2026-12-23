@@ -52,7 +52,7 @@ const BOUNDS_18 = new Bounds(1, 8, false);
 const BOUNDS_19 = new Bounds(2, 2, false);
 const ALPHABET = " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~";
 const BOUNDS_20 = new Bounds(1, 3, false);
-const ALPHABET_2 = "abcdefghijklmnoprstuvwxyz";
+const ALPHABET_2 = "abcdefghijklmnopqrstuvwxyz";
 const BOUNDS_21 = new Bounds(0, 255, false);
 const BOUNDS_22 = new Bounds(0, 9, false);
 const BOUNDS_23 = new Bounds(6, 6, false);

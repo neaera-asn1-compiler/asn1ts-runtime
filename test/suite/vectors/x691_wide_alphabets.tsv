@@ -43,27 +43,27 @@ main	FruitWideAlphabets	Fruit-Stand	open	uper	808270	{"open": true, "sign": "果
 main	FruitWideAlphabets	Fruit-Stand	open	aper	8001679C	{"open": true, "sign": "果"}	X.691 19, 12, 11.9.3.6, 30.5.4, 30.5.7; X.696 16, 9, 27.3; X.690 8.9, 8.2, 8.23.8
 main	FruitWideAlphabets	Fruit-Stand	open	oer	FF02679C	{"open": true, "sign": "果"}	X.691 19, 12, 11.9.3.6, 30.5.4, 30.5.7; X.696 16, 9, 27.3; X.690 8.9, 8.2, 8.23.8
 main	FruitWideAlphabets	Fruit-Stand	open	der	30078001FF8102679C	{"open": true, "sign": "果"}	X.691 19, 12, 11.9.3.6, 30.5.4, 30.5.7; X.696 16, 9, 27.3; X.690 8.9, 8.2, 8.23.8
-main	FruitWideAlphabets	Orchard-Sign	sample-full	oer	1067007A8767007A8767007A8767007A87	"最窇最窇最窇最窇"	confirmed by independent implementations
-main	FruitWideAlphabets	Orchard-Sign	sample-full	der	1E1067007A8767007A8767007A8767007A87	"最窇最窇最窇最窇"	confirmed by independent implementations
-main	FruitWideAlphabets	Market-Sign	sample-minimal	oer	00	""	confirmed by independent implementations
-main	FruitWideAlphabets	Market-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations
-main	FruitWideAlphabets	Market-Sign	sample-full	oer	1000300031003200330034003500360037	"01234567"	confirmed by independent implementations
-main	FruitWideAlphabets	Market-Sign	sample-full	der	1E1000300031003200330034003500360037	"01234567"	confirmed by independent implementations
-main	FruitWideAlphabets	Crate-Sign	sample-minimal	oer	00	""	confirmed by independent implementations
-main	FruitWideAlphabets	Crate-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations
-main	FruitWideAlphabets	Crate-Sign	sample-full	oer	10670076FF670076FF670076FF670076FF	"最盿最盿最盿最盿"	confirmed by independent implementations
-main	FruitWideAlphabets	Crate-Sign	sample-full	der	1E10670076FF670076FF670076FF670076FF	"最盿最盿最盿最盿"	confirmed by independent implementations
-main	FruitWideAlphabets	Crate-Sign-Plus	sample-minimal	oer	00	""	confirmed by independent implementations
-main	FruitWideAlphabets	Crate-Sign-Plus	sample-minimal	der	1E00	""	confirmed by independent implementations
-main	FruitWideAlphabets	Crate-Sign-Plus	sample-full	oer	1067007700670077006700770067007700	"最眀最眀最眀最眀"	confirmed by independent implementations
-main	FruitWideAlphabets	Crate-Sign-Plus	sample-full	der	1E1067007700670077006700770067007700	"最眀最眀最眀最眀"	confirmed by independent implementations
-main	FruitWideAlphabets	Seed-Sign	sample-minimal	oer	00	""	confirmed by independent implementations
-main	FruitWideAlphabets	Seed-Sign	sample-minimal	der	1C00	""	confirmed by independent implementations
-main	FruitWideAlphabets	Fruit-Stand	sample-minimal	oer	0000	{"open":false,"sign":""}	confirmed by independent implementations
-main	FruitWideAlphabets	Fruit-Stand	sample-minimal	der	30058001008100	{"open":false,"sign":""}	confirmed by independent implementations
-main	FruitWideAlphabets	Fruit-Stand	sample-full	oer	FF1067007A8767007A8767007A8767007A87	{"open":true,"sign":"最窇最窇最窇最窇"}	confirmed by independent implementations
-main	FruitWideAlphabets	Fruit-Stand	sample-full	der	30158001FF811067007A8767007A8767007A8767007A87	{"open":true,"sign":"最窇最窇最窇最窇"}	confirmed by independent implementations
-reject	FruitWideAlphabets	Orchard-Sign	outside-alphabet	uper	-	"A桃"	X.680 51.7
-reject	FruitWideAlphabets	Orchard-Sign	outside-alphabet	oer	-	"A桃"	X.680 51.7
-reject	FruitWideAlphabets	Orchard-Sign	outside-alphabet	der	-	"A桃"	X.680 51.7
+main	FruitWideAlphabets	Orchard-Sign	sample-full	oer	1067007A8767007A8767007A8767007A87	"最窇最窇最窇最窇"	confirmed by independent implementations; X.696 27
+main	FruitWideAlphabets	Orchard-Sign	sample-full	der	1E1067007A8767007A8767007A8767007A87	"最窇最窇最窇最窇"	confirmed by independent implementations; X.690 8.23
+main	FruitWideAlphabets	Market-Sign	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 27
+main	FruitWideAlphabets	Market-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations; X.690 8.23
+main	FruitWideAlphabets	Market-Sign	sample-full	oer	1000300031003200330034003500360037	"01234567"	confirmed by independent implementations; X.696 27
+main	FruitWideAlphabets	Market-Sign	sample-full	der	1E1000300031003200330034003500360037	"01234567"	confirmed by independent implementations; X.690 8.23
+main	FruitWideAlphabets	Crate-Sign	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 27
+main	FruitWideAlphabets	Crate-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations; X.690 8.23
+main	FruitWideAlphabets	Crate-Sign	sample-full	oer	10670076FF670076FF670076FF670076FF	"最盿最盿最盿最盿"	confirmed by independent implementations; X.696 27
+main	FruitWideAlphabets	Crate-Sign	sample-full	der	1E10670076FF670076FF670076FF670076FF	"最盿最盿最盿最盿"	confirmed by independent implementations; X.690 8.23
+main	FruitWideAlphabets	Crate-Sign-Plus	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 27
+main	FruitWideAlphabets	Crate-Sign-Plus	sample-minimal	der	1E00	""	confirmed by independent implementations; X.690 8.23
+main	FruitWideAlphabets	Crate-Sign-Plus	sample-full	oer	1067007700670077006700770067007700	"最眀最眀最眀最眀"	confirmed by independent implementations; X.696 27
+main	FruitWideAlphabets	Crate-Sign-Plus	sample-full	der	1E1067007700670077006700770067007700	"最眀最眀最眀最眀"	confirmed by independent implementations; X.690 8.23
+main	FruitWideAlphabets	Seed-Sign	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 27
+main	FruitWideAlphabets	Seed-Sign	sample-minimal	der	1C00	""	confirmed by independent implementations; X.690 8.23
+main	FruitWideAlphabets	Fruit-Stand	sample-minimal	oer	0000	{"open":false,"sign":""}	confirmed by independent implementations; X.696 16, 9, 27
+main	FruitWideAlphabets	Fruit-Stand	sample-minimal	der	30058001008100	{"open":false,"sign":""}	confirmed by independent implementations; X.690 8.9, 8.2, 8.23
+main	FruitWideAlphabets	Fruit-Stand	sample-full	oer	FF1067007A8767007A8767007A8767007A87	{"open":true,"sign":"最窇最窇最窇最窇"}	confirmed by independent implementations; X.696 16, 9, 27
+main	FruitWideAlphabets	Fruit-Stand	sample-full	der	30158001FF811067007A8767007A8767007A8767007A87	{"open":true,"sign":"最窇最窇最窇最窇"}	confirmed by independent implementations; X.690 8.9, 8.2, 8.23
+reject	FruitWideAlphabets	Orchard-Sign	outside-alphabet	uper	-	"A桃"	X.680 51.7; X.691 30.5.2, 30.5.4, 30.5.5
+reject	FruitWideAlphabets	Orchard-Sign	outside-alphabet	oer	-	"A桃"	X.680 51.7; X.696 27.3, 27.4
+reject	FruitWideAlphabets	Orchard-Sign	outside-alphabet	der	-	"A桃"	X.680 51.7; X.690 8.23.7, 8.23.8
 reject	FruitWideAlphabets	Orchard-Sign	index-past-alphabet	uper	019C40		X.691 30.5.4 b
