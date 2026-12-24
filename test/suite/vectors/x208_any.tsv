@@ -1,13 +1,13 @@
 scope	module	type	label	encoding	octets	jer	clause
-main	FruitAny1988	Loose-Item	ia5-string	der	16046B697769	"16046B697769"	X.208 27
-main	FruitAny1988	Loose-Item	null	der	0500	"0500"	X.208 27
-main	FruitAny1988	Bin-Label	kind-1	der	30080201011603666967	{"kind":1,"contents":"1603666967"}	X.208 27
-main	FruitAny1988	Bin-Label	kind-3	der	300B0201033006020102020109	{"kind":3,"contents":"3006020102020109"}	X.208 27
-main	FruitAny1988	Tagged-Label	note	der	3008020102A003020107	{"kind":2,"note":"020107"}	X.208 26.7 c, 27
-main	FruitAny1988	Tagged-Label	extra	der	300B020101A10616046C696D65	{"kind":1,"extra":"16046C696D65"}	X.208 26.7 c, 27
-main	FruitAny1988	Loose-Items	two	der	30060201040101FF	["020104","0101FF"]	X.208 21, 27
-main	FruitAny1988	Loose-Items	empty	der	3000	[]	X.208 21, 27
-main	FruitAny1988	Crate-Weight	no-any	der	30070201070202012C	{"pounds":7,"ounces":300}	X.208 20
+main	FruitAny1988	Loose-Item	ia5-string	der	16046B697769	"16046B697769"	the clauses of the type in modules/types.tsv, in BER
+main	FruitAny1988	Loose-Item	null	der	0500	"0500"	the clauses of the type in modules/types.tsv, in BER
+main	FruitAny1988	Bin-Label	kind-1	der	30080201011603666967	{"kind":1,"contents":"1603666967"}	the clauses of the type in modules/types.tsv, in BER
+main	FruitAny1988	Bin-Label	kind-3	der	300B0201033006020102020109	{"kind":3,"contents":"3006020102020109"}	the clauses of the type in modules/types.tsv, in BER
+main	FruitAny1988	Tagged-Label	note	der	3008020102A003020107	{"kind":2,"note":"020107"}	the clauses of the type in modules/types.tsv, in BER
+main	FruitAny1988	Tagged-Label	extra	der	300B020101A10616046C696D65	{"kind":1,"extra":"16046C696D65"}	the clauses of the type in modules/types.tsv, in BER
+main	FruitAny1988	Loose-Items	two	der	30060201040101FF	["020104","0101FF"]	the clauses of the type in modules/types.tsv, in BER
+main	FruitAny1988	Loose-Items	empty	der	3000	[]	the clauses of the type in modules/types.tsv, in BER
+main	FruitAny1988	Crate-Weight	no-any	der	30070201070202012C	{"pounds":7,"ounces":300}	the clauses of the type in modules/types.tsv, in BER
 main	FruitAny1988	Crate-Weight	sample-minimal	der	3006020100020100	{"pounds":0,"ounces":0}	confirmed by independent implementations
 main	FruitAny1988	Crate-Weight	sample-full	der	300602012A02012A	{"pounds":42,"ounces":42}	confirmed by independent implementations
 main	FruitAny1988	Tagged-Label	sample-minimal	der	3003020100	{"kind":0}	confirmed by independent implementations

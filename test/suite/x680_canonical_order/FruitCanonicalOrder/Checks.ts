@@ -89,3 +89,16 @@ export function checkTailCodes(value: $.TailCodes, path: string, strict: boolean
 
 export const TailCodes: Checked<$.TailCodes> = { name: "TailCodes", check: checkTailCodes };
 
+export const LeafCodes_CONSTRAINT: Asn1Constraint =
+        Constraints.intersection(Constraints.ia5String(), Constraints.from(Constraints.chars("a", "p")));
+
+export function asn1LeafCodes(value: $.LeafCodes): unknown {
+    return value;
+}
+
+export function checkLeafCodes(value: $.LeafCodes, path: string, strict: boolean, violations: string[]): void {
+    LeafCodes_CONSTRAINT.check(asn1LeafCodes(value), path, strict, violations);
+}
+
+export const LeafCodes: Checked<$.LeafCodes> = { name: "LeafCodes", check: checkLeafCodes };
+

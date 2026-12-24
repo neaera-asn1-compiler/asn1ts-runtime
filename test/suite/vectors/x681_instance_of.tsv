@@ -1,29 +1,29 @@
 scope	module	type	label	encoding	octets	jer	clause
-main	FruitInstanceOf	Reading	firm	uper	07883701852903010180	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.4; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 22
-main	FruitInstanceOf	Reading	firm	aper	07883701852903010180	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.4; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 22
-main	FruitInstanceOf	Reading	firm	oer	07883701852903010101	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.4; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 22
-main	FruitInstanceOf	Reading	firm	der	280E060788370185290301A0030A0101	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.4; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 22
-main	FruitInstanceOf	Reading	sugar	uper	07883701852903020130	{"type-id":"2.999.1.681.3.2","value":12}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
-main	FruitInstanceOf	Reading	sugar	aper	07883701852903020130	{"type-id":"2.999.1.681.3.2","value":12}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
-main	FruitInstanceOf	Reading	sugar	oer	0788370185290302010C	{"type-id":"2.999.1.681.3.2","value":12}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
-main	FruitInstanceOf	Reading	sugar	der	280E060788370185290302A00302010C	{"type-id":"2.999.1.681.3.2","value":12}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
-main	FruitInstanceOf	Logged-Reading	sugar-at-seven	uper	0788370185290302017838	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3; X.680 31.2.7; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
-main	FruitInstanceOf	Logged-Reading	sugar-at-seven	aper	0788370185290302017838	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3; X.680 31.2.7; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
-main	FruitInstanceOf	Logged-Reading	sugar-at-seven	oer	0788370185290302011E07	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3; X.680 31.2.7; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
-main	FruitInstanceOf	Logged-Reading	sugar-at-seven	der	3013A00E060788370185290302A00302011E810107	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.690 8.16, 8.9, 8.19, 8.14; X.681 C.4, C.7; X.682 A.2; X.690 8.3; X.680 31.2.7; X.681 C.5; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
-main	FruitInstanceOf	Firmness	sample-minimal	uper	00	"soft"	confirmed by independent implementations; X.691 14; X.697 22
-main	FruitInstanceOf	Firmness	sample-minimal	aper	00	"soft"	confirmed by independent implementations; X.691 14; X.697 22
-main	FruitInstanceOf	Firmness	sample-minimal	oer	00	"soft"	confirmed by independent implementations; X.696 11; X.697 22
-main	FruitInstanceOf	Firmness	sample-minimal	der	0A0100	"soft"	confirmed by independent implementations; X.690 8.4; X.697 22
-main	FruitInstanceOf	Firmness	sample-full	uper	80	"firm"	confirmed by independent implementations; X.691 14; X.697 22
-main	FruitInstanceOf	Firmness	sample-full	aper	80	"firm"	confirmed by independent implementations; X.691 14; X.697 22
-main	FruitInstanceOf	Firmness	sample-full	oer	01	"firm"	confirmed by independent implementations; X.696 11; X.697 22
-main	FruitInstanceOf	Firmness	sample-full	der	0A0101	"firm"	confirmed by independent implementations; X.690 8.4; X.697 22
+main	FruitInstanceOf	Reading	firm	uper	07883701852903010180	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.690 8.16, 8.9, 8.19, 8.14; X.690 8.4; X.691 19, 24, 11.2, 14.2, 13; X.696 16, 21, 30, 11.3, 10; X.697 27, 32, 41, 22.2
+main	FruitInstanceOf	Reading	firm	aper	07883701852903010180	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.690 8.16, 8.9, 8.19, 8.14; X.690 8.4; X.691 19, 24, 11.2, 14.2, 13; X.696 16, 21, 30, 11.3, 10; X.697 27, 32, 41, 22.2
+main	FruitInstanceOf	Reading	firm	oer	07883701852903010101	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.690 8.16, 8.9, 8.19, 8.14; X.690 8.4; X.691 19, 24, 11.2, 14.2, 13; X.696 16, 21, 30, 11.3, 10; X.697 27, 32, 41, 22.2
+main	FruitInstanceOf	Reading	firm	der	280E060788370185290301A0030A0101	{"type-id":"2.999.1.681.3.1","value":"firm"}	X.690 8.16, 8.9, 8.19, 8.14; X.690 8.4; X.691 19, 24, 11.2, 14.2, 13; X.696 16, 21, 30, 11.3, 10; X.697 27, 32, 41, 22.2
+main	FruitInstanceOf	Reading	sugar	uper	07883701852903020130	{"type-id":"2.999.1.681.3.2","value":12}	X.690 8.16, 8.9, 8.19, 8.14; X.690 8.3.3; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
+main	FruitInstanceOf	Reading	sugar	aper	07883701852903020130	{"type-id":"2.999.1.681.3.2","value":12}	X.690 8.16, 8.9, 8.19, 8.14; X.690 8.3.3; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
+main	FruitInstanceOf	Reading	sugar	oer	0788370185290302010C	{"type-id":"2.999.1.681.3.2","value":12}	X.690 8.16, 8.9, 8.19, 8.14; X.690 8.3.3; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
+main	FruitInstanceOf	Reading	sugar	der	280E060788370185290302A00302010C	{"type-id":"2.999.1.681.3.2","value":12}	X.690 8.16, 8.9, 8.19, 8.14; X.690 8.3.3; X.691 19, 24, 11.2, 14, 13; X.696 16, 21, 30, 11, 10; X.697 27, 32, 41, 21
+main	FruitInstanceOf	Logged-Reading	sugar-at-seven	uper	0788370185290302017838	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.690 8.16, 8.9.2, 8.19, 8.14; X.690 8.3.3; X.691 19.4, 24, 11.2, 14, 13; X.696 16.3, 21, 30, 11, 10; X.697 27.3.2, 32, 41, 21
+main	FruitInstanceOf	Logged-Reading	sugar-at-seven	aper	0788370185290302017838	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.690 8.16, 8.9.2, 8.19, 8.14; X.690 8.3.3; X.691 19.4, 24, 11.2, 14, 13; X.696 16.3, 21, 30, 11, 10; X.697 27.3.2, 32, 41, 21
+main	FruitInstanceOf	Logged-Reading	sugar-at-seven	oer	0788370185290302011E07	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.690 8.16, 8.9.2, 8.19, 8.14; X.690 8.3.3; X.691 19.4, 24, 11.2, 14, 13; X.696 16.3, 21, 30, 11, 10; X.697 27.3.2, 32, 41, 21
+main	FruitInstanceOf	Logged-Reading	sugar-at-seven	der	3013A00E060788370185290302A00302011E810107	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}	X.690 8.16, 8.9.2, 8.19, 8.14; X.690 8.3.3; X.691 19.4, 24, 11.2, 14, 13; X.696 16.3, 21, 30, 11, 10; X.697 27.3.2, 32, 41, 21
+main	FruitInstanceOf	Firmness	sample-minimal	uper	00	"soft"	confirmed by independent implementations; X.691 14.2; X.697 22.2
+main	FruitInstanceOf	Firmness	sample-minimal	aper	00	"soft"	confirmed by independent implementations; X.691 14.2; X.697 22.2
+main	FruitInstanceOf	Firmness	sample-minimal	oer	00	"soft"	confirmed by independent implementations; X.696 11.3; X.697 22.2
+main	FruitInstanceOf	Firmness	sample-minimal	der	0A0100	"soft"	confirmed by independent implementations; X.690 8.4; X.697 22.2
+main	FruitInstanceOf	Firmness	sample-full	uper	80	"firm"	confirmed by independent implementations; X.691 14.2; X.697 22.2
+main	FruitInstanceOf	Firmness	sample-full	aper	80	"firm"	confirmed by independent implementations; X.691 14.2; X.697 22.2
+main	FruitInstanceOf	Firmness	sample-full	oer	01	"firm"	confirmed by independent implementations; X.696 11.3; X.697 22.2
+main	FruitInstanceOf	Firmness	sample-full	der	0A0101	"firm"	confirmed by independent implementations; X.690 8.4; X.697 22.2
 main	FruitInstanceOf	Sugar-Level	sample-minimal	uper	00	0	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitInstanceOf	Sugar-Level	sample-minimal	aper	00	0	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitInstanceOf	Sugar-Level	sample-minimal	oer	00	0	confirmed by independent implementations; X.696 10; X.697 21
-main	FruitInstanceOf	Sugar-Level	sample-minimal	der	020100	0	confirmed by independent implementations; X.690 8.3; X.697 21
+main	FruitInstanceOf	Sugar-Level	sample-minimal	der	020100	0	confirmed by independent implementations; X.690 8.3.3, 8.3.1; X.697 21
 main	FruitInstanceOf	Sugar-Level	sample-full	uper	A0	40	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitInstanceOf	Sugar-Level	sample-full	aper	A0	40	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitInstanceOf	Sugar-Level	sample-full	oer	28	40	confirmed by independent implementations; X.696 10; X.697 21
-main	FruitInstanceOf	Sugar-Level	sample-full	der	020128	40	confirmed by independent implementations; X.690 8.3; X.697 21
+main	FruitInstanceOf	Sugar-Level	sample-full	der	020128	40	confirmed by independent implementations; X.690 8.3.3; X.697 21

@@ -26,3 +26,4 @@ export * from "./TagClasses.ts";
 export * from "./BigTags.ts";
 export * from "./DoubleTagged.ts";
 export * from "./WrappedCrate.ts";
+export * from "./ShelfNumber.ts";

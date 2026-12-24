@@ -98,3 +98,27 @@ export function checkFruitStand(value: $.FruitStand, path: string, strict: boole
 
 export const FruitStand: Checked<$.FruitStand> = { name: "FruitStand", check: checkFruitStand };
 
+export const ShelfSign_CONSTRAINT: Asn1Constraint = Constraints.from(Constraints.chars("A", "Z"));
+
+export function asn1ShelfSign(value: $.ShelfSign): unknown {
+    return value;
+}
+
+export function checkShelfSign(value: $.ShelfSign, path: string, strict: boolean, violations: string[]): void {
+    ShelfSign_CONSTRAINT.check(asn1ShelfSign(value), path, strict, violations);
+}
+
+export const ShelfSign: Checked<$.ShelfSign> = { name: "ShelfSign", check: checkShelfSign };
+
+export const CrateMark_CONSTRAINT: Asn1Constraint = Constraints.from(Constraints.chars("0", "9"));
+
+export function asn1CrateMark(value: $.CrateMark): unknown {
+    return value;
+}
+
+export function checkCrateMark(value: $.CrateMark, path: string, strict: boolean, violations: string[]): void {
+    CrateMark_CONSTRAINT.check(asn1CrateMark(value), path, strict, violations);
+}
+
+export const CrateMark: Checked<$.CrateMark> = { name: "CrateMark", check: checkCrateMark };
+

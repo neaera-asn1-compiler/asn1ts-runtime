@@ -350,6 +350,30 @@ export function encodeLabelSet(value: $.LabelSet): JsonValue {
     return members;
 }
 
+export function decodeNoteCard(json: JsonValue): $.NoteCard {
+    const members = JerRuntime.obj(json, "NoteCard");
+    let note: string = "Peaches";
+    const noteJson = JerRuntime.member(members, "note");
+    if (noteJson !== undefined) {
+        note = JerRuntime.string(noteJson, "NoteCard.CharacterStringNote");
+    }
+    const copiesJson = JerRuntime.required(members, "copies", "NoteCard");
+    const copies = JerRuntime.long(copiesJson, "NoteCard.IntegerCopies");
+    return { note: note, copies: copies };
+}
+
+export function encodeNoteCard(value: $.NoteCard): JsonValue {
+    const note = value.note ?? "Peaches";
+    const copies = value.copies;
+    const notePresent = !same(note, "Peaches");
+    const members: JsonObject = new Map();
+    if (notePresent) {
+        members.set("note", note);
+    }
+    members.set("copies", JerRuntime.number(copies));
+    return members;
+}
+
 export const EveryString: JerType<$.EveryString> = { decodeJer: decodeEveryString, encodeJer: encodeEveryString };
 
 export const Note: JerType<$.Note> = { decodeJer: decodeNote, encodeJer: encodeNote };
@@ -402,3 +426,5 @@ export const Sticker: JerType<$.Sticker> = { decodeJer: decodeSticker, encodeJer
 export const FruitWord: JerType<$.FruitWord> = { decodeJer: decodeFruitWord, encodeJer: encodeFruitWord };
 
 export const LabelSet: JerType<$.LabelSet> = { decodeJer: decodeLabelSet, encodeJer: encodeLabelSet };
+
+export const NoteCard: JerType<$.NoteCard> = { decodeJer: decodeNoteCard, encodeJer: encodeNoteCard };

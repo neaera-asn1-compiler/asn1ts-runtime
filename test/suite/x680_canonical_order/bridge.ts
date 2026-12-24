@@ -168,6 +168,9 @@ TYPES.set("FruitCanonicalOrder.Bracket-Marks", { name: "FruitCanonicalOrder.Brac
 TYPES.set("FruitCanonicalOrder.Tail-Codes", { name: "FruitCanonicalOrder.Tail-Codes", uper: m0_UperCodec.TailCodes,
         oer: m0_OerCodec.TailCodes, ber: m0_BerCodec.TailCodes, aper: m0_AperCodec.TailCodes,
         jer: m0_JerCodec.TailCodes, checked: m0_Checks.TailCodes });
+TYPES.set("FruitCanonicalOrder.Leaf-Codes", { name: "FruitCanonicalOrder.Leaf-Codes", uper: m0_UperCodec.LeafCodes,
+        oer: m0_OerCodec.LeafCodes, ber: m0_BerCodec.LeafCodes, aper: m0_AperCodec.LeafCodes,
+        jer: m0_JerCodec.LeafCodes, checked: m0_Checks.LeafCodes });
 
 /** The names of the types, a JSON array of Module.Type */
 export function types(): string {

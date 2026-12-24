@@ -30,6 +30,7 @@ const ALPHABET_2 = "'()+,-./";
 const ALPHABET_3 = "9:=?AB";
 const ALPHABET_4 = "xyz{|}~";
 const ALPHABET_5 = "}~\u007f";
+const ALPHABET_6 = "abcdefghijklmnop";
 
 export function decodeStallPhone(bits: BitBuffer): $.StallPhone {
     return AperRuntime.consumeKnownMultiplier(bits, BOUNDS, 4, ALPHABET);
@@ -71,6 +72,14 @@ export function encodeTailCodes(bits: BitBuffer, value: $.TailCodes): void {
     AperRuntime.appendKnownMultiplier(bits, value, BOUNDS, 2, ALPHABET_5, true, "TailCodes");
 }
 
+export function decodeLeafCodes(bits: BitBuffer): $.LeafCodes {
+    return AperRuntime.consumeKnownMultiplier(bits, BOUNDS, 4, ALPHABET_6);
+}
+
+export function encodeLeafCodes(bits: BitBuffer, value: $.LeafCodes): void {
+    AperRuntime.appendKnownMultiplier(bits, value, BOUNDS, 4, ALPHABET_6, true, "LeafCodes");
+}
+
 export const StallPhone: AperType<$.StallPhone> = {
     decodeAper: (bits) => decodeStallPhone(bits),
     encodeAper: (bits, value) => encodeStallPhone(bits, value),
@@ -94,4 +103,9 @@ export const BracketMarks: AperType<$.BracketMarks> = {
 export const TailCodes: AperType<$.TailCodes> = {
     decodeAper: (bits) => decodeTailCodes(bits),
     encodeAper: (bits, value) => encodeTailCodes(bits, value),
+};
+
+export const LeafCodes: AperType<$.LeafCodes> = {
+    decodeAper: (bits) => decodeLeafCodes(bits),
+    encodeAper: (bits, value) => encodeLeafCodes(bits, value),
 };

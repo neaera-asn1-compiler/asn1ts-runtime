@@ -77,6 +77,22 @@ export function encodeFruitStand(bits: BitBuffer, value: $.FruitStand): void {
     OerRuntime.appendWideString(bits, sign, -1, 2, "OrchardSign");
 }
 
+export function decodeShelfSign(bits: BitBuffer): $.ShelfSign {
+    return OerRuntime.consumeWideString(bits, -1, 2);
+}
+
+export function encodeShelfSign(bits: BitBuffer, value: $.ShelfSign): void {
+    OerRuntime.appendWideString(bits, value, -1, 2, "ShelfSign");
+}
+
+export function decodeCrateMark(bits: BitBuffer): $.CrateMark {
+    return OerRuntime.consumeWideString(bits, -1, 4);
+}
+
+export function encodeCrateMark(bits: BitBuffer, value: $.CrateMark): void {
+    OerRuntime.appendWideString(bits, value, -1, 4, "CrateMark");
+}
+
 export const OrchardSign: OerType<$.OrchardSign> = {
     decodeOer: (bits) => decodeOrchardSign(bits),
     encodeOer: (bits, value) => encodeOrchardSign(bits, value),
@@ -105,4 +121,14 @@ export const SeedSign: OerType<$.SeedSign> = {
 export const FruitStand: OerType<$.FruitStand> = {
     decodeOer: (bits) => decodeFruitStand(bits),
     encodeOer: (bits, value) => encodeFruitStand(bits, value),
+};
+
+export const ShelfSign: OerType<$.ShelfSign> = {
+    decodeOer: (bits) => decodeShelfSign(bits),
+    encodeOer: (bits, value) => encodeShelfSign(bits, value),
+};
+
+export const CrateMark: OerType<$.CrateMark> = {
+    decodeOer: (bits) => decodeCrateMark(bits),
+    encodeOer: (bits, value) => encodeCrateMark(bits, value),
 };

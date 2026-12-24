@@ -194,6 +194,19 @@ export function encodeWrappedCrate(bits: BitBuffer, value: $.WrappedCrate, tag: 
     BerRuntime.appendConstructed(bits, tag, tagged);
 }
 
+export function decodeShelfNumber(bits: BitBuffer, tag: number): $.ShelfNumber {
+    const tagged = BerRuntime.enter(bits, tag, "ShelfNumber");
+    const value = BerRuntime.consumeInteger(tagged, 2, "ShelfNumber");
+    BerRuntime.leave(tagged, "ShelfNumber");
+    return value;
+}
+
+export function encodeShelfNumber(bits: BitBuffer, value: $.ShelfNumber, tag: number): void {
+    const tagged = BerRuntime.buffer(bits);
+    BerRuntime.appendInteger(tagged, 2, value);
+    BerRuntime.appendConstructed(bits, tag, tagged);
+}
+
 export const CrateId: BerType<$.CrateId> = {
     decodeBer: (bits) => decodeCrateId(bits, (BerRuntime.APPLICATION + 1)),
     encodeBer: (bits, value) => encodeCrateId(bits, value, (BerRuntime.APPLICATION + 1)),
@@ -222,4 +235,9 @@ export const DoubleTagged: BerType<$.DoubleTagged> = {
 export const WrappedCrate: BerType<$.WrappedCrate> = {
     decodeBer: (bits) => decodeWrappedCrate(bits, (BerRuntime.CONTEXT + 3)),
     encodeBer: (bits, value) => encodeWrappedCrate(bits, value, (BerRuntime.CONTEXT + 3)),
+};
+
+export const ShelfNumber: BerType<$.ShelfNumber> = {
+    decodeBer: (bits) => decodeShelfNumber(bits, (BerRuntime.APPLICATION + 5)),
+    encodeBer: (bits, value) => encodeShelfNumber(bits, value, (BerRuntime.APPLICATION + 5)),
 };

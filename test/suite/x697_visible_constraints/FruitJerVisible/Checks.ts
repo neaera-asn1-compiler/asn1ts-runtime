@@ -106,6 +106,19 @@ export function checkEightPicked(value: $.EightPicked, path: string, strict: boo
 
 export const EightPicked: Checked<$.EightPicked> = { name: "EightPicked", check: checkEightPicked };
 
+export const EightCommon_CONSTRAINT: Asn1Constraint =
+        Constraints.intersection(Constraints.size(Constraints.range(4, 8)), Constraints.size(Constraints.range(8, 20)));
+
+export function asn1EightCommon(value: $.EightCommon): unknown {
+    return value;
+}
+
+export function checkEightCommon(value: $.EightCommon, path: string, strict: boolean, violations: string[]): void {
+    EightCommon_CONSTRAINT.check(asn1EightCommon(value), path, strict, violations);
+}
+
+export const EightCommon: Checked<$.EightCommon> = { name: "EightCommon", check: checkEightCommon };
+
 export function asn1EitherBase(value: $.EitherBase): unknown {
     return value;
 }

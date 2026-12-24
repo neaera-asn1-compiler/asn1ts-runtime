@@ -72,6 +72,14 @@ export function encodeEightPicked(value: $.EightPicked): JsonValue {
     return value.toHex();
 }
 
+export function decodeEightCommon(json: JsonValue): $.EightCommon {
+    return JerRuntime.bitString(json, 8, "EightCommon");
+}
+
+export function encodeEightCommon(value: $.EightCommon): JsonValue {
+    return value.toHex();
+}
+
 export function decodeEitherBase(json: JsonValue): $.EitherBase {
     return JerRuntime.real(json, "EitherBase");
 }
@@ -103,6 +111,8 @@ export const EightOrSixteen: JerType<$.EightOrSixteen> =
         { decodeJer: decodeEightOrSixteen, encodeJer: encodeEightOrSixteen };
 
 export const EightPicked: JerType<$.EightPicked> = { decodeJer: decodeEightPicked, encodeJer: encodeEightPicked };
+
+export const EightCommon: JerType<$.EightCommon> = { decodeJer: decodeEightCommon, encodeJer: encodeEightCommon };
 
 export const EitherBase: JerType<$.EitherBase> = { decodeJer: decodeEitherBase, encodeJer: encodeEitherBase };
 

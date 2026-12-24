@@ -107,6 +107,14 @@ export function encodeWrappedCrate(bits: BitBuffer, value: $.WrappedCrate): void
     OerRuntime.appendBigInteger(bits, value, true, 0, "WrappedCrate");
 }
 
+export function decodeShelfNumber(bits: BitBuffer): $.ShelfNumber {
+    return OerRuntime.consumeInteger(bits, false, 1);
+}
+
+export function encodeShelfNumber(bits: BitBuffer, value: $.ShelfNumber): void {
+    OerRuntime.appendInteger(bits, value, false, 1, "ShelfNumber");
+}
+
 export const CrateId: OerType<$.CrateId> = {
     decodeOer: (bits) => decodeCrateId(bits),
     encodeOer: (bits, value) => encodeCrateId(bits, value),
@@ -135,4 +143,9 @@ export const DoubleTagged: OerType<$.DoubleTagged> = {
 export const WrappedCrate: OerType<$.WrappedCrate> = {
     decodeOer: (bits) => decodeWrappedCrate(bits),
     encodeOer: (bits, value) => encodeWrappedCrate(bits, value),
+};
+
+export const ShelfNumber: OerType<$.ShelfNumber> = {
+    decodeOer: (bits) => decodeShelfNumber(bits),
+    encodeOer: (bits, value) => encodeShelfNumber(bits, value),
 };

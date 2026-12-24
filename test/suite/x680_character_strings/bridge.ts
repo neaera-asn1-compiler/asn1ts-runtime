@@ -231,6 +231,9 @@ TYPES.set("FruitCharacterStrings.Fruit-Word", { name: "FruitCharacterStrings.Fru
 TYPES.set("FruitCharacterStrings.Label-Set", { name: "FruitCharacterStrings.Label-Set", uper: m0_UperCodec.LabelSet,
         oer: m0_OerCodec.LabelSet, ber: m0_BerCodec.LabelSet, aper: m0_AperCodec.LabelSet, jer: m0_JerCodec.LabelSet,
         checked: m0_Checks.LabelSet });
+TYPES.set("FruitCharacterStrings.Note-Card", { name: "FruitCharacterStrings.Note-Card", uper: m0_UperCodec.NoteCard,
+        oer: m0_OerCodec.NoteCard, ber: m0_BerCodec.NoteCard, aper: m0_AperCodec.NoteCard, jer: m0_JerCodec.NoteCard,
+        checked: m0_Checks.NoteCard });
 
 /** The names of the types, a JSON array of Module.Type */
 export function types(): string {

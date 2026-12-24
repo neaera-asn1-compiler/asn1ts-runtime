@@ -46,6 +46,7 @@ const BOUNDS_8 = new Bounds(6, 6, false);
 const ALPHABET_10 = "ABCDEFGH";
 const BOUNDS_9 = new Bounds(2, 4, false);
 const BOUNDS_10 = new Bounds(1, 20, true);
+const BOUNDS_11 = new Bounds(1, 8, false);
 
 export function decodeEveryString(bits: BitBuffer): $.EveryString {
     const bmp = AperRuntime.consumeKnownMultiplier(bits, BOUNDS, 16, null);
@@ -357,6 +358,27 @@ export function encodeLabelSet(bits: BitBuffer, value: $.LabelSet): void {
     }
 }
 
+export function decodeNoteCard(bits: BitBuffer): $.NoteCard {
+    const present_ = bits.consumeLong(1);
+    let note: string = "Peaches";
+    if ((present_ & 0x1) !== 0) {
+        note = AperRuntime.consumeUtf8(bits);
+    }
+    const copies = AperRuntime.consumeInteger(bits, BOUNDS_11);
+    return { note: note, copies: copies };
+}
+
+export function encodeNoteCard(bits: BitBuffer, value: $.NoteCard): void {
+    const note = value.note ?? "Peaches";
+    const copies = value.copies;
+    const notePresent = !same(note, "Peaches");
+    bits.append((notePresent ? 1 : 0), 1);
+    if (notePresent) {
+        AperRuntime.appendUtf8(bits, note);
+    }
+    AperRuntime.appendInteger(bits, copies, BOUNDS_11, "NoteCard.IntegerCopies");
+}
+
 export const EveryString: AperType<$.EveryString> = {
     decodeAper: (bits) => decodeEveryString(bits),
     encodeAper: (bits, value) => encodeEveryString(bits, value),
@@ -485,4 +507,9 @@ export const FruitWord: AperType<$.FruitWord> = {
 export const LabelSet: AperType<$.LabelSet> = {
     decodeAper: (bits) => decodeLabelSet(bits),
     encodeAper: (bits, value) => encodeLabelSet(bits, value),
+};
+
+export const NoteCard: AperType<$.NoteCard> = {
+    decodeAper: (bits) => decodeNoteCard(bits),
+    encodeAper: (bits, value) => encodeNoteCard(bits, value),
 };

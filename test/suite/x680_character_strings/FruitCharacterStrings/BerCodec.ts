@@ -344,6 +344,30 @@ export function encodeLabelSet(bits: BitBuffer, value: $.LabelSet, tag: number):
     BerRuntime.appendConstructed(bits, tag, content);
 }
 
+export function decodeNoteCard(bits: BitBuffer, tag: number): $.NoteCard {
+    const content = BerRuntime.enter(bits, tag, "NoteCard");
+    let note: string = "Peaches";
+    const next = BerRuntime.peekTag(content);
+    if (next == (BerRuntime.CONTEXT + 0)) {
+        note = BerRuntime.consumeText(content, (BerRuntime.CONTEXT + 0), "NoteCard.CharacterStringNote");
+    }
+    const copies = BerRuntime.consumeInteger(content, (BerRuntime.CONTEXT + 1), "NoteCard.IntegerCopies");
+    BerRuntime.leave(content, "NoteCard");
+    return { note: note, copies: copies };
+}
+
+export function encodeNoteCard(bits: BitBuffer, value: $.NoteCard, tag: number): void {
+    const content = BerRuntime.buffer(bits);
+    const note = value.note ?? "Peaches";
+    const copies = value.copies;
+    const notePresent = !same(note, "Peaches");
+    if (notePresent) {
+        BerRuntime.appendText(content, (BerRuntime.CONTEXT + 0), note);
+    }
+    BerRuntime.appendInteger(content, (BerRuntime.CONTEXT + 1), copies);
+    BerRuntime.appendConstructed(bits, tag, content);
+}
+
 export const EveryString: BerType<$.EveryString> = {
     decodeBer: (bits) => decodeEveryString(bits, 16),
     encodeBer: (bits, value) => encodeEveryString(bits, value, 16),
@@ -472,4 +496,9 @@ export const FruitWord: BerType<$.FruitWord> = {
 export const LabelSet: BerType<$.LabelSet> = {
     decodeBer: (bits) => decodeLabelSet(bits, 16),
     encodeBer: (bits, value) => encodeLabelSet(bits, value, 16),
+};
+
+export const NoteCard: BerType<$.NoteCard> = {
+    decodeBer: (bits) => decodeNoteCard(bits, 16),
+    encodeBer: (bits, value) => encodeNoteCard(bits, value, 16),
 };

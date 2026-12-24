@@ -72,6 +72,14 @@ export function encodeEightPicked(bits: BitBuffer, value: $.EightPicked): void {
     OerRuntime.appendBitString(bits, value, 8, 8, false);
 }
 
+export function decodeEightCommon(bits: BitBuffer): $.EightCommon {
+    return OerRuntime.consumeBitString(bits, 8, 0, "EightCommon");
+}
+
+export function encodeEightCommon(bits: BitBuffer, value: $.EightCommon): void {
+    OerRuntime.appendBitString(bits, value, 8, 8, false);
+}
+
 export function decodeEitherBase(bits: BitBuffer): $.EitherBase {
     return OerRuntime.consumeReal(bits);
 }
@@ -116,6 +124,11 @@ export const EightOrSixteen: OerType<$.EightOrSixteen> = {
 export const EightPicked: OerType<$.EightPicked> = {
     decodeOer: (bits) => decodeEightPicked(bits),
     encodeOer: (bits, value) => encodeEightPicked(bits, value),
+};
+
+export const EightCommon: OerType<$.EightCommon> = {
+    decodeOer: (bits) => decodeEightCommon(bits),
+    encodeOer: (bits, value) => encodeEightCommon(bits, value),
 };
 
 export const EitherBase: OerType<$.EitherBase> = {

@@ -15,7 +15,7 @@ main	FruitRootAdditions	Grade-Mark	addition-size	uper	81E1C58C	"abc"	X.691 30.4,
 main	FruitRootAdditions	Grade-Mark	addition-size	aper	8003616263	"abc"	X.691 30.4, 30.5.7, 11.9.3.5
 main	FruitRootAdditions	Crate-Count	sample-minimal	uper	00	0	confirmed by independent implementations; X.691 13
 main	FruitRootAdditions	Crate-Count	sample-minimal	aper	00	0	confirmed by independent implementations; X.691 13
-main	FruitRootAdditions	Grade-Mark	sample-minimal	uper	1800	"0"	confirmed by independent implementations; X.691 30
-main	FruitRootAdditions	Grade-Mark	sample-minimal	aper	0030	"0"	confirmed by independent implementations; X.691 30
-main	FruitRootAdditions	Grade-Mark	sample-full	uper	5831	"01"	confirmed by independent implementations; X.691 30
-main	FruitRootAdditions	Grade-Mark	sample-full	aper	403031	"01"	confirmed by independent implementations; X.691 30
+main	FruitRootAdditions	Grade-Mark	sample-minimal	uper	1800	"0"	confirmed by independent implementations; X.691 30.5
+main	FruitRootAdditions	Grade-Mark	sample-minimal	aper	0030	"0"	confirmed by independent implementations; X.691 30.5
+main	FruitRootAdditions	Grade-Mark	sample-full	uper	5831	"01"	confirmed by independent implementations; X.691 30.5
+main	FruitRootAdditions	Grade-Mark	sample-full	aper	403031	"01"	confirmed by independent implementations; X.691 30.5

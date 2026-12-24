@@ -172,6 +172,9 @@ TYPES.set("FruitJerVisible.Eight-Or-Sixteen", { name: "FruitJerVisible.Eight-Or-
 TYPES.set("FruitJerVisible.Eight-Picked", { name: "FruitJerVisible.Eight-Picked", uper: m0_UperCodec.EightPicked,
         oer: m0_OerCodec.EightPicked, ber: m0_BerCodec.EightPicked, aper: m0_AperCodec.EightPicked,
         jer: m0_JerCodec.EightPicked, checked: m0_Checks.EightPicked });
+TYPES.set("FruitJerVisible.Eight-Common", { name: "FruitJerVisible.Eight-Common", uper: m0_UperCodec.EightCommon,
+        oer: m0_OerCodec.EightCommon, ber: m0_BerCodec.EightCommon, aper: m0_AperCodec.EightCommon,
+        jer: m0_JerCodec.EightCommon, checked: m0_Checks.EightCommon });
 TYPES.set("FruitJerVisible.Either-Base", { name: "FruitJerVisible.Either-Base", uper: m0_UperCodec.EitherBase,
         oer: m0_OerCodec.EitherBase, ber: m0_BerCodec.EitherBase, aper: m0_AperCodec.EitherBase,
         jer: m0_JerCodec.EitherBase, checked: m0_Checks.EitherBase });

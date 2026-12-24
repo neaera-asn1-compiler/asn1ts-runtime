@@ -64,6 +64,14 @@ export function encodeTailCodes(bits: BitBuffer, value: $.TailCodes): void {
     OerRuntime.appendIa5(bits, value, -1, "TailCodes");
 }
 
+export function decodeLeafCodes(bits: BitBuffer): $.LeafCodes {
+    return OerRuntime.consumeIa5(bits, -1);
+}
+
+export function encodeLeafCodes(bits: BitBuffer, value: $.LeafCodes): void {
+    OerRuntime.appendIa5(bits, value, -1, "LeafCodes");
+}
+
 export const StallPhone: OerType<$.StallPhone> = {
     decodeOer: (bits) => decodeStallPhone(bits),
     encodeOer: (bits, value) => encodeStallPhone(bits, value),
@@ -87,4 +95,9 @@ export const BracketMarks: OerType<$.BracketMarks> = {
 export const TailCodes: OerType<$.TailCodes> = {
     decodeOer: (bits) => decodeTailCodes(bits),
     encodeOer: (bits, value) => encodeTailCodes(bits, value),
+};
+
+export const LeafCodes: OerType<$.LeafCodes> = {
+    decodeOer: (bits) => decodeLeafCodes(bits),
+    encodeOer: (bits, value) => encodeLeafCodes(bits, value),
 };

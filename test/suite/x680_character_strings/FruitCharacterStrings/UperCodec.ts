@@ -46,6 +46,7 @@ const BOUNDS_8 = new Bounds(6, 6, false);
 const ALPHABET_10 = "ABCDEFGH";
 const BOUNDS_9 = new Bounds(2, 4, false);
 const BOUNDS_10 = new Bounds(1, 20, true);
+const BOUNDS_11 = new Bounds(1, 8, false);
 
 export function decodeEveryString(bits: BitBuffer): $.EveryString {
     const bmp = UperRuntime.consumeKnownMultiplier(bits, BOUNDS, 16, null);
@@ -357,6 +358,27 @@ export function encodeLabelSet(bits: BitBuffer, value: $.LabelSet): void {
     }
 }
 
+export function decodeNoteCard(bits: BitBuffer): $.NoteCard {
+    const present_ = bits.consumeLong(1);
+    let note: string = "Peaches";
+    if ((present_ & 0x1) !== 0) {
+        note = UperRuntime.consumeUtf8(bits);
+    }
+    const copies = (bits.consumeLong(3) + 1);
+    return { note: note, copies: copies };
+}
+
+export function encodeNoteCard(bits: BitBuffer, value: $.NoteCard): void {
+    const note = value.note ?? "Peaches";
+    const copies = value.copies;
+    const notePresent = !same(note, "Peaches");
+    bits.append((notePresent ? 1 : 0), 1);
+    if (notePresent) {
+        UperRuntime.appendUtf8(bits, note);
+    }
+    UperRuntime.appendInteger(bits, copies, BOUNDS_11, "NoteCard.IntegerCopies");
+}
+
 export const EveryString: UperType<$.EveryString> = {
     decodeUper: (bits) => decodeEveryString(bits),
     encodeUper: (bits, value) => encodeEveryString(bits, value),
@@ -485,4 +507,9 @@ export const FruitWord: UperType<$.FruitWord> = {
 export const LabelSet: UperType<$.LabelSet> = {
     decodeUper: (bits) => decodeLabelSet(bits),
     encodeUper: (bits, value) => encodeLabelSet(bits, value),
+};
+
+export const NoteCard: UperType<$.NoteCard> = {
+    decodeUper: (bits) => decodeNoteCard(bits),
+    encodeUper: (bits, value) => encodeNoteCard(bits, value),
 };

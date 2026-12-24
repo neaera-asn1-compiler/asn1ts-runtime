@@ -1,109 +1,109 @@
 scope	module	type	label	encoding	octets	jer	clause
-main	FruitContents	Packed-Count	five	uper	01A0	{"containing":5}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Count	five	aper	01A0	{"containing":5}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Count	five	oer	0105	{"containing":5}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Count	five	der	0403020105	{"containing":5}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Count	zero	uper	0100	{"containing":0}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Count	zero	aper	0100	{"containing":0}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Count	zero	oer	0100	{"containing":0}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Count	zero	der	0403020100	{"containing":0}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Count-Bits	five	uper	03A0	{"containing":5}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Count-Bits	five	aper	08A0	{"containing":5}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Count-Bits	five	oer	020005	{"containing":5}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Count-Bits	five	der	030400020105	{"containing":5}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Count-Bits	seven	uper	03E0	{"containing":7}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Count-Bits	seven	aper	08E0	{"containing":7}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Count-Bits	seven	oer	020007	{"containing":7}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Count-Bits	seven	der	030400020107	{"containing":7}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Full	six	uper	0100	{"containing":6}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Full	six	aper	0100	{"containing":6}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Full	six	oer	0106	{"containing":6}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Full	six	der	0403020106	{"containing":6}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.697 25, 21
-main	FruitContents	Packed-Full-Bits	six	uper	0100	{"containing":6}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Full-Bits	six	aper	0800	{"containing":6}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Full-Bits	six	oer	020006	{"containing":6}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Full-Bits	six	der	030400020106	{"containing":6}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.697 24, 21
-main	FruitContents	Packed-Tag	fuji	uper	0571BAEAD2C0	{"containing":{"fruit":"Fuji","count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 25, 27, 38, 21
-main	FruitContents	Packed-Tag	fuji	aper	066046756A6960	{"containing":{"fruit":"Fuji","count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 25, 27, 38, 21
-main	FruitContents	Packed-Tag	fuji	oer	060446756A6903	{"containing":{"fruit":"Fuji","count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 25, 27, 38, 21
-main	FruitContents	Packed-Tag	fuji	der	040B3009800446756A69810103	{"containing":{"fruit":"Fuji","count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 25, 27, 38, 21
-main	FruitContents	Sealed-Tag	fuji	uper	0B3009800446756A69810103	"3009800446756A69810103"	X.682 11.5, 11.6; X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7
-main	FruitContents	Sealed-Tag	fuji	aper	0B3009800446756A69810103	"3009800446756A69810103"	X.682 11.5, 11.6; X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7
-main	FruitContents	Sealed-Tag	fuji	oer	0B3009800446756A69810103	"3009800446756A69810103"	X.682 11.5, 11.6; X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7
-main	FruitContents	Sealed-Tag	fuji	der	040B3009800446756A69810103	"3009800446756A69810103"	X.682 11.5, 11.6; X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7
-main	FruitContents	Sealed-Octets	true	uper	030101FF	"0101FF"	X.682 11.5, 11.6; X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7
-main	FruitContents	Sealed-Octets	true	aper	030101FF	"0101FF"	X.682 11.5, 11.6; X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7
-main	FruitContents	Sealed-Octets	true	oer	030101FF	"0101FF"	X.682 11.5, 11.6; X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7
-main	FruitContents	Sealed-Octets	true	der	04030101FF	"0101FF"	X.682 11.5, 11.6; X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7
-main	FruitContents	Packed-Box	count-only	uper	0130	{"containing":{"count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 25, 27, 21
-main	FruitContents	Packed-Box	count-only	aper	0130	{"containing":{"count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 25, 27, 21
-main	FruitContents	Packed-Box	count-only	oer	020003	{"containing":{"count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 25, 27, 21
-main	FruitContents	Packed-Box	count-only	der	04053003810103	{"containing":{"count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 25, 27, 21
-main	FruitContents	Packed-Box	with-fruit	uper	04A8DA73B0	{"containing":{"fruit":"Fig","count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 25, 27, 38, 21
-main	FruitContents	Packed-Box	with-fruit	aper	05A046696760	{"containing":{"fruit":"Fig","count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 25, 27, 38, 21
-main	FruitContents	Packed-Box	with-fruit	oer	06800346696703	{"containing":{"fruit":"Fig","count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 25, 27, 38, 21
-main	FruitContents	Packed-Box	with-fruit	der	040A30088003466967810103	{"containing":{"fruit":"Fig","count":3}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 25, 27, 38, 21
-main	FruitContents	Packed-Box-Bits	ripe	uper	04D0	{"containing":{"ripe":true,"count":5}}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 24, 27, 20, 21
-main	FruitContents	Packed-Box-Bits	ripe	aper	08D0	{"containing":{"ripe":true,"count":5}}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 24, 27, 20, 21
-main	FruitContents	Packed-Box-Bits	ripe	oer	0300FF05	{"containing":{"ripe":true,"count":5}}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 24, 27, 20, 21
-main	FruitContents	Packed-Box-Bits	ripe	der	03090030068001FF810105	{"containing":{"ripe":true,"count":5}}	X.682 11.4; X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 24, 27, 20, 21
-main	FruitContents	Packed-Choice	count	uper	0150	{"containing":{"count":5}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 23.6; X.696 20; X.690 8.13; X.697 25, 31, 21
-main	FruitContents	Packed-Choice	count	aper	0150	{"containing":{"count":5}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 23.6; X.696 20; X.690 8.13; X.697 25, 31, 21
-main	FruitContents	Packed-Choice	count	oer	028005	{"containing":{"count":5}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 23.6; X.696 20; X.690 8.13; X.697 25, 31, 21
-main	FruitContents	Packed-Choice	count	der	0403800105	{"containing":{"count":5}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 23.6; X.696 20; X.690 8.13; X.697 25, 31, 21
-main	FruitContents	Packed-Choice	ripe	uper	01C0	{"containing":{"ripe":true}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 23.6; X.696 20; X.690 8.13; X.697 25, 31, 20
-main	FruitContents	Packed-Choice	ripe	aper	01C0	{"containing":{"ripe":true}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 23.6; X.696 20; X.690 8.13; X.697 25, 31, 20
-main	FruitContents	Packed-Choice	ripe	oer	0281FF	{"containing":{"ripe":true}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 23.6; X.696 20; X.690 8.13; X.697 25, 31, 20
-main	FruitContents	Packed-Choice	ripe	der	04038101FF	{"containing":{"ripe":true}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 23.6; X.696 20; X.690 8.13; X.697 25, 31, 20
-main	FruitContents	Packed-Note	accents	uper	070641C3A761C3AD	{"containing":"Açaí"}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 30.6; X.696 27; X.690 8.23; X.697 25, 38
-main	FruitContents	Packed-Note	accents	aper	070641C3A761C3AD	{"containing":"Açaí"}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 30.6; X.696 27; X.690 8.23; X.697 25, 38
-main	FruitContents	Packed-Note	accents	oer	070641C3A761C3AD	{"containing":"Açaí"}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 30.6; X.696 27; X.690 8.23; X.697 25, 38
-main	FruitContents	Packed-Note	accents	der	04080C0641C3A761C3AD	{"containing":"Açaí"}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 30.6; X.696 27; X.690 8.23; X.697 25, 38
-main	FruitContents	Packed-Grade	best	uper	0180	{"containing":"best"}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 14; X.696 11; X.690 8.4; X.697 25, 22
-main	FruitContents	Packed-Grade	best	aper	0180	{"containing":"best"}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 14; X.696 11; X.690 8.4; X.697 25, 22
-main	FruitContents	Packed-Grade	best	oer	0101	{"containing":"best"}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 14; X.696 11; X.690 8.4; X.697 25, 22
-main	FruitContents	Packed-Grade	best	der	04030A0101	{"containing":"best"}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 14; X.696 11; X.690 8.4; X.697 25, 22
-main	FruitContents	Packed-Grades	both	uper	0201800100	[{"containing":"best"},{"containing":"good"}]	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 20.6; X.696 17; X.690 8.10; X.697 28, 25, 22
-main	FruitContents	Packed-Grades	both	aper	0201800100	[{"containing":"best"},{"containing":"good"}]	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 20.6; X.696 17; X.690 8.10; X.697 28, 25, 22
-main	FruitContents	Packed-Grades	both	oer	010201010100	[{"containing":"best"},{"containing":"good"}]	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 20.6; X.696 17; X.690 8.10; X.697 28, 25, 22
-main	FruitContents	Packed-Grades	both	der	300A04030A010104030A0100	[{"containing":"best"},{"containing":"good"}]	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 20.6; X.696 17; X.690 8.10; X.697 28, 25, 22
-main	FruitContents	Stock-Card	stock-only	uper	00E800	{"stock":{"containing":{"ripe":true,"count":5}}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 27, 25, 20, 21
-main	FruitContents	Stock-Card	stock-only	aper	0001D0	{"stock":{"containing":{"ripe":true,"count":5}}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 27, 25, 20, 21
-main	FruitContents	Stock-Card	stock-only	oer	0002FF05	{"stock":{"containing":{"ripe":true,"count":5}}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 27, 25, 20, 21
-main	FruitContents	Stock-Card	stock-only	der	300A800830068001FF810105	{"stock":{"containing":{"ripe":true,"count":5}}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 27, 25, 20, 21
-main	FruitContents	Stock-Card	with-grower	uper	80E80201C41B8080	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 24; X.696 16, 21; X.690 8.9, 8.19; X.697 27, 25, 20, 21, 32
-main	FruitContents	Stock-Card	with-grower	aper	8001D00403883701	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 24; X.696 16, 21; X.690 8.9, 8.19; X.697 27, 25, 20, 21, 32
-main	FruitContents	Stock-Card	with-grower	oer	8002FF050403883701	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 24; X.696 16, 21; X.690 8.9, 8.19; X.697 27, 25, 20, 21, 32
-main	FruitContents	Stock-Card	with-grower	der	3011800830068001FF81010581050603883701	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 24; X.696 16, 21; X.690 8.9, 8.19; X.697 27, 25, 20, 21, 32
-main	FruitContents	Shipment	count-only	uper	00D000	{"count":{"containing":5}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 27, 25, 21
-main	FruitContents	Shipment	count-only	aper	0001A0	{"count":{"containing":5}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 27, 25, 21
-main	FruitContents	Shipment	count-only	oer	000105	{"count":{"containing":5}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 27, 25, 21
-main	FruitContents	Shipment	count-only	der	30058003020105	{"count":{"containing":5}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19; X.696 16; X.690 8.9; X.697 27, 25, 21
-main	FruitContents	Shipment	with-tag	uper	808002B97A7BE9E000	{"count":{"containing":0},"tag":{"containing":{"fruit":"Kiwi","count":7}}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 27, 25, 21, 38
-main	FruitContents	Shipment	with-tag	aper	80010006604B697769E0	{"count":{"containing":0},"tag":{"containing":{"fruit":"Kiwi","count":7}}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 27, 25, 21, 38
-main	FruitContents	Shipment	with-tag	oer	80010006044B69776907	{"count":{"containing":0},"tag":{"containing":{"fruit":"Kiwi","count":7}}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 27, 25, 21, 38
-main	FruitContents	Shipment	with-tag	der	30128003020100810B300980044B697769810107	{"count":{"containing":0},"tag":{"containing":{"fruit":"Kiwi","count":7}}}	X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 30.5; X.696 16, 27; X.690 8.9, 8.23; X.697 27, 25, 21, 38
+main	FruitContents	Packed-Count	five	uper	01A0	{"containing":5}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
+main	FruitContents	Packed-Count	five	aper	01A0	{"containing":5}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
+main	FruitContents	Packed-Count	five	oer	0105	{"containing":5}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
+main	FruitContents	Packed-Count	five	der	0403020105	{"containing":5}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
+main	FruitContents	Packed-Count	zero	uper	0100	{"containing":0}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3, 8.3.1; X.697 25.4, 21
+main	FruitContents	Packed-Count	zero	aper	0100	{"containing":0}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3, 8.3.1; X.697 25.4, 21
+main	FruitContents	Packed-Count	zero	oer	0100	{"containing":0}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3, 8.3.1; X.697 25.4, 21
+main	FruitContents	Packed-Count	zero	der	0403020100	{"containing":0}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3, 8.3.1; X.697 25.4, 21
+main	FruitContents	Packed-Count-Bits	five	uper	03A0	{"containing":5}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Count-Bits	five	aper	08A0	{"containing":5}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Count-Bits	five	oer	020005	{"containing":5}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Count-Bits	five	der	030400020105	{"containing":5}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Count-Bits	seven	uper	03E0	{"containing":7}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Count-Bits	seven	aper	08E0	{"containing":7}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Count-Bits	seven	oer	020007	{"containing":7}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Count-Bits	seven	der	030400020107	{"containing":7}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Full	six	uper	0100	{"containing":6}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
+main	FruitContents	Packed-Full	six	aper	0100	{"containing":6}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
+main	FruitContents	Packed-Full	six	oer	0106	{"containing":6}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
+main	FruitContents	Packed-Full	six	der	0403020106	{"containing":6}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
+main	FruitContents	Packed-Full-Bits	six	uper	0100	{"containing":6}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Full-Bits	six	aper	0800	{"containing":6}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Full-Bits	six	oer	020006	{"containing":6}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Full-Bits	six	der	030400020106	{"containing":6}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.697 24.4, 21
+main	FruitContents	Packed-Tag	fuji	uper	0571BAEAD2C0	{"containing":{"fruit":"Fuji","count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4, 30.5; X.696 16.3, 27.4; X.690 8.9.2, 8.23.5; X.697 25.4, 27.3.2, 38.1, 21
+main	FruitContents	Packed-Tag	fuji	aper	066046756A6960	{"containing":{"fruit":"Fuji","count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4, 30.5; X.696 16.3, 27.4; X.690 8.9.2, 8.23.5; X.697 25.4, 27.3.2, 38.1, 21
+main	FruitContents	Packed-Tag	fuji	oer	060446756A6903	{"containing":{"fruit":"Fuji","count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4, 30.5; X.696 16.3, 27.4; X.690 8.9.2, 8.23.5; X.697 25.4, 27.3.2, 38.1, 21
+main	FruitContents	Packed-Tag	fuji	der	040B3009800446756A69810103	{"containing":{"fruit":"Fuji","count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4, 30.5; X.696 16.3, 27.4; X.690 8.9.2, 8.23.5; X.697 25.4, 27.3.2, 38.1, 21
+main	FruitContents	Sealed-Tag	fuji	uper	0B3009800446756A69810103	"3009800446756A69810103"	X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7.2
+main	FruitContents	Sealed-Tag	fuji	aper	0B3009800446756A69810103	"3009800446756A69810103"	X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7.2
+main	FruitContents	Sealed-Tag	fuji	oer	0B3009800446756A69810103	"3009800446756A69810103"	X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7.2
+main	FruitContents	Sealed-Tag	fuji	der	040B3009800446756A69810103	"3009800446756A69810103"	X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7.2
+main	FruitContents	Sealed-Octets	true	uper	030101FF	"0101FF"	X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7.2
+main	FruitContents	Sealed-Octets	true	aper	030101FF	"0101FF"	X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7.2
+main	FruitContents	Sealed-Octets	true	oer	030101FF	"0101FF"	X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7.2
+main	FruitContents	Sealed-Octets	true	der	04030101FF	"0101FF"	X.697 7.2.1 e, 25.3; X.691 17.8; X.696 14.2; X.690 8.7.2
+main	FruitContents	Packed-Box	count-only	uper	0130	{"containing":{"count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2; X.696 16.2.3; X.690 8.9.2; X.697 25.4, 27.3.2, 21
+main	FruitContents	Packed-Box	count-only	aper	0130	{"containing":{"count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2; X.696 16.2.3; X.690 8.9.2; X.697 25.4, 27.3.2, 21
+main	FruitContents	Packed-Box	count-only	oer	020003	{"containing":{"count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2; X.696 16.2.3; X.690 8.9.2; X.697 25.4, 27.3.2, 21
+main	FruitContents	Packed-Box	count-only	der	04053003810103	{"containing":{"count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2; X.696 16.2.3; X.690 8.9.2; X.697 25.4, 27.3.2, 21
+main	FruitContents	Packed-Box	with-fruit	uper	04A8DA73B0	{"containing":{"fruit":"Fig","count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 30.5; X.696 16.2.3, 27.4; X.690 8.9.2, 8.23.5; X.697 25.4, 27.3.2, 38.1, 21
+main	FruitContents	Packed-Box	with-fruit	aper	05A046696760	{"containing":{"fruit":"Fig","count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 30.5; X.696 16.2.3, 27.4; X.690 8.9.2, 8.23.5; X.697 25.4, 27.3.2, 38.1, 21
+main	FruitContents	Packed-Box	with-fruit	oer	06800346696703	{"containing":{"fruit":"Fig","count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 30.5; X.696 16.2.3, 27.4; X.690 8.9.2, 8.23.5; X.697 25.4, 27.3.2, 38.1, 21
+main	FruitContents	Packed-Box	with-fruit	der	040A30088003466967810103	{"containing":{"fruit":"Fig","count":3}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 30.5; X.696 16.2.3, 27.4; X.690 8.9.2, 8.23.5; X.697 25.4, 27.3.2, 38.1, 21
+main	FruitContents	Packed-Box-Bits	ripe	uper	04D0	{"containing":{"ripe":true,"count":5}}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2; X.697 24.4, 27.3.2, 20, 21
+main	FruitContents	Packed-Box-Bits	ripe	aper	08D0	{"containing":{"ripe":true,"count":5}}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2; X.697 24.4, 27.3.2, 20, 21
+main	FruitContents	Packed-Box-Bits	ripe	oer	0300FF05	{"containing":{"ripe":true,"count":5}}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2; X.697 24.4, 27.3.2, 20, 21
+main	FruitContents	Packed-Box-Bits	ripe	der	03090030068001FF810105	{"containing":{"ripe":true,"count":5}}	X.691 11.1.3.2, 11.1.4, 16.11, 11.9; X.696 8.5, 13.3, 10.3 a; X.690 8.6.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2; X.697 24.4, 27.3.2, 20, 21
+main	FruitContents	Packed-Choice	count	uper	0150	{"containing":{"count":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 23.6; X.696 20.1; X.690 8.13; X.697 25.4, 31.3.2, 21
+main	FruitContents	Packed-Choice	count	aper	0150	{"containing":{"count":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 23.6; X.696 20.1; X.690 8.13; X.697 25.4, 31.3.2, 21
+main	FruitContents	Packed-Choice	count	oer	028005	{"containing":{"count":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 23.6; X.696 20.1; X.690 8.13; X.697 25.4, 31.3.2, 21
+main	FruitContents	Packed-Choice	count	der	0403800105	{"containing":{"count":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 23.6; X.696 20.1; X.690 8.13; X.697 25.4, 31.3.2, 21
+main	FruitContents	Packed-Choice	ripe	uper	01C0	{"containing":{"ripe":true}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 23.6; X.696 20.1; X.690 8.13; X.697 25.4, 31.3.2, 20
+main	FruitContents	Packed-Choice	ripe	aper	01C0	{"containing":{"ripe":true}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 23.6; X.696 20.1; X.690 8.13; X.697 25.4, 31.3.2, 20
+main	FruitContents	Packed-Choice	ripe	oer	0281FF	{"containing":{"ripe":true}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 23.6; X.696 20.1; X.690 8.13; X.697 25.4, 31.3.2, 20
+main	FruitContents	Packed-Choice	ripe	der	04038101FF	{"containing":{"ripe":true}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 23.6; X.696 20.1; X.690 8.13; X.697 25.4, 31.3.2, 20
+main	FruitContents	Packed-Note	accents	uper	070641C3A761C3AD	{"containing":"Açaí"}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 30.6; X.696 27.4; X.690 8.23.10; X.697 25.4, 38.1
+main	FruitContents	Packed-Note	accents	aper	070641C3A761C3AD	{"containing":"Açaí"}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 30.6; X.696 27.4; X.690 8.23.10; X.697 25.4, 38.1
+main	FruitContents	Packed-Note	accents	oer	070641C3A761C3AD	{"containing":"Açaí"}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 30.6; X.696 27.4; X.690 8.23.10; X.697 25.4, 38.1
+main	FruitContents	Packed-Note	accents	der	04080C0641C3A761C3AD	{"containing":"Açaí"}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 30.6; X.696 27.4; X.690 8.23.10; X.697 25.4, 38.1
+main	FruitContents	Packed-Grade	best	uper	0180	{"containing":"best"}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 14.2; X.696 11.3; X.690 8.4; X.697 25.4, 22.2
+main	FruitContents	Packed-Grade	best	aper	0180	{"containing":"best"}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 14.2; X.696 11.3; X.690 8.4; X.697 25.4, 22.2
+main	FruitContents	Packed-Grade	best	oer	0101	{"containing":"best"}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 14.2; X.696 11.3; X.690 8.4; X.697 25.4, 22.2
+main	FruitContents	Packed-Grade	best	der	04030A0101	{"containing":"best"}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 14.2; X.696 11.3; X.690 8.4; X.697 25.4, 22.2
+main	FruitContents	Packed-Grades	both	uper	0201800100	[{"containing":"best"},{"containing":"good"}]	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 20.6; X.696 17.1, 17.2; X.690 8.10.2; X.697 28, 25.4, 22.2
+main	FruitContents	Packed-Grades	both	aper	0201800100	[{"containing":"best"},{"containing":"good"}]	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 20.6; X.696 17.1, 17.2; X.690 8.10.2; X.697 28, 25.4, 22.2
+main	FruitContents	Packed-Grades	both	oer	010201010100	[{"containing":"best"},{"containing":"good"}]	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 20.6; X.696 17.1, 17.2; X.690 8.10.2; X.697 28, 25.4, 22.2
+main	FruitContents	Packed-Grades	both	der	300A04030A010104030A0100	[{"containing":"best"},{"containing":"good"}]	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2; X.690 8.7.2; X.691 20.6; X.696 17.1, 17.2; X.690 8.10.2; X.697 28, 25.4, 22.2
+main	FruitContents	Stock-Card	stock-only	uper	00E800	{"stock":{"containing":{"ripe":true,"count":5}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 19.4; X.696 16.2.3, 16.3; X.690 8.9.2; X.697 27.3.2, 25.4, 20, 21
+main	FruitContents	Stock-Card	stock-only	aper	0001D0	{"stock":{"containing":{"ripe":true,"count":5}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 19.4; X.696 16.2.3, 16.3; X.690 8.9.2; X.697 27.3.2, 25.4, 20, 21
+main	FruitContents	Stock-Card	stock-only	oer	0002FF05	{"stock":{"containing":{"ripe":true,"count":5}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 19.4; X.696 16.2.3, 16.3; X.690 8.9.2; X.697 27.3.2, 25.4, 20, 21
+main	FruitContents	Stock-Card	stock-only	der	300A800830068001FF810105	{"stock":{"containing":{"ripe":true,"count":5}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 19.4; X.696 16.2.3, 16.3; X.690 8.9.2; X.697 27.3.2, 25.4, 20, 21
+main	FruitContents	Stock-Card	with-grower	uper	80E80201C41B8080	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 19.4, 24; X.696 16.2.3, 16.3, 21; X.690 8.9.2, 8.19; X.697 27.3.2, 25.4, 20, 21, 32
+main	FruitContents	Stock-Card	with-grower	aper	8001D00403883701	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 19.4, 24; X.696 16.2.3, 16.3, 21; X.690 8.9.2, 8.19; X.697 27.3.2, 25.4, 20, 21, 32
+main	FruitContents	Stock-Card	with-grower	oer	8002FF050403883701	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 19.4, 24; X.696 16.2.3, 16.3, 21; X.690 8.9.2, 8.19; X.697 27.3.2, 25.4, 20, 21, 32
+main	FruitContents	Stock-Card	with-grower	der	3011800830068001FF81010581050603883701	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2, 19.4, 24; X.696 16.2.3, 16.3, 21; X.690 8.9.2, 8.19; X.697 27.3.2, 25.4, 20, 21, 32
+main	FruitContents	Shipment	count-only	uper	00D000	{"count":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2; X.696 16.2.3; X.690 8.9.2; X.697 27.3.2, 25.4, 21
+main	FruitContents	Shipment	count-only	aper	0001A0	{"count":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2; X.696 16.2.3; X.690 8.9.2; X.697 27.3.2, 25.4, 21
+main	FruitContents	Shipment	count-only	oer	000105	{"count":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2; X.696 16.2.3; X.690 8.9.2; X.697 27.3.2, 25.4, 21
+main	FruitContents	Shipment	count-only	der	30058003020105	{"count":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.2; X.696 16.2.3; X.690 8.9.2; X.697 27.3.2, 25.4, 21
+main	FruitContents	Shipment	with-tag	uper	808002B97A7BE9E000	{"count":{"containing":0},"tag":{"containing":{"fruit":"Kiwi","count":7}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3, 8.3.1; X.691 19.2, 19.4, 30.5; X.696 16.2.3, 16.3, 27.4; X.690 8.9.2, 8.23.5; X.697 27.3.2, 25.4, 21, 38.1
+main	FruitContents	Shipment	with-tag	aper	80010006604B697769E0	{"count":{"containing":0},"tag":{"containing":{"fruit":"Kiwi","count":7}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3, 8.3.1; X.691 19.2, 19.4, 30.5; X.696 16.2.3, 16.3, 27.4; X.690 8.9.2, 8.23.5; X.697 27.3.2, 25.4, 21, 38.1
+main	FruitContents	Shipment	with-tag	oer	80010006044B69776907	{"count":{"containing":0},"tag":{"containing":{"fruit":"Kiwi","count":7}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3, 8.3.1; X.691 19.2, 19.4, 30.5; X.696 16.2.3, 16.3, 27.4; X.690 8.9.2, 8.23.5; X.697 27.3.2, 25.4, 21, 38.1
+main	FruitContents	Shipment	with-tag	der	30128003020100810B300980044B697769810107	{"count":{"containing":0},"tag":{"containing":{"fruit":"Kiwi","count":7}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3, 8.3.1; X.691 19.2, 19.4, 30.5; X.696 16.2.3, 16.3, 27.4; X.690 8.9.2, 8.23.5; X.697 27.3.2, 25.4, 21, 38.1
 main	FruitContents	Pallet-Count	sample-minimal	uper	00	0	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitContents	Pallet-Count	sample-minimal	aper	00	0	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitContents	Pallet-Count	sample-minimal	oer	00	0	confirmed by independent implementations; X.696 10; X.697 21
-main	FruitContents	Pallet-Count	sample-minimal	der	020100	0	confirmed by independent implementations; X.690 8.3; X.697 21
+main	FruitContents	Pallet-Count	sample-minimal	der	020100	0	confirmed by independent implementations; X.690 8.3.3, 8.3.1; X.697 21
 main	FruitContents	Pallet-Count	sample-full	uper	E0	7	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitContents	Pallet-Count	sample-full	aper	E0	7	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitContents	Pallet-Count	sample-full	oer	07	7	confirmed by independent implementations; X.696 10; X.697 21
-main	FruitContents	Pallet-Count	sample-full	der	020107	7	confirmed by independent implementations; X.690 8.3; X.697 21
+main	FruitContents	Pallet-Count	sample-full	der	020107	7	confirmed by independent implementations; X.690 8.3.3; X.697 21
 main	FruitContents	Full-Pallet	sample-minimal	uper	00	6	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitContents	Full-Pallet	sample-minimal	aper	00	6	confirmed by independent implementations; X.691 13; X.697 21
 main	FruitContents	Full-Pallet	sample-minimal	oer	06	6	confirmed by independent implementations; X.696 10; X.697 21
-main	FruitContents	Full-Pallet	sample-minimal	der	020106	6	confirmed by independent implementations; X.690 8.3; X.697 21
-main	FruitContents	Pallet-Tag	sample-minimal	uper	0C00	{"fruit":"0","count":0}	confirmed by independent implementations; X.691 19, 30, 13; X.697 27, 38, 21
-main	FruitContents	Pallet-Tag	sample-minimal	aper	003000	{"fruit":"0","count":0}	confirmed by independent implementations; X.691 19, 30, 13; X.697 27, 38, 21
-main	FruitContents	Pallet-Tag	sample-minimal	oer	013000	{"fruit":"0","count":0}	confirmed by independent implementations; X.696 16, 27, 10; X.697 27, 38, 21
-main	FruitContents	Pallet-Tag	sample-minimal	der	3006800130810100	{"fruit":"0","count":0}	confirmed by independent implementations; X.690 8.9, 8.23, 8.3; X.697 27, 38, 21
-main	FruitContents	Pallet-Tag	sample-full	uper	EC18B266D1AB66FC	{"fruit":"01234567","count":7}	confirmed by independent implementations; X.691 19, 30, 13; X.697 27, 38, 21
-main	FruitContents	Pallet-Tag	sample-full	aper	E03031323334353637E0	{"fruit":"01234567","count":7}	confirmed by independent implementations; X.691 19, 30, 13; X.697 27, 38, 21
-main	FruitContents	Pallet-Tag	sample-full	oer	08303132333435363707	{"fruit":"01234567","count":7}	confirmed by independent implementations; X.696 16, 27, 10; X.697 27, 38, 21
-main	FruitContents	Pallet-Tag	sample-full	der	300D80083031323334353637810107	{"fruit":"01234567","count":7}	confirmed by independent implementations; X.690 8.9, 8.23, 8.3; X.697 27, 38, 21
+main	FruitContents	Full-Pallet	sample-minimal	der	020106	6	confirmed by independent implementations; X.690 8.3.3; X.697 21
+main	FruitContents	Pallet-Tag	sample-minimal	uper	0C00	{"fruit":"0","count":0}	confirmed by independent implementations; X.691 19.4, 30.5, 13; X.697 27.3.2, 38.1, 21
+main	FruitContents	Pallet-Tag	sample-minimal	aper	003000	{"fruit":"0","count":0}	confirmed by independent implementations; X.691 19.4, 30.5, 13; X.697 27.3.2, 38.1, 21
+main	FruitContents	Pallet-Tag	sample-minimal	oer	013000	{"fruit":"0","count":0}	confirmed by independent implementations; X.696 16.3, 27.4, 10; X.697 27.3.2, 38.1, 21
+main	FruitContents	Pallet-Tag	sample-minimal	der	3006800130810100	{"fruit":"0","count":0}	confirmed by independent implementations; X.690 8.9.2, 8.23.5, 8.3.3, 8.3.1; X.697 27.3.2, 38.1, 21
+main	FruitContents	Pallet-Tag	sample-full	uper	EC18B266D1AB66FC	{"fruit":"01234567","count":7}	confirmed by independent implementations; X.691 19.4, 30.5, 13; X.697 27.3.2, 38.1, 21
+main	FruitContents	Pallet-Tag	sample-full	aper	E03031323334353637E0	{"fruit":"01234567","count":7}	confirmed by independent implementations; X.691 19.4, 30.5, 13; X.697 27.3.2, 38.1, 21
+main	FruitContents	Pallet-Tag	sample-full	oer	08303132333435363707	{"fruit":"01234567","count":7}	confirmed by independent implementations; X.696 16.3, 27.4, 10; X.697 27.3.2, 38.1, 21
+main	FruitContents	Pallet-Tag	sample-full	der	300D80083031323334353637810107	{"fruit":"01234567","count":7}	confirmed by independent implementations; X.690 8.9.2, 8.23.5, 8.3.3; X.697 27.3.2, 38.1, 21
 main	FruitContents	Packed-Grades	sample-minimal	uper	00	[]	confirmed by independent implementations; X.691 20; X.697 28
 main	FruitContents	Packed-Grades	sample-minimal	aper	00	[]	confirmed by independent implementations; X.691 20; X.697 28
-main	FruitContents	Packed-Grades	sample-minimal	oer	0100	[]	confirmed by independent implementations; X.696 17; X.697 28
-main	FruitContents	Packed-Grades	sample-minimal	der	3000	[]	confirmed by independent implementations; X.690 8.10; X.697 28
+main	FruitContents	Packed-Grades	sample-minimal	oer	0100	[]	confirmed by independent implementations; X.696 17.1, 17.2; X.697 28
+main	FruitContents	Packed-Grades	sample-minimal	der	3000	[]	confirmed by independent implementations; X.690 8.10.2; X.697 28

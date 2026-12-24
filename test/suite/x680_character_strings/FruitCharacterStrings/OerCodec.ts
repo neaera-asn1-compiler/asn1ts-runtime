@@ -333,6 +333,28 @@ export function encodeLabelSet(bits: BitBuffer, value: $.LabelSet): void {
     }
 }
 
+export function decodeNoteCard(bits: BitBuffer): $.NoteCard {
+    const preamble = bits.consumeLong(8);
+    let note: string = "Peaches";
+    if ((preamble & 0x80) !== 0) {
+        note = OerRuntime.consumeUtf8(bits);
+    }
+    const copies = OerRuntime.consumeInteger(bits, false, 1);
+    return { note: note, copies: copies };
+}
+
+export function encodeNoteCard(bits: BitBuffer, value: $.NoteCard): void {
+    const note = value.note ?? "Peaches";
+    const copies = value.copies;
+    const notePresent = !same(note, "Peaches");
+    bits.append((notePresent ? 1 : 0), 1);
+    bits.append(0, 7);
+    if (notePresent) {
+        OerRuntime.appendUtf8(bits, note);
+    }
+    OerRuntime.appendInteger(bits, copies, false, 1, "NoteCard.IntegerCopies");
+}
+
 export const EveryString: OerType<$.EveryString> = {
     decodeOer: (bits) => decodeEveryString(bits),
     encodeOer: (bits, value) => encodeEveryString(bits, value),
@@ -461,4 +483,9 @@ export const FruitWord: OerType<$.FruitWord> = {
 export const LabelSet: OerType<$.LabelSet> = {
     decodeOer: (bits) => decodeLabelSet(bits),
     encodeOer: (bits, value) => encodeLabelSet(bits, value),
+};
+
+export const NoteCard: OerType<$.NoteCard> = {
+    decodeOer: (bits) => decodeNoteCard(bits),
+    encodeOer: (bits, value) => encodeNoteCard(bits, value),
 };

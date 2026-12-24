@@ -28,6 +28,7 @@ const CONSTRAINT_IA5: Asn1Constraint = Constraints.ia5String();
 const CONSTRAINT_ISO646: Asn1Constraint = Constraints.visibleString();
 const CONSTRAINT_NUMERIC: Asn1Constraint = Constraints.numericString();
 const CONSTRAINT_PRINTABLE: Asn1Constraint = Constraints.printableString();
+const CONSTRAINT_COPIES: Asn1Constraint = Constraints.range(1, 8);
 
 export function asn1EveryString(value: $.EveryString): unknown {
     return Constraints.structure(false, () => [
@@ -376,4 +377,18 @@ export function checkLabelSet(value: $.LabelSet, path: string, strict: boolean, 
 }
 
 export const LabelSet: Checked<$.LabelSet> = { name: "LabelSet", check: checkLabelSet };
+
+export function asn1NoteCard(value: $.NoteCard): unknown {
+    return Constraints.structure(false, () => [
+        Constraints.member("note", value.note === undefined || same(value.note, "Peaches") ? undefined : value.note,
+                true),
+        Constraints.member("copies", value.copies),
+    ]);
+}
+
+export function checkNoteCard(value: $.NoteCard, path: string, strict: boolean, violations: string[]): void {
+    CONSTRAINT_COPIES.check(value.copies, `${path}.copies`, strict, violations);
+}
+
+export const NoteCard: Checked<$.NoteCard> = { name: "NoteCard", check: checkNoteCard };
 

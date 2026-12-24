@@ -64,6 +64,14 @@ export function encodeTailCodes(bits: BitBuffer, value: $.TailCodes, tag: number
     BerRuntime.appendText(bits, tag, value);
 }
 
+export function decodeLeafCodes(bits: BitBuffer, tag: number): $.LeafCodes {
+    return BerRuntime.consumeText(bits, tag, "LeafCodes");
+}
+
+export function encodeLeafCodes(bits: BitBuffer, value: $.LeafCodes, tag: number): void {
+    BerRuntime.appendText(bits, tag, value);
+}
+
 export const StallPhone: BerType<$.StallPhone> = {
     decodeBer: (bits) => decodeStallPhone(bits, 18),
     encodeBer: (bits, value) => encodeStallPhone(bits, value, 18),
@@ -87,4 +95,9 @@ export const BracketMarks: BerType<$.BracketMarks> = {
 export const TailCodes: BerType<$.TailCodes> = {
     decodeBer: (bits) => decodeTailCodes(bits, 22),
     encodeBer: (bits, value) => encodeTailCodes(bits, value, 22),
+};
+
+export const LeafCodes: BerType<$.LeafCodes> = {
+    decodeBer: (bits) => decodeLeafCodes(bits, 22),
+    encodeBer: (bits, value) => encodeLeafCodes(bits, value, 22),
 };

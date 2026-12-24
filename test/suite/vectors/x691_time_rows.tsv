@@ -107,10 +107,10 @@ main	FruitTimeRows	Offset-Fine-Second	half	uper	63C7805040	"12:30:15.5+01"	X.691
 main	FruitTimeRows	Offset-Fine-Second	half	aper	63C780000504	"12:30:15.5+01"	X.691 32.1.2, 32.3.18; X.696 29.1.3, 29.3.8; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Offset-Fine-Second	half	oer	0C1E0F0105003C	"12:30:15.5+01"	X.691 32.1.2, 32.3.18; X.696 29.1.3, 29.3.8; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Offset-Fine-Second	half	der	0E0D31323A33303A31352E352B3031	"12:30:15.5+01"	X.691 32.1.2, 32.3.18; X.696 29.1.3, 29.3.8; X.690 8.26.1; X.697 40
-main	FruitTimeRows	Finest-Second	past-the-root	uper	63C7C0813880	"12:30:15.1250"	X.691 32.1.2, 32.3.16, 13.2.6; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
-main	FruitTimeRows	Finest-Second	past-the-root	aper	63C7C00204E2	"12:30:15.1250"	X.691 32.1.2, 32.3.16, 13.2.6; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
-main	FruitTimeRows	Finest-Second	past-the-root	oer	0C1E0F0204E2	"12:30:15.1250"	X.691 32.1.2, 32.3.16, 13.2.6; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
-main	FruitTimeRows	Finest-Second	past-the-root	der	0E0D31323A33303A31352E31323530	"12:30:15.1250"	X.691 32.1.2, 32.3.16, 13.2.6; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Finest-Second	past-the-root	uper	63C7C0813880	"12:30:15.1250"	X.691 32.1.2, 32.3.16; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Finest-Second	past-the-root	aper	63C7C00204E2	"12:30:15.1250"	X.691 32.1.2, 32.3.16; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Finest-Second	past-the-root	oer	0C1E0F0204E2	"12:30:15.1250"	X.691 32.1.2, 32.3.16; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Finest-Second	past-the-root	der	0E0D31323A33303A31352E31323530	"12:30:15.1250"	X.691 32.1.2, 32.3.16; X.696 29.1.3, 29.3.7; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Shipping-Minute	utc	uper	41586F78	"2026-07-04T15:30Z"	X.691 32.1.2, 32.4; X.696 29.1.5, 29.2.3, 29.3.3; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Shipping-Minute	utc	aper	400561BDE0	"2026-07-04T15:30Z"	X.691 32.1.2, 32.4; X.696 29.1.5, 29.2.3, 29.3.3; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Shipping-Minute	utc	oer	0207EA07040F1E	"2026-07-04T15:30Z"	X.691 32.1.2, 32.4; X.696 29.1.5, 29.2.3, 29.3.3; X.690 8.26.1; X.697 40
@@ -131,10 +131,10 @@ main	FruitTimeRows	Soaking-Time	fraction	uper	09080050	"PT2.5H"	X.691 32.1.2, 32
 main	FruitTimeRows	Soaking-Time	fraction	aper	0908000005	"PT2.5H"	X.691 32.1.2, 32.6.1, 32.6.4, 32.6.5; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Soaking-Time	fraction	oer	09010201010105	"PT2.5H"	X.691 32.1.2, 32.6.1, 32.6.4, 32.6.5; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Soaking-Time	fraction	der	0E065054322E3548	"PT2.5H"	X.691 32.1.2, 32.6.1, 32.6.4, 32.6.5; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
-main	FruitTimeRows	Soaking-Time	past-the-root	uper	10809400	"P40D"	X.691 32.1.2, 32.6.1, 13.2.6; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
-main	FruitTimeRows	Soaking-Time	past-the-root	aper	10800128	"P40D"	X.691 32.1.2, 32.6.1, 13.2.6; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
-main	FruitTimeRows	Soaking-Time	past-the-root	oer	100128	"P40D"	X.691 32.1.2, 32.6.1, 13.2.6; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
-main	FruitTimeRows	Soaking-Time	past-the-root	der	0E0450343044	"P40D"	X.691 32.1.2, 32.6.1, 13.2.6; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	past-the-root	uper	10809400	"P40D"	X.691 32.1.2, 32.6.1; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	past-the-root	aper	10800128	"P40D"	X.691 32.1.2, 32.6.1; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	past-the-root	oer	100128	"P40D"	X.691 32.1.2, 32.6.1; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
+main	FruitTimeRows	Soaking-Time	past-the-root	der	0E0450343044	"P40D"	X.691 32.1.2, 32.6.1; X.696 29.1.4, 29.4; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Soaking-Time	zero-least-significant	uper	180400	"P1DT0H"	X.691 32.1.2, 32.6.1, 32.6.3; X.696 29.1.4, 29.4.4; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Soaking-Time	zero-least-significant	aper	180400	"P1DT0H"	X.691 32.1.2, 32.6.1, 32.6.3; X.696 29.1.4, 29.4.4; X.690 8.26.1; X.697 40
 main	FruitTimeRows	Soaking-Time	zero-least-significant	oer	1801010100	"P1DT0H"	X.691 32.1.2, 32.6.1, 32.6.3; X.696 29.1.4, 29.4.4; X.690 8.26.1; X.697 40

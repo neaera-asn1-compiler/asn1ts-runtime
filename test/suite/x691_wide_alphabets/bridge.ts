@@ -171,6 +171,12 @@ TYPES.set("FruitWideAlphabets.Seed-Sign", { name: "FruitWideAlphabets.Seed-Sign"
 TYPES.set("FruitWideAlphabets.Fruit-Stand", { name: "FruitWideAlphabets.Fruit-Stand", uper: m0_UperCodec.FruitStand,
         oer: m0_OerCodec.FruitStand, ber: m0_BerCodec.FruitStand, aper: m0_AperCodec.FruitStand,
         jer: m0_JerCodec.FruitStand, checked: m0_Checks.FruitStand });
+TYPES.set("FruitWideAlphabets.Shelf-Sign", { name: "FruitWideAlphabets.Shelf-Sign", uper: m0_UperCodec.ShelfSign,
+        oer: m0_OerCodec.ShelfSign, ber: m0_BerCodec.ShelfSign, aper: m0_AperCodec.ShelfSign,
+        jer: m0_JerCodec.ShelfSign, checked: m0_Checks.ShelfSign });
+TYPES.set("FruitWideAlphabets.Crate-Mark", { name: "FruitWideAlphabets.Crate-Mark", uper: m0_UperCodec.CrateMark,
+        oer: m0_OerCodec.CrateMark, ber: m0_BerCodec.CrateMark, aper: m0_AperCodec.CrateMark,
+        jer: m0_JerCodec.CrateMark, checked: m0_Checks.CrateMark });
 
 /** The names of the types, a JSON array of Module.Type */
 export function types(): string {

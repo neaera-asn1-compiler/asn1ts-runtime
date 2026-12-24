@@ -125,6 +125,14 @@ export function encodeWrappedCrate(value: $.WrappedCrate): JsonValue {
     return JerRuntime.number(value);
 }
 
+export function decodeShelfNumber(json: JsonValue): $.ShelfNumber {
+    return JerRuntime.long(json, "ShelfNumber");
+}
+
+export function encodeShelfNumber(value: $.ShelfNumber): JsonValue {
+    return JerRuntime.number(value);
+}
+
 export const CrateId: JerType<$.CrateId> = { decodeJer: decodeCrateId, encodeJer: encodeCrateId };
 
 export const LotId: JerType<$.LotId> = { decodeJer: decodeLotId, encodeJer: encodeLotId };
@@ -136,3 +144,5 @@ export const BigTags: JerType<$.BigTags> = { decodeJer: decodeBigTags, encodeJer
 export const DoubleTagged: JerType<$.DoubleTagged> = { decodeJer: decodeDoubleTagged, encodeJer: encodeDoubleTagged };
 
 export const WrappedCrate: JerType<$.WrappedCrate> = { decodeJer: decodeWrappedCrate, encodeJer: encodeWrappedCrate };
+
+export const ShelfNumber: JerType<$.ShelfNumber> = { decodeJer: decodeShelfNumber, encodeJer: encodeShelfNumber };

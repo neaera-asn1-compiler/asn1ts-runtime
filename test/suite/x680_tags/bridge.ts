@@ -195,6 +195,9 @@ TYPES.set("FruitTagsExplicit.Double-Tagged", { name: "FruitTagsExplicit.Double-T
 TYPES.set("FruitTagsExplicit.Wrapped-Crate", { name: "FruitTagsExplicit.Wrapped-Crate", uper: m2_UperCodec.WrappedCrate,
         oer: m2_OerCodec.WrappedCrate, ber: m2_BerCodec.WrappedCrate, aper: m2_AperCodec.WrappedCrate,
         jer: m2_JerCodec.WrappedCrate, checked: m2_Checks.WrappedCrate });
+TYPES.set("FruitTagsExplicit.Shelf-Number", { name: "FruitTagsExplicit.Shelf-Number", uper: m2_UperCodec.ShelfNumber,
+        oer: m2_OerCodec.ShelfNumber, ber: m2_BerCodec.ShelfNumber, aper: m2_AperCodec.ShelfNumber,
+        jer: m2_JerCodec.ShelfNumber, checked: m2_Checks.ShelfNumber });
 TYPES.set("FruitTagsImplicit.Bin-Id",
         { name: "FruitTagsImplicit.Bin-Id", uper: m4_UperCodec.BinId, oer: m4_OerCodec.BinId, ber: m4_BerCodec.BinId,
         aper: m4_AperCodec.BinId, jer: m4_JerCodec.BinId, checked: m4_Checks.BinId });

@@ -26,3 +26,5 @@ export * from "./CrateSign.ts";
 export * from "./CrateSignPlus.ts";
 export * from "./SeedSign.ts";
 export * from "./FruitStand.ts";
+export * from "./ShelfSign.ts";
+export * from "./CrateMark.ts";

@@ -26,6 +26,7 @@ import type * as $ from "./index.ts";
 
 const BOUNDS = new Bounds(null, null, false);
 const BIG_BOUNDS = new BigBounds(null, null, false);
+const BOUNDS_2 = new Bounds(0, 15, false);
 
 export function decodeCrateId(bits: BitBuffer): $.CrateId {
     return AperRuntime.consumeBigInteger(bits, BIG_BOUNDS);
@@ -110,6 +111,14 @@ export function encodeWrappedCrate(bits: BitBuffer, value: $.WrappedCrate): void
     AperRuntime.appendBigInteger(bits, value, BIG_BOUNDS, "WrappedCrate");
 }
 
+export function decodeShelfNumber(bits: BitBuffer): $.ShelfNumber {
+    return AperRuntime.consumeInteger(bits, BOUNDS_2);
+}
+
+export function encodeShelfNumber(bits: BitBuffer, value: $.ShelfNumber): void {
+    AperRuntime.appendInteger(bits, value, BOUNDS_2, "ShelfNumber");
+}
+
 export const CrateId: AperType<$.CrateId> = {
     decodeAper: (bits) => decodeCrateId(bits),
     encodeAper: (bits, value) => encodeCrateId(bits, value),
@@ -138,4 +147,9 @@ export const DoubleTagged: AperType<$.DoubleTagged> = {
 export const WrappedCrate: AperType<$.WrappedCrate> = {
     decodeAper: (bits) => decodeWrappedCrate(bits),
     encodeAper: (bits, value) => encodeWrappedCrate(bits, value),
+};
+
+export const ShelfNumber: AperType<$.ShelfNumber> = {
+    decodeAper: (bits) => decodeShelfNumber(bits),
+    encodeAper: (bits, value) => encodeShelfNumber(bits, value),
 };

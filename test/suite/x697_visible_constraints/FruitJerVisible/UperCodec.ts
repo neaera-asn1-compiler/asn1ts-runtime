@@ -76,6 +76,14 @@ export function encodeEightPicked(bits: BitBuffer, value: $.EightPicked): void {
     UperRuntime.appendBitString(bits, value, BOUNDS, false);
 }
 
+export function decodeEightCommon(bits: BitBuffer): $.EightCommon {
+    return UperRuntime.consumeBits(bits, (bits.consumeLong(0) + 8));
+}
+
+export function encodeEightCommon(bits: BitBuffer, value: $.EightCommon): void {
+    UperRuntime.appendBitString(bits, value, BOUNDS, false);
+}
+
 export function decodeEitherBase(bits: BitBuffer): $.EitherBase {
     return UperRuntime.consumeReal(bits);
 }
@@ -120,6 +128,11 @@ export const EightOrSixteen: UperType<$.EightOrSixteen> = {
 export const EightPicked: UperType<$.EightPicked> = {
     decodeUper: (bits) => decodeEightPicked(bits),
     encodeUper: (bits, value) => encodeEightPicked(bits, value),
+};
+
+export const EightCommon: UperType<$.EightCommon> = {
+    decodeUper: (bits) => decodeEightCommon(bits),
+    encodeUper: (bits, value) => encodeEightCommon(bits, value),
 };
 
 export const EitherBase: UperType<$.EitherBase> = {

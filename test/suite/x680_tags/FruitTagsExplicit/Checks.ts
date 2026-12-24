@@ -21,7 +21,7 @@
  *============================================================================*/
 
 import { Constraints } from "@neaeraconsulting/asn1ts-runtime";
-import type { Checked } from "@neaeraconsulting/asn1ts-runtime";
+import type { Asn1Constraint, Checked } from "@neaeraconsulting/asn1ts-runtime";
 import type * as $ from "./index.ts";
 
 export function asn1CrateId(value: $.CrateId): unknown {
@@ -91,4 +91,16 @@ export function checkWrappedCrate(value: $.WrappedCrate, path: string, strict: b
 }
 
 export const WrappedCrate: Checked<$.WrappedCrate> = { name: "WrappedCrate", check: checkWrappedCrate };
+
+export const ShelfNumber_CONSTRAINT: Asn1Constraint = Constraints.range(0, 15);
+
+export function asn1ShelfNumber(value: $.ShelfNumber): unknown {
+    return value;
+}
+
+export function checkShelfNumber(value: $.ShelfNumber, path: string, strict: boolean, violations: string[]): void {
+    ShelfNumber_CONSTRAINT.check(asn1ShelfNumber(value), path, strict, violations);
+}
+
+export const ShelfNumber: Checked<$.ShelfNumber> = { name: "ShelfNumber", check: checkShelfNumber };
 

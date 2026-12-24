@@ -20,11 +20,12 @@
  * the License.
  *============================================================================*/
 
-import { BigBounds, BitBuffer, UperRuntime } from "@neaeraconsulting/asn1ts-runtime";
+import { BigBounds, BitBuffer, Bounds, UperRuntime } from "@neaeraconsulting/asn1ts-runtime";
 import type { UperType } from "@neaeraconsulting/asn1ts-runtime";
 import type * as $ from "./index.ts";
 
 const BIG_BOUNDS = new BigBounds(null, null, false);
+const BOUNDS = new Bounds(0, 15, false);
 
 export function decodeCrateId(bits: BitBuffer): $.CrateId {
     return UperRuntime.consumeBigInteger(bits, BIG_BOUNDS);
@@ -109,6 +110,14 @@ export function encodeWrappedCrate(bits: BitBuffer, value: $.WrappedCrate): void
     UperRuntime.appendBigInteger(bits, value, BIG_BOUNDS, "WrappedCrate");
 }
 
+export function decodeShelfNumber(bits: BitBuffer): $.ShelfNumber {
+    return bits.consumeLong(4);
+}
+
+export function encodeShelfNumber(bits: BitBuffer, value: $.ShelfNumber): void {
+    UperRuntime.appendInteger(bits, value, BOUNDS, "ShelfNumber");
+}
+
 export const CrateId: UperType<$.CrateId> = {
     decodeUper: (bits) => decodeCrateId(bits),
     encodeUper: (bits, value) => encodeCrateId(bits, value),
@@ -137,4 +146,9 @@ export const DoubleTagged: UperType<$.DoubleTagged> = {
 export const WrappedCrate: UperType<$.WrappedCrate> = {
     decodeUper: (bits) => decodeWrappedCrate(bits),
     encodeUper: (bits, value) => encodeWrappedCrate(bits, value),
+};
+
+export const ShelfNumber: UperType<$.ShelfNumber> = {
+    decodeUper: (bits) => decodeShelfNumber(bits),
+    encodeUper: (bits, value) => encodeShelfNumber(bits, value),
 };

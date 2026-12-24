@@ -26,5 +26,6 @@ export * from "./EightSeedsClosed.ts";
 export * from "./EightSeedsAgain.ts";
 export * from "./EightOrSixteen.ts";
 export * from "./EightPicked.ts";
+export * from "./EightCommon.ts";
 export * from "./EitherBase.ts";
 export * from "./DecimalWeight.ts";

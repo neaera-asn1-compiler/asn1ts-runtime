@@ -81,6 +81,22 @@ export function encodeFruitStand(bits: BitBuffer, value: $.FruitStand, tag: numb
     BerRuntime.appendConstructed(bits, tag, content);
 }
 
+export function decodeShelfSign(bits: BitBuffer, tag: number): $.ShelfSign {
+    return BerRuntime.consumeWideText(bits, tag, 2, "ShelfSign");
+}
+
+export function encodeShelfSign(bits: BitBuffer, value: $.ShelfSign, tag: number): void {
+    BerRuntime.appendWideText(bits, tag, value, 2);
+}
+
+export function decodeCrateMark(bits: BitBuffer, tag: number): $.CrateMark {
+    return BerRuntime.consumeWideText(bits, tag, 4, "CrateMark");
+}
+
+export function encodeCrateMark(bits: BitBuffer, value: $.CrateMark, tag: number): void {
+    BerRuntime.appendWideText(bits, tag, value, 4);
+}
+
 export const OrchardSign: BerType<$.OrchardSign> = {
     decodeBer: (bits) => decodeOrchardSign(bits, 30),
     encodeBer: (bits, value) => encodeOrchardSign(bits, value, 30),
@@ -109,4 +125,14 @@ export const SeedSign: BerType<$.SeedSign> = {
 export const FruitStand: BerType<$.FruitStand> = {
     decodeBer: (bits) => decodeFruitStand(bits, 16),
     encodeBer: (bits, value) => encodeFruitStand(bits, value, 16),
+};
+
+export const ShelfSign: BerType<$.ShelfSign> = {
+    decodeBer: (bits) => decodeShelfSign(bits, 30),
+    encodeBer: (bits, value) => encodeShelfSign(bits, value, 30),
+};
+
+export const CrateMark: BerType<$.CrateMark> = {
+    decodeBer: (bits) => decodeCrateMark(bits, 28),
+    encodeBer: (bits, value) => encodeCrateMark(bits, value, 28),
 };

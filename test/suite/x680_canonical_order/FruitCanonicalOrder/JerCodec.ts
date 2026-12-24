@@ -64,6 +64,14 @@ export function encodeTailCodes(value: $.TailCodes): JsonValue {
     return value;
 }
 
+export function decodeLeafCodes(json: JsonValue): $.LeafCodes {
+    return JerRuntime.string(json, "LeafCodes");
+}
+
+export function encodeLeafCodes(value: $.LeafCodes): JsonValue {
+    return value;
+}
+
 export const StallPhone: JerType<$.StallPhone> = { decodeJer: decodeStallPhone, encodeJer: encodeStallPhone };
 
 export const TrayMarks: JerType<$.TrayMarks> = { decodeJer: decodeTrayMarks, encodeJer: encodeTrayMarks };
@@ -73,3 +81,5 @@ export const GradeMarks: JerType<$.GradeMarks> = { decodeJer: decodeGradeMarks, 
 export const BracketMarks: JerType<$.BracketMarks> = { decodeJer: decodeBracketMarks, encodeJer: encodeBracketMarks };
 
 export const TailCodes: JerType<$.TailCodes> = { decodeJer: decodeTailCodes, encodeJer: encodeTailCodes };
+
+export const LeafCodes: JerType<$.LeafCodes> = { decodeJer: decodeLeafCodes, encodeJer: encodeLeafCodes };

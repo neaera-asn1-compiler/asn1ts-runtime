@@ -82,6 +82,22 @@ export function encodeFruitStand(value: $.FruitStand): JsonValue {
     return members;
 }
 
+export function decodeShelfSign(json: JsonValue): $.ShelfSign {
+    return JerRuntime.string(json, "ShelfSign");
+}
+
+export function encodeShelfSign(value: $.ShelfSign): JsonValue {
+    return value;
+}
+
+export function decodeCrateMark(json: JsonValue): $.CrateMark {
+    return JerRuntime.string(json, "CrateMark");
+}
+
+export function encodeCrateMark(value: $.CrateMark): JsonValue {
+    return value;
+}
+
 export const OrchardSign: JerType<$.OrchardSign> = { decodeJer: decodeOrchardSign, encodeJer: encodeOrchardSign };
 
 export const MarketSign: JerType<$.MarketSign> = { decodeJer: decodeMarketSign, encodeJer: encodeMarketSign };
@@ -94,3 +110,7 @@ export const CrateSignPlus: JerType<$.CrateSignPlus> =
 export const SeedSign: JerType<$.SeedSign> = { decodeJer: decodeSeedSign, encodeJer: encodeSeedSign };
 
 export const FruitStand: JerType<$.FruitStand> = { decodeJer: decodeFruitStand, encodeJer: encodeFruitStand };
+
+export const ShelfSign: JerType<$.ShelfSign> = { decodeJer: decodeShelfSign, encodeJer: encodeShelfSign };
+
+export const CrateMark: JerType<$.CrateMark> = { decodeJer: decodeCrateMark, encodeJer: encodeCrateMark };

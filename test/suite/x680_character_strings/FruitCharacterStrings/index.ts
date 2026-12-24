@@ -46,3 +46,4 @@ export * from "./Brand.ts";
 export * from "./Sticker.ts";
 export * from "./FruitWord.ts";
 export * from "./LabelSet.ts";
+export * from "./NoteCard.ts";
