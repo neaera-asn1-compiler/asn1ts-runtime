@@ -51,6 +51,15 @@ export function checkHeat(value: $.Heat, path: string, strict: boolean, violatio
 
 export const Heat: Checked<$.Heat> = { name: "Heat", check: checkHeat };
 
+export function asn1Aroma(value: $.Aroma): unknown {
+    return value;
+}
+
+export function checkAroma(value: $.Aroma, path: string, strict: boolean, violations: string[]): void {
+}
+
+export const Aroma: Checked<$.Aroma> = { name: "Aroma", check: checkAroma };
+
 export const FixedFlavor_CONSTRAINT: Asn1Constraint = Constraints.size(Constraints.value(8));
 
 export function asn1FixedFlavor(value: $.FixedFlavor): unknown {
@@ -211,4 +220,18 @@ export function checkFlavorCard(value: $.FlavorCard, path: string, strict: boole
 }
 
 export const FlavorCard: Checked<$.FlavorCard> = { name: "FlavorCard", check: checkFlavorCard };
+
+export function asn1AromaCard(value: $.AromaCard): unknown {
+    return Constraints.structure(false, () => [
+        Constraints.member("aroma",
+                value.aroma === undefined || same(value.aroma, BitString.of(5, 4)) ? undefined : value.aroma, true),
+        Constraints.member("ripe", value.ripe),
+    ]);
+}
+
+export function checkAromaCard(value: $.AromaCard, path: string, strict: boolean, violations: string[]): void {
+    if (value.aroma !== undefined) checkAroma(value.aroma, `${path}.aroma`, strict, violations);
+}
+
+export const AromaCard: Checked<$.AromaCard> = { name: "AromaCard", check: checkAromaCard };
 

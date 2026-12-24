@@ -177,6 +177,24 @@ TYPES.set("FruitContents.Packed-Full-Bits", { name: "FruitContents.Packed-Full-B
 TYPES.set("FruitContents.Packed-Tag", { name: "FruitContents.Packed-Tag", uper: m0_UperCodec.PackedTag,
         oer: m0_OerCodec.PackedTag, ber: m0_BerCodec.PackedTag, aper: m0_AperCodec.PackedTag,
         jer: m0_JerCodec.PackedTag, checked: m0_Checks.PackedTag });
+TYPES.set("FruitContents.Packed-Box", { name: "FruitContents.Packed-Box", uper: m0_UperCodec.PackedBox,
+        oer: m0_OerCodec.PackedBox, ber: m0_BerCodec.PackedBox, aper: m0_AperCodec.PackedBox,
+        jer: m0_JerCodec.PackedBox, checked: m0_Checks.PackedBox });
+TYPES.set("FruitContents.Packed-Box-Bits", { name: "FruitContents.Packed-Box-Bits", uper: m0_UperCodec.PackedBoxBits,
+        oer: m0_OerCodec.PackedBoxBits, ber: m0_BerCodec.PackedBoxBits, aper: m0_AperCodec.PackedBoxBits,
+        jer: m0_JerCodec.PackedBoxBits, checked: m0_Checks.PackedBoxBits });
+TYPES.set("FruitContents.Packed-Choice", { name: "FruitContents.Packed-Choice", uper: m0_UperCodec.PackedChoice,
+        oer: m0_OerCodec.PackedChoice, ber: m0_BerCodec.PackedChoice, aper: m0_AperCodec.PackedChoice,
+        jer: m0_JerCodec.PackedChoice, checked: m0_Checks.PackedChoice });
+TYPES.set("FruitContents.Packed-Note", { name: "FruitContents.Packed-Note", uper: m0_UperCodec.PackedNote,
+        oer: m0_OerCodec.PackedNote, ber: m0_BerCodec.PackedNote, aper: m0_AperCodec.PackedNote,
+        jer: m0_JerCodec.PackedNote, checked: m0_Checks.PackedNote });
+TYPES.set("FruitContents.Packed-Grade", { name: "FruitContents.Packed-Grade", uper: m0_UperCodec.PackedGrade,
+        oer: m0_OerCodec.PackedGrade, ber: m0_BerCodec.PackedGrade, aper: m0_AperCodec.PackedGrade,
+        jer: m0_JerCodec.PackedGrade, checked: m0_Checks.PackedGrade });
+TYPES.set("FruitContents.Packed-Grades", { name: "FruitContents.Packed-Grades", uper: m0_UperCodec.PackedGrades,
+        oer: m0_OerCodec.PackedGrades, ber: m0_BerCodec.PackedGrades, aper: m0_AperCodec.PackedGrades,
+        jer: m0_JerCodec.PackedGrades, checked: m0_Checks.PackedGrades });
 TYPES.set("FruitContents.Sealed-Tag", { name: "FruitContents.Sealed-Tag", uper: m0_UperCodec.SealedTag,
         oer: m0_OerCodec.SealedTag, ber: m0_BerCodec.SealedTag, aper: m0_AperCodec.SealedTag,
         jer: m0_JerCodec.SealedTag, checked: m0_Checks.SealedTag });
@@ -186,6 +204,9 @@ TYPES.set("FruitContents.Sealed-Octets", { name: "FruitContents.Sealed-Octets", 
 TYPES.set("FruitContents.Shipment", { name: "FruitContents.Shipment", uper: m0_UperCodec.Shipment,
         oer: m0_OerCodec.Shipment, ber: m0_BerCodec.Shipment, aper: m0_AperCodec.Shipment, jer: m0_JerCodec.Shipment,
         checked: m0_Checks.Shipment });
+TYPES.set("FruitContents.Stock-Card", { name: "FruitContents.Stock-Card", uper: m0_UperCodec.StockCard,
+        oer: m0_OerCodec.StockCard, ber: m0_BerCodec.StockCard, aper: m0_AperCodec.StockCard,
+        jer: m0_JerCodec.StockCard, checked: m0_Checks.StockCard });
 
 /** The names of the types, a JSON array of Module.Type */
 export function types(): string {

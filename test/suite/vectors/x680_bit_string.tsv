@@ -35,6 +35,14 @@ main	FruitBitString	Heat	spicy	uper	0A0040	{"value":"0040","length":10}	X.680 22
 main	FruitBitString	Heat	spicy	aper	0A0040	{"value":"0040","length":10}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
 main	FruitBitString	Heat	spicy	oer	03060040	{"value":"0040","length":10}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
 main	FruitBitString	Heat	spicy	der	0303060040	{"value":"0040","length":10}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
+main	FruitBitString	Aroma	smoky	uper	0A0040	{"value":"0040","length":10}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
+main	FruitBitString	Aroma	smoky	aper	0A0040	{"value":"0040","length":10}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
+main	FruitBitString	Aroma	smoky	oer	03060040	{"value":"0040","length":10}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
+main	FruitBitString	Aroma	smoky	der	0303060040	{"value":"0040","length":10}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
+main	FruitBitString	Aroma	trailing-zeros	uper	0508	{"value":"08","length":7}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
+main	FruitBitString	Aroma	trailing-zeros	aper	0508	{"value":"08","length":7}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
+main	FruitBitString	Aroma	trailing-zeros	oer	020308	{"value":"08","length":7}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
+main	FruitBitString	Aroma	trailing-zeros	der	03020308	{"value":"08","length":7}	X.680 22.7; X.691 16.2, 16.11; X.696 13.3, 31.6; X.690 8.6, 11.2.2; X.680 22.3; X.697 24
 main	FruitBitString	Fixed-Flavor	sweet	uper	80	"80"	X.691 16.9; X.696 13.2; X.690 8.6, 10.2, 11.2.2; X.691 16.3; X.697 24
 main	FruitBitString	Fixed-Flavor	sweet	aper	80	"80"	X.691 16.9; X.696 13.2; X.690 8.6, 10.2, 11.2.2; X.691 16.3; X.697 24
 main	FruitBitString	Fixed-Flavor	sweet	oer	80	"80"	X.691 16.9; X.696 13.2; X.690 8.6, 10.2, 11.2.2; X.691 16.3; X.697 24
@@ -103,6 +111,14 @@ main	FruitBitString	Flavor-Card	all-given	uper	F83021400E00000020	{"flavor":{"va
 main	FruitBitString	Flavor-Card	all-given	aper	F806040A007000000080	{"flavor":{"value":"04","length":6},"heat":{"value":"0040","length":10},"fixed":"C0","pattern":"0000","pits":{"value":"80","length":1}}	X.691 19, 16.9, 16.11; X.696 16, 13; X.690 8.9, 8.6, 11.2.2; X.697 24, 27
 main	FruitBitString	Flavor-Card	all-given	oer	F802020403060040C00000020780	{"flavor":{"value":"04","length":6},"heat":{"value":"0040","length":10},"fixed":"C0","pattern":"0000","pits":{"value":"80","length":1}}	X.691 19, 16.9, 16.11; X.696 16, 13; X.690 8.9, 8.6, 11.2.2; X.697 24, 27
 main	FruitBitString	Flavor-Card	all-given	der	3016800202048103060040820206C0830300000084020780	{"flavor":{"value":"04","length":6},"heat":{"value":"0040","length":10},"fixed":"C0","pattern":"0000","pits":{"value":"80","length":1}}	X.691 19, 16.9, 16.11; X.696 16, 13; X.690 8.9, 8.6, 11.2.2; X.697 24, 27
+main	FruitBitString	Aroma-Card	default-given	uper	40	{"aroma":{"value":"08","length":5},"ripe":true}	X.680 22.3; X.691 19.5; X.696 31.9; X.690 11.5; X.697 24, 27, 20
+main	FruitBitString	Aroma-Card	default-given	aper	40	{"aroma":{"value":"08","length":5},"ripe":true}	X.680 22.3; X.691 19.5; X.696 31.9; X.690 11.5; X.697 24, 27, 20
+main	FruitBitString	Aroma-Card	default-given	oer	00FF	{"aroma":{"value":"08","length":5},"ripe":true}	X.680 22.3; X.691 19.5; X.696 31.9; X.690 11.5; X.697 24, 27, 20
+main	FruitBitString	Aroma-Card	default-given	der	30038101FF	{"aroma":{"value":"08","length":5},"ripe":true}	X.680 22.3; X.691 19.5; X.696 31.9; X.690 11.5; X.697 24, 27, 20
+main	FruitBitString	Aroma-Card	smoky	uper	850030	{"aroma":{"value":"0040","length":10},"ripe":true}	X.680 22.3; X.691 19, 16.11; X.696 16, 13.3; X.690 8.9, 8.6; X.697 24, 27, 20
+main	FruitBitString	Aroma-Card	smoky	aper	800A0060	{"aroma":{"value":"0040","length":10},"ripe":true}	X.680 22.3; X.691 19, 16.11; X.696 16, 13.3; X.690 8.9, 8.6; X.697 24, 27, 20
+main	FruitBitString	Aroma-Card	smoky	oer	8003060040FF	{"aroma":{"value":"0040","length":10},"ripe":true}	X.680 22.3; X.691 19, 16.11; X.696 16, 13.3; X.690 8.9, 8.6; X.697 24, 27, 20
+main	FruitBitString	Aroma-Card	smoky	der	300880030600408101FF	{"aroma":{"value":"0040","length":10},"ripe":true}	X.680 22.3; X.691 19, 16.11; X.696 16, 13.3; X.690 8.9, 8.6; X.697 24, 27, 20
 main	FruitBitString	Seed-Map	sample-full	uper	10FFFF	{"value":"FFFF","length":16}	confirmed by independent implementations; X.691 16; X.697 24
 main	FruitBitString	Seed-Map	sample-full	aper	10FFFF	{"value":"FFFF","length":16}	confirmed by independent implementations; X.691 16; X.697 24
 main	FruitBitString	Seed-Map	sample-full	oer	0300FFFF	{"value":"FFFF","length":16}	confirmed by independent implementations; X.696 13; X.697 24
@@ -158,3 +174,6 @@ main	FruitBitString	Pit-Bits-At-Least	sample-full	uper	10FFFF	{"value":"FFFF","l
 main	FruitBitString	Pit-Bits-At-Least	sample-full	aper	10FFFF	{"value":"FFFF","length":16}	confirmed by independent implementations; X.691 16; X.697 24
 main	FruitBitString	Pit-Bits-At-Least	sample-full	oer	0300FFFF	{"value":"FFFF","length":16}	confirmed by independent implementations; X.696 13; X.697 24
 main	FruitBitString	Pit-Bits-At-Least	sample-full	der	030300FFFF	{"value":"FFFF","length":16}	confirmed by independent implementations; X.690 8.6; X.697 24
+main	FruitBitString	Two-Signals	sample-minimal	uper	02C0	{"value":"C0","length":2}	confirmed by independent implementations; X.691 16; X.697 24
+main	FruitBitString	Two-Signals	sample-minimal	aper	02C0	{"value":"C0","length":2}	confirmed by independent implementations; X.691 16; X.697 24
+main	FruitBitString	Two-Signals	sample-minimal	der	030206C0	{"value":"C0","length":2}	confirmed by independent implementations; X.690 8.6; X.697 24

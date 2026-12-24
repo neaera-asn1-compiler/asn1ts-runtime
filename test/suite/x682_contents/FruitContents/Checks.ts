@@ -20,7 +20,7 @@
  * the License.
  *============================================================================*/
 
-import { Constraints } from "@neaeraconsulting/asn1ts-runtime";
+import { Constraints, EnumValue } from "@neaeraconsulting/asn1ts-runtime";
 import type { Asn1Constraint, Checked } from "@neaeraconsulting/asn1ts-runtime";
 import type * as $ from "./index.ts";
 
@@ -131,6 +131,84 @@ export function checkPackedTag(value: $.PackedTag, path: string, strict: boolean
 
 export const PackedTag: Checked<$.PackedTag> = { name: "PackedTag", check: checkPackedTag };
 
+export function asn1PackedBox(value: $.PackedBox): unknown {
+    return Constraints.structure(false, () => [
+        Constraints.member("fruit", value.fruit, true),
+        Constraints.member("count", value.count),
+    ]);
+}
+
+export function checkPackedBox(value: $.PackedBox, path: string, strict: boolean, violations: string[]): void {
+    if (value.fruit !== undefined) CONSTRAINT_FRUIT.check(value.fruit, `${path}.fruit`, strict, violations);
+    checkPalletCount(value.count, `${path}.count`, strict, violations);
+}
+
+export const PackedBox: Checked<$.PackedBox> = { name: "PackedBox", check: checkPackedBox };
+
+export function asn1PackedBoxBits(value: $.PackedBoxBits): unknown {
+    return Constraints.structure(false, () => [
+        Constraints.member("ripe", value.ripe),
+        Constraints.member("count", value.count),
+    ]);
+}
+
+export function checkPackedBoxBits(value: $.PackedBoxBits, path: string, strict: boolean, violations: string[]): void {
+    checkPalletCount(value.count, `${path}.count`, strict, violations);
+}
+
+export const PackedBoxBits: Checked<$.PackedBoxBits> = { name: "PackedBoxBits", check: checkPackedBoxBits };
+
+export function asn1PackedChoice(value: $.PackedChoice): unknown {
+    return Constraints.structure(true, () => {
+        switch (value.kind) {
+            case "count": return [Constraints.member("count", value.value)];
+            case "ripe": return [Constraints.member("ripe", value.value)];
+            default: return [];
+        }
+    });
+}
+
+export function checkPackedChoice(value: $.PackedChoice, path: string, strict: boolean, violations: string[]): void {
+    switch (value.kind) {
+        case "count": {
+            checkPalletCount(value.value, `${path}.count`, strict, violations);
+            break;
+        }
+    }
+}
+
+export const PackedChoice: Checked<$.PackedChoice> = { name: "PackedChoice", check: checkPackedChoice };
+
+export function asn1PackedNote(value: $.PackedNote): unknown {
+    return value;
+}
+
+export function checkPackedNote(value: $.PackedNote, path: string, strict: boolean, violations: string[]): void {
+}
+
+export const PackedNote: Checked<$.PackedNote> = { name: "PackedNote", check: checkPackedNote };
+
+export function asn1PackedGrade(value: $.PackedGrade): unknown {
+    return new EnumValue(value);
+}
+
+export function checkPackedGrade(value: $.PackedGrade, path: string, strict: boolean, violations: string[]): void {
+}
+
+export const PackedGrade: Checked<$.PackedGrade> = { name: "PackedGrade", check: checkPackedGrade };
+
+export function asn1PackedGrades(value: $.PackedGrades): unknown {
+    return value.map((item) => asn1PackedGrade(item));
+}
+
+export function checkPackedGrades(value: $.PackedGrades, path: string, strict: boolean, violations: string[]): void {
+    value.forEach((item, i) => {
+        checkPackedGrade(item, `${path}[${i}]`, strict, violations);
+    });
+}
+
+export const PackedGrades: Checked<$.PackedGrades> = { name: "PackedGrades", check: checkPackedGrades };
+
 export function asn1SealedTag(value: $.SealedTag): unknown {
     return value;
 }
@@ -162,4 +240,45 @@ export function checkShipment(value: $.Shipment, path: string, strict: boolean, 
 }
 
 export const Shipment: Checked<$.Shipment> = { name: "Shipment", check: checkShipment };
+
+export function asn1StockCard(value: $.StockCard): unknown {
+    return Constraints.structure(false, () => [
+        Constraints.member("stock", asn1StockCard_SequenceStock(value.stock)),
+        Constraints.member("grower", value.grower, true),
+    ]);
+}
+
+export function checkStockCard(value: $.StockCard, path: string, strict: boolean, violations: string[]): void {
+    checkStockCard_SequenceStock(value.stock, `${path}.stock`, strict, violations);
+    if (value.grower !== undefined) checkStockCard_ObjectIdentifierGrower(value.grower, `${path}.grower`, strict,
+            violations);
+}
+
+export const StockCard: Checked<$.StockCard> = { name: "StockCard", check: checkStockCard };
+
+export function asn1StockCard_SequenceStock(value: $.StockCard_SequenceStock): unknown {
+    return Constraints.structure(false, () => [
+        Constraints.member("ripe", value.ripe),
+        Constraints.member("count", value.count),
+    ]);
+}
+
+export function checkStockCard_SequenceStock(value: $.StockCard_SequenceStock, path: string, strict: boolean,
+        violations: string[]): void {
+    checkPalletCount(value.count, `${path}.count`, strict, violations);
+}
+
+export const StockCard_SequenceStock: Checked<$.StockCard_SequenceStock> =
+        { name: "SequenceStock", check: checkStockCard_SequenceStock };
+
+export function asn1StockCard_ObjectIdentifierGrower(value: $.StockCard_ObjectIdentifierGrower): unknown {
+    return value;
+}
+
+export function checkStockCard_ObjectIdentifierGrower(value: $.StockCard_ObjectIdentifierGrower, path: string,
+        strict: boolean, violations: string[]): void {
+}
+
+export const StockCard_ObjectIdentifierGrower: Checked<$.StockCard_ObjectIdentifierGrower> =
+        { name: "ObjectIdentifierGrower", check: checkStockCard_ObjectIdentifierGrower };
 

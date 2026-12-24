@@ -48,6 +48,14 @@ export function encodeHeat(bits: BitBuffer, value: $.Heat): void {
     OerRuntime.appendBitString(bits, value, -1, 0, true);
 }
 
+export function decodeAroma(bits: BitBuffer): $.Aroma {
+    return OerRuntime.consumeBitString(bits, -1, 0, "Aroma");
+}
+
+export function encodeAroma(bits: BitBuffer, value: $.Aroma): void {
+    OerRuntime.appendBitString(bits, value, -1, 0, true);
+}
+
 export function decodeFixedFlavor(bits: BitBuffer): $.FixedFlavor {
     return OerRuntime.consumeBitString(bits, 8, 8, "FixedFlavor");
 }
@@ -195,6 +203,28 @@ export function encodeFlavorCard(bits: BitBuffer, value: $.FlavorCard): void {
     }
 }
 
+export function decodeAromaCard(bits: BitBuffer): $.AromaCard {
+    const preamble = bits.consumeLong(8);
+    let aroma: $.Aroma = BitString.of(5, 4);
+    if ((preamble & 0x80) !== 0) {
+        aroma = OerRuntime.consumeBitString(bits, -1, 0, "Aroma");
+    }
+    const ripe = OerRuntime.consumeBoolean(bits);
+    return { aroma: aroma, ripe: ripe };
+}
+
+export function encodeAromaCard(bits: BitBuffer, value: $.AromaCard): void {
+    const aroma = value.aroma ?? BitString.of(5, 4);
+    const ripe = value.ripe;
+    const aromaPresent = !same(aroma, BitString.of(5, 4));
+    bits.append((aromaPresent ? 1 : 0), 1);
+    bits.append(0, 7);
+    if (aromaPresent) {
+        OerRuntime.appendBitString(bits, aroma, -1, 0, true);
+    }
+    OerRuntime.appendBoolean(bits, ripe);
+}
+
 export const SeedMap: OerType<$.SeedMap> = {
     decodeOer: (bits) => decodeSeedMap(bits),
     encodeOer: (bits, value) => encodeSeedMap(bits, value),
@@ -208,6 +238,11 @@ export const Flavor: OerType<$.Flavor> = {
 export const Heat: OerType<$.Heat> = {
     decodeOer: (bits) => decodeHeat(bits),
     encodeOer: (bits, value) => encodeHeat(bits, value),
+};
+
+export const Aroma: OerType<$.Aroma> = {
+    decodeOer: (bits) => decodeAroma(bits),
+    encodeOer: (bits, value) => encodeAroma(bits, value),
 };
 
 export const FixedFlavor: OerType<$.FixedFlavor> = {
@@ -268,4 +303,9 @@ export const TwoSignals: OerType<$.TwoSignals> = {
 export const FlavorCard: OerType<$.FlavorCard> = {
     decodeOer: (bits) => decodeFlavorCard(bits),
     encodeOer: (bits, value) => encodeFlavorCard(bits, value),
+};
+
+export const AromaCard: OerType<$.AromaCard> = {
+    decodeOer: (bits) => decodeAromaCard(bits),
+    encodeOer: (bits, value) => encodeAromaCard(bits, value),
 };

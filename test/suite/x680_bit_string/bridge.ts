@@ -160,6 +160,8 @@ TYPES.set("FruitBitString.Flavor", { name: "FruitBitString.Flavor", uper: m0_Upe
         ber: m0_BerCodec.Flavor, aper: m0_AperCodec.Flavor, jer: m0_JerCodec.Flavor, checked: m0_Checks.Flavor });
 TYPES.set("FruitBitString.Heat", { name: "FruitBitString.Heat", uper: m0_UperCodec.Heat, oer: m0_OerCodec.Heat,
         ber: m0_BerCodec.Heat, aper: m0_AperCodec.Heat, jer: m0_JerCodec.Heat, checked: m0_Checks.Heat });
+TYPES.set("FruitBitString.Aroma", { name: "FruitBitString.Aroma", uper: m0_UperCodec.Aroma, oer: m0_OerCodec.Aroma,
+        ber: m0_BerCodec.Aroma, aper: m0_AperCodec.Aroma, jer: m0_JerCodec.Aroma, checked: m0_Checks.Aroma });
 TYPES.set("FruitBitString.Fixed-Flavor", { name: "FruitBitString.Fixed-Flavor", uper: m0_UperCodec.FixedFlavor,
         oer: m0_OerCodec.FixedFlavor, ber: m0_BerCodec.FixedFlavor, aper: m0_AperCodec.FixedFlavor,
         jer: m0_JerCodec.FixedFlavor, checked: m0_Checks.FixedFlavor });
@@ -197,6 +199,9 @@ TYPES.set("FruitBitString.Two-Signals", { name: "FruitBitString.Two-Signals", up
 TYPES.set("FruitBitString.Flavor-Card", { name: "FruitBitString.Flavor-Card", uper: m0_UperCodec.FlavorCard,
         oer: m0_OerCodec.FlavorCard, ber: m0_BerCodec.FlavorCard, aper: m0_AperCodec.FlavorCard,
         jer: m0_JerCodec.FlavorCard, checked: m0_Checks.FlavorCard });
+TYPES.set("FruitBitString.Aroma-Card", { name: "FruitBitString.Aroma-Card", uper: m0_UperCodec.AromaCard,
+        oer: m0_OerCodec.AromaCard, ber: m0_BerCodec.AromaCard, aper: m0_AperCodec.AromaCard,
+        jer: m0_JerCodec.AromaCard, checked: m0_Checks.AromaCard });
 
 /** The names of the types, a JSON array of Module.Type */
 export function types(): string {

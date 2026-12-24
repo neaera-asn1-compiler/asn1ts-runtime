@@ -112,6 +112,23 @@ export function encodeEmptyCrates(bits: BitBuffer, value: $.EmptyCrates, tag: nu
     BerRuntime.appendConstructed(bits, tag, content);
 }
 
+export function decodeLoosePits(bits: BitBuffer, tag: number): $.LoosePits {
+    const content = BerRuntime.enter(bits, tag, "LoosePits");
+    const list: null[] = [];
+    while (!content.isEmpty) {
+        list.push(BerRuntime.consumeNull(content, 5, "LoosePits.NullItem"));
+    }
+    return list;
+}
+
+export function encodeLoosePits(bits: BitBuffer, value: $.LoosePits, tag: number): void {
+    const content = BerRuntime.buffer(bits);
+    for (const item of value) {
+        BerRuntime.appendNull(content, 5);
+    }
+    BerRuntime.appendConstructed(bits, tag, content);
+}
+
 export function decodeRipeChecks(bits: BitBuffer, tag: number): $.RipeChecks {
     const content = BerRuntime.enter(bits, tag, "RipeChecks");
     const list: boolean[] = [];
@@ -152,6 +169,11 @@ export const BasketFlags: BerType<$.BasketFlags> = {
 export const EmptyCrates: BerType<$.EmptyCrates> = {
     decodeBer: (bits) => decodeEmptyCrates(bits, 16),
     encodeBer: (bits, value) => encodeEmptyCrates(bits, value, 16),
+};
+
+export const LoosePits: BerType<$.LoosePits> = {
+    decodeBer: (bits) => decodeLoosePits(bits, 17),
+    encodeBer: (bits, value) => encodeLoosePits(bits, value, 17),
 };
 
 export const RipeChecks: BerType<$.RipeChecks> = {

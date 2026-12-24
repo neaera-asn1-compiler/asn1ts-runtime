@@ -21,8 +21,12 @@
  *============================================================================*/
 
 import { BitBuffer, OerRuntime, present } from "@neaeraconsulting/asn1ts-runtime";
-import type { OerType } from "@neaeraconsulting/asn1ts-runtime";
+import type { EnumItem, OerType } from "@neaeraconsulting/asn1ts-runtime";
 import type * as $ from "./index.ts";
+
+const PackedGrade_ITEMS = [{ name: "good", number: 0, extension: false },
+        { name: "best", number: 1, extension: false }] as readonly EnumItem[];
+const PackedGrade_VALUES = { good: 0, best: 1 } as Record<$.PackedGrade, number>;
 
 export function decodePalletCount(bits: BitBuffer): $.PalletCount {
     return OerRuntime.consumeInteger(bits, false, 1);
@@ -113,6 +117,120 @@ export function encodePackedTag(bits: BitBuffer, value: $.PackedTag): void {
     OerRuntime.appendOpenType(bits, content);
 }
 
+export function decodePackedBox(bits: BitBuffer): $.PackedBox {
+    const content = OerRuntime.consumeOpenType(bits);
+    const preamble = content.consumeLong(8);
+    let fruit: string | undefined = undefined;
+    if ((preamble & 0x80) !== 0) {
+        fruit = OerRuntime.consumeIa5(content, -1);
+    }
+    const count = OerRuntime.consumeInteger(content, false, 1);
+    return present({ fruit: fruit, count: count });
+}
+
+export function encodePackedBox(bits: BitBuffer, value: $.PackedBox): void {
+    const content = new BitBuffer();
+    const fruit = value.fruit;
+    const count = value.count;
+    const fruitPresent = fruit !== undefined;
+    content.append((fruitPresent ? 1 : 0), 1);
+    content.append(0, 7);
+    if (fruitPresent) {
+        OerRuntime.appendIa5(content, fruit, -1, "PackedBox.CharacterStringFruit");
+    }
+    OerRuntime.appendInteger(content, count, false, 1, "PalletCount");
+    OerRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedBoxBits(bits: BitBuffer): $.PackedBoxBits {
+    const content = OerRuntime.consumeContainedBits(bits);
+    const ripe = OerRuntime.consumeBoolean(content);
+    const count = OerRuntime.consumeInteger(content, false, 1);
+    return { ripe: ripe, count: count };
+}
+
+export function encodePackedBoxBits(bits: BitBuffer, value: $.PackedBoxBits): void {
+    const content = new BitBuffer();
+    const ripe = value.ripe;
+    const count = value.count;
+    OerRuntime.appendBoolean(content, ripe);
+    OerRuntime.appendInteger(content, count, false, 1, "PalletCount");
+    OerRuntime.appendContainedBits(bits, content);
+}
+
+export function decodePackedChoice(bits: BitBuffer): $.PackedChoice {
+    const content = OerRuntime.consumeOpenType(bits);
+    let value: $.PackedChoice;
+    const tag = OerRuntime.consumeTag(content);
+    const number_ = tag.tagClass === OerRuntime.CONTEXT ? tag.number : -1;
+    if (number_ == 0) {
+        value = { kind: "count", value: OerRuntime.consumeInteger(content, false, 1) };
+    } else if (number_ == 1) {
+        value = { kind: "ripe", value: OerRuntime.consumeBoolean(content) };
+    } else {
+        throw new RangeError(`PackedChoice has no alternative with the tag [${tag.number}] of class ${tag.tagClass}`);
+    }
+    return value;
+}
+
+export function encodePackedChoice(bits: BitBuffer, value: $.PackedChoice): void {
+    const content = new BitBuffer();
+    switch (value.kind) {
+        case "count": {
+            OerRuntime.appendTag(content, OerRuntime.CONTEXT, 0);
+            OerRuntime.appendInteger(content, value.value, false, 1, "PalletCount");
+            break;
+        }
+        case "ripe": {
+            OerRuntime.appendTag(content, OerRuntime.CONTEXT, 1);
+            OerRuntime.appendBoolean(content, value.value);
+            break;
+        }
+        default: {
+            throw new RangeError("An unknown alternative of PackedChoice can't be written");
+        }
+    }
+    OerRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedNote(bits: BitBuffer): $.PackedNote {
+    const content = OerRuntime.consumeOpenType(bits);
+    return OerRuntime.consumeUtf8(content);
+}
+
+export function encodePackedNote(bits: BitBuffer, value: $.PackedNote): void {
+    const content = new BitBuffer();
+    OerRuntime.appendUtf8(content, value);
+    OerRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedGrade(bits: BitBuffer): $.PackedGrade {
+    const content = OerRuntime.consumeOpenType(bits);
+    return OerRuntime.consumeEnumerated<$.PackedGrade>(content, PackedGrade_ITEMS, "PackedGrade");
+}
+
+export function encodePackedGrade(bits: BitBuffer, value: $.PackedGrade): void {
+    const content = new BitBuffer();
+    OerRuntime.appendEnumerated(content, PackedGrade_VALUES[value]);
+    OerRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedGrades(bits: BitBuffer): $.PackedGrades {
+    const list: $.PackedGrade[] = [];
+    const count = OerRuntime.consumeQuantity(bits);
+    for (let i = 0; i < count; i++) {
+        list.push(decodePackedGrade(bits));
+    }
+    return list;
+}
+
+export function encodePackedGrades(bits: BitBuffer, value: $.PackedGrades): void {
+    OerRuntime.appendQuantity(bits, value.length);
+    for (const item of value) {
+        encodePackedGrade(bits, item);
+    }
+}
+
 export function decodeSealedTag(bits: BitBuffer): $.SealedTag {
     return OerRuntime.consumeOctetString(bits, -1);
 }
@@ -149,6 +267,56 @@ export function encodeShipment(bits: BitBuffer, value: $.Shipment): void {
     if (tagPresent) {
         encodePackedTag(bits, tag);
     }
+}
+
+export function decodeStockCard(bits: BitBuffer): $.StockCard {
+    const preamble = bits.consumeLong(8);
+    const stock = decodeStockCard_SequenceStock(bits);
+    let grower: $.StockCard_ObjectIdentifierGrower | undefined = undefined;
+    if ((preamble & 0x80) !== 0) {
+        grower = decodeStockCard_ObjectIdentifierGrower(bits);
+    }
+    return present({ stock: stock, grower: grower });
+}
+
+export function encodeStockCard(bits: BitBuffer, value: $.StockCard): void {
+    const stock = value.stock;
+    const grower = value.grower;
+    const growerPresent = grower !== undefined;
+    bits.append((growerPresent ? 1 : 0), 1);
+    bits.append(0, 7);
+    encodeStockCard_SequenceStock(bits, stock);
+    if (growerPresent) {
+        encodeStockCard_ObjectIdentifierGrower(bits, grower);
+    }
+}
+
+export function decodeStockCard_SequenceStock(bits: BitBuffer): $.StockCard_SequenceStock {
+    const content = OerRuntime.consumeOpenType(bits);
+    const ripe = OerRuntime.consumeBoolean(content);
+    const count = OerRuntime.consumeInteger(content, false, 1);
+    return { ripe: ripe, count: count };
+}
+
+export function encodeStockCard_SequenceStock(bits: BitBuffer, value: $.StockCard_SequenceStock): void {
+    const content = new BitBuffer();
+    const ripe = value.ripe;
+    const count = value.count;
+    OerRuntime.appendBoolean(content, ripe);
+    OerRuntime.appendInteger(content, count, false, 1, "PalletCount");
+    OerRuntime.appendOpenType(bits, content);
+}
+
+export function decodeStockCard_ObjectIdentifierGrower(bits: BitBuffer): $.StockCard_ObjectIdentifierGrower {
+    const content = OerRuntime.consumeOpenType(bits);
+    return OerRuntime.consumeObjectIdentifier(content, false);
+}
+
+export function encodeStockCard_ObjectIdentifierGrower(bits: BitBuffer,
+        value: $.StockCard_ObjectIdentifierGrower): void {
+    const content = new BitBuffer();
+    OerRuntime.appendObjectIdentifier(content, value, false);
+    OerRuntime.appendOpenType(bits, content);
 }
 
 export const PalletCount: OerType<$.PalletCount> = {
@@ -191,6 +359,36 @@ export const PackedTag: OerType<$.PackedTag> = {
     encodeOer: (bits, value) => encodePackedTag(bits, value),
 };
 
+export const PackedBox: OerType<$.PackedBox> = {
+    decodeOer: (bits) => decodePackedBox(bits),
+    encodeOer: (bits, value) => encodePackedBox(bits, value),
+};
+
+export const PackedBoxBits: OerType<$.PackedBoxBits> = {
+    decodeOer: (bits) => decodePackedBoxBits(bits),
+    encodeOer: (bits, value) => encodePackedBoxBits(bits, value),
+};
+
+export const PackedChoice: OerType<$.PackedChoice> = {
+    decodeOer: (bits) => decodePackedChoice(bits),
+    encodeOer: (bits, value) => encodePackedChoice(bits, value),
+};
+
+export const PackedNote: OerType<$.PackedNote> = {
+    decodeOer: (bits) => decodePackedNote(bits),
+    encodeOer: (bits, value) => encodePackedNote(bits, value),
+};
+
+export const PackedGrade: OerType<$.PackedGrade> = {
+    decodeOer: (bits) => decodePackedGrade(bits),
+    encodeOer: (bits, value) => encodePackedGrade(bits, value),
+};
+
+export const PackedGrades: OerType<$.PackedGrades> = {
+    decodeOer: (bits) => decodePackedGrades(bits),
+    encodeOer: (bits, value) => encodePackedGrades(bits, value),
+};
+
 export const SealedTag: OerType<$.SealedTag> = {
     decodeOer: (bits) => decodeSealedTag(bits),
     encodeOer: (bits, value) => encodeSealedTag(bits, value),
@@ -204,4 +402,19 @@ export const SealedOctets: OerType<$.SealedOctets> = {
 export const Shipment: OerType<$.Shipment> = {
     decodeOer: (bits) => decodeShipment(bits),
     encodeOer: (bits, value) => encodeShipment(bits, value),
+};
+
+export const StockCard: OerType<$.StockCard> = {
+    decodeOer: (bits) => decodeStockCard(bits),
+    encodeOer: (bits, value) => encodeStockCard(bits, value),
+};
+
+export const StockCard_SequenceStock: OerType<$.StockCard_SequenceStock> = {
+    decodeOer: (bits) => decodeStockCard_SequenceStock(bits),
+    encodeOer: (bits, value) => encodeStockCard_SequenceStock(bits, value),
+};
+
+export const StockCard_ObjectIdentifierGrower: OerType<$.StockCard_ObjectIdentifierGrower> = {
+    decodeOer: (bits) => decodeStockCard_ObjectIdentifierGrower(bits),
+    encodeOer: (bits, value) => encodeStockCard_ObjectIdentifierGrower(bits, value),
 };

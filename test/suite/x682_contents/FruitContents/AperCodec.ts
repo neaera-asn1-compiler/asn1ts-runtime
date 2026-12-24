@@ -28,6 +28,8 @@ const BOUNDS = new Bounds(0, 7, false);
 const BOUNDS_2 = new Bounds(6, 6, false);
 const BOUNDS_3 = new Bounds(1, 8, false);
 const ALPHABET = " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~";
+const PackedGrade_ROOT = ["good", "best"] as readonly $.PackedGrade[];
+const PackedGrade_NUMBERS = { good: 0, best: 1 } as Record<$.PackedGrade, number>;
 const BOUNDS_4 = new Bounds(null, null, false);
 
 export function decodePalletCount(bits: BitBuffer): $.PalletCount {
@@ -119,6 +121,130 @@ export function encodePackedTag(bits: BitBuffer, value: $.PackedTag): void {
     AperRuntime.appendOpenType(bits, content);
 }
 
+export function decodePackedBox(bits: BitBuffer): $.PackedBox {
+    const content = AperRuntime.consumeOpenType(bits);
+    const present_ = content.consumeLong(1);
+    let fruit: string | undefined = undefined;
+    if ((present_ & 0x1) !== 0) {
+        fruit = AperRuntime.consumeKnownMultiplier(content, BOUNDS_3, 8, null);
+    }
+    const count = AperRuntime.consumeInteger(content, BOUNDS);
+    return present({ fruit: fruit, count: count });
+}
+
+export function encodePackedBox(bits: BitBuffer, value: $.PackedBox): void {
+    const content = new BitBuffer();
+    const fruit = value.fruit;
+    const count = value.count;
+    const fruitPresent = fruit !== undefined;
+    content.append((fruitPresent ? 1 : 0), 1);
+    if (fruitPresent) {
+        AperRuntime.appendKnownMultiplier(content, fruit, BOUNDS_3, 8, ALPHABET, false,
+                "PackedBox.CharacterStringFruit");
+    }
+    AperRuntime.appendInteger(content, count, BOUNDS, "PalletCount");
+    AperRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedBoxBits(bits: BitBuffer): $.PackedBoxBits {
+    const content = AperRuntime.consumeContainedBits(bits);
+    const ripe = content.consumeBit();
+    const count = AperRuntime.consumeInteger(content, BOUNDS);
+    return { ripe: ripe, count: count };
+}
+
+export function encodePackedBoxBits(bits: BitBuffer, value: $.PackedBoxBits): void {
+    const content = new BitBuffer();
+    const ripe = value.ripe;
+    const count = value.count;
+    content.append((ripe ? 1 : 0), 1);
+    AperRuntime.appendInteger(content, count, BOUNDS, "PalletCount");
+    AperRuntime.appendContainedBits(bits, content);
+}
+
+export function decodePackedChoice(bits: BitBuffer): $.PackedChoice {
+    const content = AperRuntime.consumeOpenType(bits);
+    let value: $.PackedChoice;
+    const index = content.consumeLong(1);
+    switch (index) {
+        case 0: {
+            value = { kind: "count", value: AperRuntime.consumeInteger(content, BOUNDS) };
+            break;
+        }
+        case 1: {
+            value = { kind: "ripe", value: content.consumeBit() };
+            break;
+        }
+        default: {
+            throw new RangeError("PackedChoice has no alternative " + index);
+        }
+    }
+    return value;
+}
+
+export function encodePackedChoice(bits: BitBuffer, value: $.PackedChoice): void {
+    const content = new BitBuffer();
+    switch (value.kind) {
+        case "count": {
+            content.append(0, 1);
+            AperRuntime.appendInteger(content, value.value, BOUNDS, "PalletCount");
+            break;
+        }
+        case "ripe": {
+            content.append(1, 1);
+            content.append((value.value ? 1 : 0), 1);
+            break;
+        }
+        default: {
+            throw new RangeError("An unknown alternative of PackedChoice can't be written");
+        }
+    }
+    AperRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedNote(bits: BitBuffer): $.PackedNote {
+    const content = AperRuntime.consumeOpenType(bits);
+    return AperRuntime.consumeUtf8(content);
+}
+
+export function encodePackedNote(bits: BitBuffer, value: $.PackedNote): void {
+    const content = new BitBuffer();
+    AperRuntime.appendUtf8(content, value);
+    AperRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedGrade(bits: BitBuffer): $.PackedGrade {
+    const content = AperRuntime.consumeOpenType(bits);
+    return AperRuntime.item(PackedGrade_ROOT, content.consumeLong(1), "PackedGrade");
+}
+
+export function encodePackedGrade(bits: BitBuffer, value: $.PackedGrade): void {
+    const content = new BitBuffer();
+    content.append(PackedGrade_NUMBERS[value], 1);
+    AperRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedGrades(bits: BitBuffer): $.PackedGrades {
+    const list: $.PackedGrade[] = [];
+    let count = AperRuntime.consumeFragmentedLength(bits, BOUNDS_4);
+    let i = 0;
+    while (i < count) {
+        list.push(decodePackedGrade(bits));
+        i++;
+        count += AperRuntime.consumeFragment(bits, i, count);
+    }
+    return list;
+}
+
+export function encodePackedGrades(bits: BitBuffer, value: $.PackedGrades): void {
+    AperRuntime.appendFragmentedLength(bits, value.length, BOUNDS_4);
+    let written = 0;
+    for (const item of value) {
+        encodePackedGrade(bits, item);
+        AperRuntime.appendFragment(bits, ++written, value.length);
+    }
+}
+
 export function decodeSealedTag(bits: BitBuffer): $.SealedTag {
     return AperRuntime.consumeOctetString(bits, BOUNDS_4);
 }
@@ -154,6 +280,55 @@ export function encodeShipment(bits: BitBuffer, value: $.Shipment): void {
     if (tagPresent) {
         encodePackedTag(bits, tag);
     }
+}
+
+export function decodeStockCard(bits: BitBuffer): $.StockCard {
+    const present_ = bits.consumeLong(1);
+    const stock = decodeStockCard_SequenceStock(bits);
+    let grower: $.StockCard_ObjectIdentifierGrower | undefined = undefined;
+    if ((present_ & 0x1) !== 0) {
+        grower = decodeStockCard_ObjectIdentifierGrower(bits);
+    }
+    return present({ stock: stock, grower: grower });
+}
+
+export function encodeStockCard(bits: BitBuffer, value: $.StockCard): void {
+    const stock = value.stock;
+    const grower = value.grower;
+    const growerPresent = grower !== undefined;
+    bits.append((growerPresent ? 1 : 0), 1);
+    encodeStockCard_SequenceStock(bits, stock);
+    if (growerPresent) {
+        encodeStockCard_ObjectIdentifierGrower(bits, grower);
+    }
+}
+
+export function decodeStockCard_SequenceStock(bits: BitBuffer): $.StockCard_SequenceStock {
+    const content = AperRuntime.consumeOpenType(bits);
+    const ripe = content.consumeBit();
+    const count = AperRuntime.consumeInteger(content, BOUNDS);
+    return { ripe: ripe, count: count };
+}
+
+export function encodeStockCard_SequenceStock(bits: BitBuffer, value: $.StockCard_SequenceStock): void {
+    const content = new BitBuffer();
+    const ripe = value.ripe;
+    const count = value.count;
+    content.append((ripe ? 1 : 0), 1);
+    AperRuntime.appendInteger(content, count, BOUNDS, "PalletCount");
+    AperRuntime.appendOpenType(bits, content);
+}
+
+export function decodeStockCard_ObjectIdentifierGrower(bits: BitBuffer): $.StockCard_ObjectIdentifierGrower {
+    const content = AperRuntime.consumeOpenType(bits);
+    return AperRuntime.consumeObjectIdentifier(content, false);
+}
+
+export function encodeStockCard_ObjectIdentifierGrower(bits: BitBuffer,
+        value: $.StockCard_ObjectIdentifierGrower): void {
+    const content = new BitBuffer();
+    AperRuntime.appendObjectIdentifier(content, value, false);
+    AperRuntime.appendOpenType(bits, content);
 }
 
 export const PalletCount: AperType<$.PalletCount> = {
@@ -196,6 +371,36 @@ export const PackedTag: AperType<$.PackedTag> = {
     encodeAper: (bits, value) => encodePackedTag(bits, value),
 };
 
+export const PackedBox: AperType<$.PackedBox> = {
+    decodeAper: (bits) => decodePackedBox(bits),
+    encodeAper: (bits, value) => encodePackedBox(bits, value),
+};
+
+export const PackedBoxBits: AperType<$.PackedBoxBits> = {
+    decodeAper: (bits) => decodePackedBoxBits(bits),
+    encodeAper: (bits, value) => encodePackedBoxBits(bits, value),
+};
+
+export const PackedChoice: AperType<$.PackedChoice> = {
+    decodeAper: (bits) => decodePackedChoice(bits),
+    encodeAper: (bits, value) => encodePackedChoice(bits, value),
+};
+
+export const PackedNote: AperType<$.PackedNote> = {
+    decodeAper: (bits) => decodePackedNote(bits),
+    encodeAper: (bits, value) => encodePackedNote(bits, value),
+};
+
+export const PackedGrade: AperType<$.PackedGrade> = {
+    decodeAper: (bits) => decodePackedGrade(bits),
+    encodeAper: (bits, value) => encodePackedGrade(bits, value),
+};
+
+export const PackedGrades: AperType<$.PackedGrades> = {
+    decodeAper: (bits) => decodePackedGrades(bits),
+    encodeAper: (bits, value) => encodePackedGrades(bits, value),
+};
+
 export const SealedTag: AperType<$.SealedTag> = {
     decodeAper: (bits) => decodeSealedTag(bits),
     encodeAper: (bits, value) => encodeSealedTag(bits, value),
@@ -209,4 +414,19 @@ export const SealedOctets: AperType<$.SealedOctets> = {
 export const Shipment: AperType<$.Shipment> = {
     decodeAper: (bits) => decodeShipment(bits),
     encodeAper: (bits, value) => encodeShipment(bits, value),
+};
+
+export const StockCard: AperType<$.StockCard> = {
+    decodeAper: (bits) => decodeStockCard(bits),
+    encodeAper: (bits, value) => encodeStockCard(bits, value),
+};
+
+export const StockCard_SequenceStock: AperType<$.StockCard_SequenceStock> = {
+    decodeAper: (bits) => decodeStockCard_SequenceStock(bits),
+    encodeAper: (bits, value) => encodeStockCard_SequenceStock(bits, value),
+};
+
+export const StockCard_ObjectIdentifierGrower: AperType<$.StockCard_ObjectIdentifierGrower> = {
+    decodeAper: (bits) => decodeStockCard_ObjectIdentifierGrower(bits),
+    encodeAper: (bits, value) => encodeStockCard_ObjectIdentifierGrower(bits, value),
 };

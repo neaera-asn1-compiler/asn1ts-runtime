@@ -59,6 +59,14 @@ export function encodeHeat(bits: BitBuffer, value: $.Heat): void {
     UperRuntime.appendBitString(bits, value, BOUNDS, true);
 }
 
+export function decodeAroma(bits: BitBuffer): $.Aroma {
+    return UperRuntime.consumeBitString(bits, BOUNDS);
+}
+
+export function encodeAroma(bits: BitBuffer, value: $.Aroma): void {
+    UperRuntime.appendBitString(bits, value, BOUNDS, true);
+}
+
 export function decodeFixedFlavor(bits: BitBuffer): $.FixedFlavor {
     return UperRuntime.consumeBits(bits, (bits.consumeLong(0) + 8));
 }
@@ -205,6 +213,27 @@ export function encodeFlavorCard(bits: BitBuffer, value: $.FlavorCard): void {
     }
 }
 
+export function decodeAromaCard(bits: BitBuffer): $.AromaCard {
+    const present_ = bits.consumeLong(1);
+    let aroma: $.Aroma = BitString.of(5, 4);
+    if ((present_ & 0x1) !== 0) {
+        aroma = UperRuntime.consumeBitString(bits, BOUNDS);
+    }
+    const ripe = bits.consumeBit();
+    return { aroma: aroma, ripe: ripe };
+}
+
+export function encodeAromaCard(bits: BitBuffer, value: $.AromaCard): void {
+    const aroma = value.aroma ?? BitString.of(5, 4);
+    const ripe = value.ripe;
+    const aromaPresent = !same(aroma, BitString.of(5, 4));
+    bits.append((aromaPresent ? 1 : 0), 1);
+    if (aromaPresent) {
+        UperRuntime.appendBitString(bits, aroma, BOUNDS, true);
+    }
+    bits.append((ripe ? 1 : 0), 1);
+}
+
 export const SeedMap: UperType<$.SeedMap> = {
     decodeUper: (bits) => decodeSeedMap(bits),
     encodeUper: (bits, value) => encodeSeedMap(bits, value),
@@ -218,6 +247,11 @@ export const Flavor: UperType<$.Flavor> = {
 export const Heat: UperType<$.Heat> = {
     decodeUper: (bits) => decodeHeat(bits),
     encodeUper: (bits, value) => encodeHeat(bits, value),
+};
+
+export const Aroma: UperType<$.Aroma> = {
+    decodeUper: (bits) => decodeAroma(bits),
+    encodeUper: (bits, value) => encodeAroma(bits, value),
 };
 
 export const FixedFlavor: UperType<$.FixedFlavor> = {
@@ -278,4 +312,9 @@ export const TwoSignals: UperType<$.TwoSignals> = {
 export const FlavorCard: UperType<$.FlavorCard> = {
     decodeUper: (bits) => decodeFlavorCard(bits),
     encodeUper: (bits, value) => encodeFlavorCard(bits, value),
+};
+
+export const AromaCard: UperType<$.AromaCard> = {
+    decodeUper: (bits) => decodeAromaCard(bits),
+    encodeUper: (bits, value) => encodeAromaCard(bits, value),
 };

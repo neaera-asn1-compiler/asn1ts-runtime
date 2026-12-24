@@ -25,4 +25,5 @@ export * from "./Pitted.ts";
 export * from "./AlwaysFresh.ts";
 export * from "./BasketFlags.ts";
 export * from "./EmptyCrates.ts";
+export * from "./LoosePits.ts";
 export * from "./RipeChecks.ts";

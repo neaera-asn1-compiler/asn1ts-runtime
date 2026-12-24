@@ -21,8 +21,12 @@
  *============================================================================*/
 
 import { BerRuntime, BitBuffer, present } from "@neaeraconsulting/asn1ts-runtime";
-import type { BerType } from "@neaeraconsulting/asn1ts-runtime";
+import type { BerType, EnumItem } from "@neaeraconsulting/asn1ts-runtime";
 import type * as $ from "./index.ts";
+
+const PackedGrade_ITEMS = [{ name: "good", number: 0, extension: false },
+        { name: "best", number: 1, extension: false }] as readonly EnumItem[];
+const PackedGrade_VALUES = { good: 0, best: 1 } as Record<$.PackedGrade, number>;
 
 export function decodePalletCount(bits: BitBuffer, tag: number): $.PalletCount {
     return BerRuntime.consumeInteger(bits, tag, "PalletCount");
@@ -131,6 +135,135 @@ export function encodePackedTag(bits: BitBuffer, value: $.PackedTag, tag: number
     BerRuntime.appendContained(bits, tag, contained);
 }
 
+export function decodePackedBox(bits: BitBuffer, tag: number): $.PackedBox {
+    const contained = BerRuntime.enterContained(bits, tag, "PackedBox");
+    const content = BerRuntime.enter(contained, 16, "PackedBox");
+    let fruit: string | undefined = undefined;
+    const next = BerRuntime.peekTag(content);
+    if (next == (BerRuntime.CONTEXT + 0)) {
+        fruit = BerRuntime.consumeText(content, (BerRuntime.CONTEXT + 0), "PackedBox.CharacterStringFruit");
+    }
+    const count = BerRuntime.consumeInteger(content, (BerRuntime.CONTEXT + 1), "PalletCount");
+    BerRuntime.leave(content, "PackedBox");
+    const value = present({ fruit: fruit, count: count });
+    BerRuntime.leave(contained, "PackedBox");
+    return value;
+}
+
+export function encodePackedBox(bits: BitBuffer, value: $.PackedBox, tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    const content = BerRuntime.buffer(contained);
+    const fruit = value.fruit;
+    const count = value.count;
+    const fruitPresent = fruit !== undefined;
+    if (fruitPresent) {
+        BerRuntime.appendText(content, (BerRuntime.CONTEXT + 0), fruit);
+    }
+    BerRuntime.appendInteger(content, (BerRuntime.CONTEXT + 1), count);
+    BerRuntime.appendConstructed(contained, 16, content);
+    BerRuntime.appendContained(bits, tag, contained);
+}
+
+export function decodePackedBoxBits(bits: BitBuffer, tag: number): $.PackedBoxBits {
+    const contained = BerRuntime.enterContainedBits(bits, tag, "PackedBoxBits");
+    const content = BerRuntime.enter(contained, 16, "PackedBoxBits");
+    const ripe = BerRuntime.consumeBoolean(content, (BerRuntime.CONTEXT + 0), "PackedBoxBits.BooleanRipe");
+    const count = BerRuntime.consumeInteger(content, (BerRuntime.CONTEXT + 1), "PalletCount");
+    BerRuntime.leave(content, "PackedBoxBits");
+    const value = { ripe: ripe, count: count };
+    BerRuntime.leave(contained, "PackedBoxBits");
+    return value;
+}
+
+export function encodePackedBoxBits(bits: BitBuffer, value: $.PackedBoxBits, tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    const content = BerRuntime.buffer(contained);
+    const ripe = value.ripe;
+    const count = value.count;
+    BerRuntime.appendBoolean(content, (BerRuntime.CONTEXT + 0), ripe);
+    BerRuntime.appendInteger(content, (BerRuntime.CONTEXT + 1), count);
+    BerRuntime.appendConstructed(contained, 16, content);
+    BerRuntime.appendContainedBits(bits, tag, contained);
+}
+
+export function decodePackedChoice(bits: BitBuffer, tag: number): $.PackedChoice {
+    const contained = BerRuntime.enterContained(bits, tag, "PackedChoice");
+    let value: $.PackedChoice;
+    const tag2 = BerRuntime.peekTag(contained);
+    if (tag2 == (BerRuntime.CONTEXT + 0)) {
+        value = { kind: "count", value: BerRuntime.consumeInteger(contained, (BerRuntime.CONTEXT + 0), "PalletCount") };
+    } else if (tag2 == (BerRuntime.CONTEXT + 1)) {
+        value = { kind: "ripe",
+                value: BerRuntime.consumeBoolean(contained, (BerRuntime.CONTEXT + 1), "PackedChoice.BooleanRipe") };
+    } else {
+        throw new RangeError(`PackedChoice has no alternative with the tag ${BerRuntime.tagText(tag2)}`);
+    }
+    const value2 = value;
+    BerRuntime.leave(contained, "PackedChoice");
+    return value2;
+}
+
+export function encodePackedChoice(bits: BitBuffer, value: $.PackedChoice, tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    switch (value.kind) {
+        case "count": {
+            BerRuntime.appendInteger(contained, (BerRuntime.CONTEXT + 0), value.value);
+            break;
+        }
+        case "ripe": {
+            BerRuntime.appendBoolean(contained, (BerRuntime.CONTEXT + 1), value.value);
+            break;
+        }
+        default: {
+            throw new RangeError("An unknown alternative of PackedChoice can't be written");
+        }
+    }
+    BerRuntime.appendContained(bits, tag, contained);
+}
+
+export function decodePackedNote(bits: BitBuffer, tag: number): $.PackedNote {
+    const contained = BerRuntime.enterContained(bits, tag, "PackedNote");
+    const value = BerRuntime.consumeText(contained, 12, "PackedNote");
+    BerRuntime.leave(contained, "PackedNote");
+    return value;
+}
+
+export function encodePackedNote(bits: BitBuffer, value: $.PackedNote, tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    BerRuntime.appendText(contained, 12, value);
+    BerRuntime.appendContained(bits, tag, contained);
+}
+
+export function decodePackedGrade(bits: BitBuffer, tag: number): $.PackedGrade {
+    const contained = BerRuntime.enterContained(bits, tag, "PackedGrade");
+    const value = BerRuntime.consumeEnumerated<$.PackedGrade>(contained, 10, PackedGrade_ITEMS, "PackedGrade");
+    BerRuntime.leave(contained, "PackedGrade");
+    return value;
+}
+
+export function encodePackedGrade(bits: BitBuffer, value: $.PackedGrade, tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    BerRuntime.appendEnumerated(contained, 10, PackedGrade_VALUES[value]);
+    BerRuntime.appendContained(bits, tag, contained);
+}
+
+export function decodePackedGrades(bits: BitBuffer, tag: number): $.PackedGrades {
+    const content = BerRuntime.enter(bits, tag, "PackedGrades");
+    const list: $.PackedGrade[] = [];
+    while (!content.isEmpty) {
+        list.push(decodePackedGrade(content, 4));
+    }
+    return list;
+}
+
+export function encodePackedGrades(bits: BitBuffer, value: $.PackedGrades, tag: number): void {
+    const content = BerRuntime.buffer(bits);
+    for (const item of value) {
+        encodePackedGrade(content, item, 4);
+    }
+    BerRuntime.appendConstructed(bits, tag, content);
+}
+
 export function decodeSealedTag(bits: BitBuffer, tag: number): $.SealedTag {
     return BerRuntime.consumeOctetString(bits, tag, "SealedTag");
 }
@@ -169,6 +302,67 @@ export function encodeShipment(bits: BitBuffer, value: $.Shipment, tag: number):
         encodePackedTag(content, tag2, (BerRuntime.CONTEXT + 1));
     }
     BerRuntime.appendConstructed(bits, tag, content);
+}
+
+export function decodeStockCard(bits: BitBuffer, tag: number): $.StockCard {
+    const content = BerRuntime.enter(bits, tag, "StockCard");
+    const stock = decodeStockCard_SequenceStock(content, (BerRuntime.CONTEXT + 0));
+    let grower: $.StockCard_ObjectIdentifierGrower | undefined = undefined;
+    const next = BerRuntime.peekTag(content);
+    if (next == (BerRuntime.CONTEXT + 1)) {
+        grower = decodeStockCard_ObjectIdentifierGrower(content, (BerRuntime.CONTEXT + 1));
+    }
+    BerRuntime.leave(content, "StockCard");
+    return present({ stock: stock, grower: grower });
+}
+
+export function encodeStockCard(bits: BitBuffer, value: $.StockCard, tag: number): void {
+    const content = BerRuntime.buffer(bits);
+    const stock = value.stock;
+    const grower = value.grower;
+    encodeStockCard_SequenceStock(content, stock, (BerRuntime.CONTEXT + 0));
+    const growerPresent = grower !== undefined;
+    if (growerPresent) {
+        encodeStockCard_ObjectIdentifierGrower(content, grower, (BerRuntime.CONTEXT + 1));
+    }
+    BerRuntime.appendConstructed(bits, tag, content);
+}
+
+export function decodeStockCard_SequenceStock(bits: BitBuffer, tag: number): $.StockCard_SequenceStock {
+    const contained = BerRuntime.enterContained(bits, tag, "StockCard.SequenceStock");
+    const content = BerRuntime.enter(contained, 16, "StockCard.SequenceStock");
+    const ripe = BerRuntime.consumeBoolean(content, (BerRuntime.CONTEXT + 0), "StockCard.SequenceStock.BooleanRipe");
+    const count = BerRuntime.consumeInteger(content, (BerRuntime.CONTEXT + 1), "PalletCount");
+    BerRuntime.leave(content, "StockCard.SequenceStock");
+    const value = { ripe: ripe, count: count };
+    BerRuntime.leave(contained, "StockCard.SequenceStock");
+    return value;
+}
+
+export function encodeStockCard_SequenceStock(bits: BitBuffer, value: $.StockCard_SequenceStock, tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    const content = BerRuntime.buffer(contained);
+    const ripe = value.ripe;
+    const count = value.count;
+    BerRuntime.appendBoolean(content, (BerRuntime.CONTEXT + 0), ripe);
+    BerRuntime.appendInteger(content, (BerRuntime.CONTEXT + 1), count);
+    BerRuntime.appendConstructed(contained, 16, content);
+    BerRuntime.appendContained(bits, tag, contained);
+}
+
+export function decodeStockCard_ObjectIdentifierGrower(bits: BitBuffer,
+        tag: number): $.StockCard_ObjectIdentifierGrower {
+    const contained = BerRuntime.enterContained(bits, tag, "StockCard.ObjectIdentifierGrower");
+    const value = BerRuntime.consumeObjectIdentifier(contained, 6, false, "StockCard.ObjectIdentifierGrower");
+    BerRuntime.leave(contained, "StockCard.ObjectIdentifierGrower");
+    return value;
+}
+
+export function encodeStockCard_ObjectIdentifierGrower(bits: BitBuffer, value: $.StockCard_ObjectIdentifierGrower,
+        tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    BerRuntime.appendObjectIdentifier(contained, 6, value, false);
+    BerRuntime.appendContained(bits, tag, contained);
 }
 
 export const PalletCount: BerType<$.PalletCount> = {
@@ -211,6 +405,36 @@ export const PackedTag: BerType<$.PackedTag> = {
     encodeBer: (bits, value) => encodePackedTag(bits, value, 4),
 };
 
+export const PackedBox: BerType<$.PackedBox> = {
+    decodeBer: (bits) => decodePackedBox(bits, 4),
+    encodeBer: (bits, value) => encodePackedBox(bits, value, 4),
+};
+
+export const PackedBoxBits: BerType<$.PackedBoxBits> = {
+    decodeBer: (bits) => decodePackedBoxBits(bits, 3),
+    encodeBer: (bits, value) => encodePackedBoxBits(bits, value, 3),
+};
+
+export const PackedChoice: BerType<$.PackedChoice> = {
+    decodeBer: (bits) => decodePackedChoice(bits, 4),
+    encodeBer: (bits, value) => encodePackedChoice(bits, value, 4),
+};
+
+export const PackedNote: BerType<$.PackedNote> = {
+    decodeBer: (bits) => decodePackedNote(bits, 4),
+    encodeBer: (bits, value) => encodePackedNote(bits, value, 4),
+};
+
+export const PackedGrade: BerType<$.PackedGrade> = {
+    decodeBer: (bits) => decodePackedGrade(bits, 4),
+    encodeBer: (bits, value) => encodePackedGrade(bits, value, 4),
+};
+
+export const PackedGrades: BerType<$.PackedGrades> = {
+    decodeBer: (bits) => decodePackedGrades(bits, 16),
+    encodeBer: (bits, value) => encodePackedGrades(bits, value, 16),
+};
+
 export const SealedTag: BerType<$.SealedTag> = {
     decodeBer: (bits) => decodeSealedTag(bits, 4),
     encodeBer: (bits, value) => encodeSealedTag(bits, value, 4),
@@ -224,4 +448,19 @@ export const SealedOctets: BerType<$.SealedOctets> = {
 export const Shipment: BerType<$.Shipment> = {
     decodeBer: (bits) => decodeShipment(bits, 16),
     encodeBer: (bits, value) => encodeShipment(bits, value, 16),
+};
+
+export const StockCard: BerType<$.StockCard> = {
+    decodeBer: (bits) => decodeStockCard(bits, 16),
+    encodeBer: (bits, value) => encodeStockCard(bits, value, 16),
+};
+
+export const StockCard_SequenceStock: BerType<$.StockCard_SequenceStock> = {
+    decodeBer: (bits) => decodeStockCard_SequenceStock(bits, 4),
+    encodeBer: (bits, value) => encodeStockCard_SequenceStock(bits, value, 4),
+};
+
+export const StockCard_ObjectIdentifierGrower: BerType<$.StockCard_ObjectIdentifierGrower> = {
+    decodeBer: (bits) => decodeStockCard_ObjectIdentifierGrower(bits, 4),
+    encodeBer: (bits, value) => encodeStockCard_ObjectIdentifierGrower(bits, value, 4),
 };

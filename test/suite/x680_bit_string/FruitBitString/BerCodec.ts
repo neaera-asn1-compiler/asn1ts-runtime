@@ -48,6 +48,14 @@ export function encodeHeat(bits: BitBuffer, value: $.Heat, tag: number): void {
     BerRuntime.appendBitString(bits, tag, value, true);
 }
 
+export function decodeAroma(bits: BitBuffer, tag: number): $.Aroma {
+    return BerRuntime.consumeBitString(bits, tag, 0, "Aroma");
+}
+
+export function encodeAroma(bits: BitBuffer, value: $.Aroma, tag: number): void {
+    BerRuntime.appendBitString(bits, tag, value, true);
+}
+
 export function decodeFixedFlavor(bits: BitBuffer, tag: number): $.FixedFlavor {
     return BerRuntime.consumeBitString(bits, tag, 8, "FixedFlavor");
 }
@@ -197,6 +205,30 @@ export function encodeFlavorCard(bits: BitBuffer, value: $.FlavorCard, tag: numb
     BerRuntime.appendConstructed(bits, tag, content);
 }
 
+export function decodeAromaCard(bits: BitBuffer, tag: number): $.AromaCard {
+    const content = BerRuntime.enter(bits, tag, "AromaCard");
+    let aroma: $.Aroma = BitString.of(5, 4);
+    const next = BerRuntime.peekTag(content);
+    if (next == (BerRuntime.CONTEXT + 0)) {
+        aroma = BerRuntime.consumeBitString(content, (BerRuntime.CONTEXT + 0), 0, "Aroma");
+    }
+    const ripe = BerRuntime.consumeBoolean(content, (BerRuntime.CONTEXT + 1), "AromaCard.BooleanRipe");
+    BerRuntime.leave(content, "AromaCard");
+    return { aroma: aroma, ripe: ripe };
+}
+
+export function encodeAromaCard(bits: BitBuffer, value: $.AromaCard, tag: number): void {
+    const content = BerRuntime.buffer(bits);
+    const aroma = value.aroma ?? BitString.of(5, 4);
+    const ripe = value.ripe;
+    const aromaPresent = !same(aroma, BitString.of(5, 4));
+    if (aromaPresent) {
+        BerRuntime.appendBitString(content, (BerRuntime.CONTEXT + 0), aroma, true);
+    }
+    BerRuntime.appendBoolean(content, (BerRuntime.CONTEXT + 1), ripe);
+    BerRuntime.appendConstructed(bits, tag, content);
+}
+
 export const SeedMap: BerType<$.SeedMap> = {
     decodeBer: (bits) => decodeSeedMap(bits, 3),
     encodeBer: (bits, value) => encodeSeedMap(bits, value, 3),
@@ -210,6 +242,11 @@ export const Flavor: BerType<$.Flavor> = {
 export const Heat: BerType<$.Heat> = {
     decodeBer: (bits) => decodeHeat(bits, 3),
     encodeBer: (bits, value) => encodeHeat(bits, value, 3),
+};
+
+export const Aroma: BerType<$.Aroma> = {
+    decodeBer: (bits) => decodeAroma(bits, 3),
+    encodeBer: (bits, value) => encodeAroma(bits, value, 3),
 };
 
 export const FixedFlavor: BerType<$.FixedFlavor> = {
@@ -270,4 +307,9 @@ export const TwoSignals: BerType<$.TwoSignals> = {
 export const FlavorCard: BerType<$.FlavorCard> = {
     decodeBer: (bits) => decodeFlavorCard(bits, 16),
     encodeBer: (bits, value) => encodeFlavorCard(bits, value, 16),
+};
+
+export const AromaCard: BerType<$.AromaCard> = {
+    decodeBer: (bits) => decodeAromaCard(bits, 16),
+    encodeBer: (bits, value) => encodeAromaCard(bits, value, 16),
 };

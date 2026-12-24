@@ -59,6 +59,14 @@ export function encodeHeat(bits: BitBuffer, value: $.Heat): void {
     AperRuntime.appendBitString(bits, value, BOUNDS, true);
 }
 
+export function decodeAroma(bits: BitBuffer): $.Aroma {
+    return AperRuntime.consumeBitString(bits, BOUNDS);
+}
+
+export function encodeAroma(bits: BitBuffer, value: $.Aroma): void {
+    AperRuntime.appendBitString(bits, value, BOUNDS, true);
+}
+
 export function decodeFixedFlavor(bits: BitBuffer): $.FixedFlavor {
     return AperRuntime.consumeBitString(bits, BOUNDS_2);
 }
@@ -205,6 +213,27 @@ export function encodeFlavorCard(bits: BitBuffer, value: $.FlavorCard): void {
     }
 }
 
+export function decodeAromaCard(bits: BitBuffer): $.AromaCard {
+    const present_ = bits.consumeLong(1);
+    let aroma: $.Aroma = BitString.of(5, 4);
+    if ((present_ & 0x1) !== 0) {
+        aroma = AperRuntime.consumeBitString(bits, BOUNDS);
+    }
+    const ripe = bits.consumeBit();
+    return { aroma: aroma, ripe: ripe };
+}
+
+export function encodeAromaCard(bits: BitBuffer, value: $.AromaCard): void {
+    const aroma = value.aroma ?? BitString.of(5, 4);
+    const ripe = value.ripe;
+    const aromaPresent = !same(aroma, BitString.of(5, 4));
+    bits.append((aromaPresent ? 1 : 0), 1);
+    if (aromaPresent) {
+        AperRuntime.appendBitString(bits, aroma, BOUNDS, true);
+    }
+    bits.append((ripe ? 1 : 0), 1);
+}
+
 export const SeedMap: AperType<$.SeedMap> = {
     decodeAper: (bits) => decodeSeedMap(bits),
     encodeAper: (bits, value) => encodeSeedMap(bits, value),
@@ -218,6 +247,11 @@ export const Flavor: AperType<$.Flavor> = {
 export const Heat: AperType<$.Heat> = {
     decodeAper: (bits) => decodeHeat(bits),
     encodeAper: (bits, value) => encodeHeat(bits, value),
+};
+
+export const Aroma: AperType<$.Aroma> = {
+    decodeAper: (bits) => decodeAroma(bits),
+    encodeAper: (bits, value) => encodeAroma(bits, value),
 };
 
 export const FixedFlavor: AperType<$.FixedFlavor> = {
@@ -278,4 +312,9 @@ export const TwoSignals: AperType<$.TwoSignals> = {
 export const FlavorCard: AperType<$.FlavorCard> = {
     decodeAper: (bits) => decodeFlavorCard(bits),
     encodeAper: (bits, value) => encodeFlavorCard(bits, value),
+};
+
+export const AromaCard: AperType<$.AromaCard> = {
+    decodeAper: (bits) => decodeAromaCard(bits),
+    encodeAper: (bits, value) => encodeAromaCard(bits, value),
 };

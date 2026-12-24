@@ -25,4 +25,5 @@ import type { BitString } from "@neaeraconsulting/asn1ts-runtime";
 export type Heat = BitString;
 export const Heat = {
     mild: 0,
+    spicy: 9,
 } as const;

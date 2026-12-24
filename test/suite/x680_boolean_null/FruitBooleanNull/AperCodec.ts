@@ -107,6 +107,21 @@ export function encodeEmptyCrates(bits: BitBuffer, value: $.EmptyCrates): void {
     }
 }
 
+export function decodeLoosePits(bits: BitBuffer): $.LoosePits {
+    const list: null[] = [];
+    const count = AperRuntime.consumeLength(bits, BOUNDS);
+    for (let i = 0; i < count; i++) {
+        list.push(null);
+    }
+    return list;
+}
+
+export function encodeLoosePits(bits: BitBuffer, value: $.LoosePits): void {
+    AperRuntime.appendLength(bits, value.length, BOUNDS);
+    for (const item of value) {
+    }
+}
+
 export function decodeRipeChecks(bits: BitBuffer): $.RipeChecks {
     const list: boolean[] = [];
     let count = AperRuntime.consumeFragmentedLength(bits, BOUNDS_2);
@@ -151,6 +166,11 @@ export const BasketFlags: AperType<$.BasketFlags> = {
 export const EmptyCrates: AperType<$.EmptyCrates> = {
     decodeAper: (bits) => decodeEmptyCrates(bits),
     encodeAper: (bits, value) => encodeEmptyCrates(bits, value),
+};
+
+export const LoosePits: AperType<$.LoosePits> = {
+    decodeAper: (bits) => decodeLoosePits(bits),
+    encodeAper: (bits, value) => encodeLoosePits(bits, value),
 };
 
 export const RipeChecks: AperType<$.RipeChecks> = {

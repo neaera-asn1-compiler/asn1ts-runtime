@@ -112,6 +112,22 @@ export function encodeEmptyCrates(value: $.EmptyCrates): JsonValue {
     return array;
 }
 
+export function decodeLoosePits(json: JsonValue): $.LoosePits {
+    const list: null[] = [];
+    for (const item of JerRuntime.array(json, "LoosePits")) {
+        list.push(JerRuntime.nullValue(item, "LoosePits.NullItem"));
+    }
+    return list;
+}
+
+export function encodeLoosePits(value: $.LoosePits): JsonValue {
+    const array: JsonValue[] = [];
+    for (const item of value) {
+        array.push(null);
+    }
+    return array;
+}
+
 export function decodeRipeChecks(json: JsonValue): $.RipeChecks {
     const list: boolean[] = [];
     for (const item of JerRuntime.array(json, "RipeChecks")) {
@@ -137,5 +153,7 @@ export const AlwaysFresh: JerType<$.AlwaysFresh> = { decodeJer: decodeAlwaysFres
 export const BasketFlags: JerType<$.BasketFlags> = { decodeJer: decodeBasketFlags, encodeJer: encodeBasketFlags };
 
 export const EmptyCrates: JerType<$.EmptyCrates> = { decodeJer: decodeEmptyCrates, encodeJer: encodeEmptyCrates };
+
+export const LoosePits: JerType<$.LoosePits> = { decodeJer: decodeLoosePits, encodeJer: encodeLoosePits };
 
 export const RipeChecks: JerType<$.RipeChecks> = { decodeJer: decodeRipeChecks, encodeJer: encodeRipeChecks };

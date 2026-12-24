@@ -21,8 +21,11 @@
  *============================================================================*/
 
 import { JerRuntime, jsonObject, present, toHex } from "@neaeraconsulting/asn1ts-runtime";
-import type { JerType, JsonObject, JsonValue } from "@neaeraconsulting/asn1ts-runtime";
+import type { EnumItem, JerType, JsonObject, JsonValue } from "@neaeraconsulting/asn1ts-runtime";
 import type * as $ from "./index.ts";
+
+const PackedGrade_ITEMS = [{ name: "good", number: 0, extension: false },
+        { name: "best", number: 1, extension: false }] as readonly EnumItem[];
 
 export function decodePalletCount(json: JsonValue): $.PalletCount {
     return JerRuntime.long(json, "PalletCount");
@@ -113,6 +116,116 @@ export function encodePackedTag(value: $.PackedTag): JsonValue {
     return jsonObject(["containing", members]);
 }
 
+export function decodePackedBox(json: JsonValue): $.PackedBox {
+    const content = JerRuntime.contained(json, "PackedBox");
+    const members = JerRuntime.obj(content, "PackedBox");
+    let fruit: string | undefined = undefined;
+    const fruitJson = JerRuntime.member(members, "fruit");
+    if (fruitJson !== undefined) {
+        fruit = JerRuntime.string(fruitJson, "PackedBox.CharacterStringFruit");
+    }
+    const countJson = JerRuntime.required(members, "count", "PackedBox");
+    const count = JerRuntime.long(countJson, "PalletCount");
+    return present({ fruit: fruit, count: count });
+}
+
+export function encodePackedBox(value: $.PackedBox): JsonValue {
+    const fruit = value.fruit;
+    const count = value.count;
+    const fruitPresent = fruit !== undefined;
+    const members: JsonObject = new Map();
+    if (fruitPresent) {
+        members.set("fruit", fruit);
+    }
+    members.set("count", JerRuntime.number(count));
+    return jsonObject(["containing", members]);
+}
+
+export function decodePackedBoxBits(json: JsonValue): $.PackedBoxBits {
+    const content = JerRuntime.contained(json, "PackedBoxBits");
+    const members = JerRuntime.obj(content, "PackedBoxBits");
+    const ripeJson = JerRuntime.required(members, "ripe", "PackedBoxBits");
+    const ripe = JerRuntime.boolean(ripeJson, "PackedBoxBits.BooleanRipe");
+    const countJson = JerRuntime.required(members, "count", "PackedBoxBits");
+    const count = JerRuntime.long(countJson, "PalletCount");
+    return { ripe: ripe, count: count };
+}
+
+export function encodePackedBoxBits(value: $.PackedBoxBits): JsonValue {
+    const ripe = value.ripe;
+    const count = value.count;
+    const members: JsonObject = new Map();
+    members.set("ripe", ripe);
+    members.set("count", JerRuntime.number(count));
+    return jsonObject(["containing", members]);
+}
+
+export function decodePackedChoice(json: JsonValue): $.PackedChoice {
+    const content = JerRuntime.contained(json, "PackedChoice");
+    let value: $.PackedChoice;
+    const [name, member] = JerRuntime.single(content, "PackedChoice");
+    if (name === "count") {
+        value = { kind: "count", value: JerRuntime.long(member, "PalletCount") };
+    } else if (name === "ripe") {
+        value = { kind: "ripe", value: JerRuntime.boolean(member, "PackedChoice.BooleanRipe") };
+    } else {
+        throw JerRuntime.unknownAlternative(content, name, "PackedChoice");
+    }
+    return value;
+}
+
+export function encodePackedChoice(value: $.PackedChoice): JsonValue {
+    let json2: JsonValue;
+    switch (value.kind) {
+        case "count": {
+            json2 = jsonObject(["count", JerRuntime.number(value.value)]);
+            break;
+        }
+        case "ripe": {
+            json2 = jsonObject(["ripe", value.value]);
+            break;
+        }
+        default: {
+            throw new RangeError("An unknown alternative of PackedChoice can't be written");
+        }
+    }
+    return jsonObject(["containing", json2]);
+}
+
+export function decodePackedNote(json: JsonValue): $.PackedNote {
+    const content = JerRuntime.contained(json, "PackedNote");
+    return JerRuntime.string(content, "PackedNote");
+}
+
+export function encodePackedNote(value: $.PackedNote): JsonValue {
+    return jsonObject(["containing", value]);
+}
+
+export function decodePackedGrade(json: JsonValue): $.PackedGrade {
+    const content = JerRuntime.contained(json, "PackedGrade");
+    return JerRuntime.enumerated<$.PackedGrade>(content, PackedGrade_ITEMS, "PackedGrade");
+}
+
+export function encodePackedGrade(value: $.PackedGrade): JsonValue {
+    return jsonObject(["containing", value]);
+}
+
+export function decodePackedGrades(json: JsonValue): $.PackedGrades {
+    const list: $.PackedGrade[] = [];
+    for (const item of JerRuntime.array(json, "PackedGrades")) {
+        list.push(decodePackedGrade(item));
+    }
+    return list;
+}
+
+export function encodePackedGrades(value: $.PackedGrades): JsonValue {
+    const array: JsonValue[] = [];
+    for (const item of value) {
+        array.push(encodePackedGrade(item));
+    }
+    return array;
+}
+
 export function decodeSealedTag(json: JsonValue): $.SealedTag {
     return JerRuntime.octetString(json, "SealedTag");
 }
@@ -153,6 +266,58 @@ export function encodeShipment(value: $.Shipment): JsonValue {
     return members;
 }
 
+export function decodeStockCard(json: JsonValue): $.StockCard {
+    const members = JerRuntime.obj(json, "StockCard");
+    const stockJson = JerRuntime.required(members, "stock", "StockCard");
+    const stock = decodeStockCard_SequenceStock(stockJson);
+    let grower: $.StockCard_ObjectIdentifierGrower | undefined = undefined;
+    const growerJson = JerRuntime.member(members, "grower");
+    if (growerJson !== undefined) {
+        grower = decodeStockCard_ObjectIdentifierGrower(growerJson);
+    }
+    return present({ stock: stock, grower: grower });
+}
+
+export function encodeStockCard(value: $.StockCard): JsonValue {
+    const stock = value.stock;
+    const grower = value.grower;
+    const growerPresent = grower !== undefined;
+    const members: JsonObject = new Map();
+    members.set("stock", encodeStockCard_SequenceStock(stock));
+    if (growerPresent) {
+        members.set("grower", encodeStockCard_ObjectIdentifierGrower(grower));
+    }
+    return members;
+}
+
+export function decodeStockCard_SequenceStock(json: JsonValue): $.StockCard_SequenceStock {
+    const content = JerRuntime.contained(json, "StockCard.SequenceStock");
+    const members = JerRuntime.obj(content, "StockCard.SequenceStock");
+    const ripeJson = JerRuntime.required(members, "ripe", "StockCard.SequenceStock");
+    const ripe = JerRuntime.boolean(ripeJson, "StockCard.SequenceStock.BooleanRipe");
+    const countJson = JerRuntime.required(members, "count", "StockCard.SequenceStock");
+    const count = JerRuntime.long(countJson, "PalletCount");
+    return { ripe: ripe, count: count };
+}
+
+export function encodeStockCard_SequenceStock(value: $.StockCard_SequenceStock): JsonValue {
+    const ripe = value.ripe;
+    const count = value.count;
+    const members: JsonObject = new Map();
+    members.set("ripe", ripe);
+    members.set("count", JerRuntime.number(count));
+    return jsonObject(["containing", members]);
+}
+
+export function decodeStockCard_ObjectIdentifierGrower(json: JsonValue): $.StockCard_ObjectIdentifierGrower {
+    const content = JerRuntime.contained(json, "StockCard.ObjectIdentifierGrower");
+    return JerRuntime.objectIdentifier(content, false, "StockCard.ObjectIdentifierGrower");
+}
+
+export function encodeStockCard_ObjectIdentifierGrower(value: $.StockCard_ObjectIdentifierGrower): JsonValue {
+    return jsonObject(["containing", value]);
+}
+
 export const PalletCount: JerType<$.PalletCount> = { decodeJer: decodePalletCount, encodeJer: encodePalletCount };
 
 export const FullPallet: JerType<$.FullPallet> = { decodeJer: decodeFullPallet, encodeJer: encodeFullPallet };
@@ -171,8 +336,29 @@ export const PackedFullBits: JerType<$.PackedFullBits> =
 
 export const PackedTag: JerType<$.PackedTag> = { decodeJer: decodePackedTag, encodeJer: encodePackedTag };
 
+export const PackedBox: JerType<$.PackedBox> = { decodeJer: decodePackedBox, encodeJer: encodePackedBox };
+
+export const PackedBoxBits: JerType<$.PackedBoxBits> =
+        { decodeJer: decodePackedBoxBits, encodeJer: encodePackedBoxBits };
+
+export const PackedChoice: JerType<$.PackedChoice> = { decodeJer: decodePackedChoice, encodeJer: encodePackedChoice };
+
+export const PackedNote: JerType<$.PackedNote> = { decodeJer: decodePackedNote, encodeJer: encodePackedNote };
+
+export const PackedGrade: JerType<$.PackedGrade> = { decodeJer: decodePackedGrade, encodeJer: encodePackedGrade };
+
+export const PackedGrades: JerType<$.PackedGrades> = { decodeJer: decodePackedGrades, encodeJer: encodePackedGrades };
+
 export const SealedTag: JerType<$.SealedTag> = { decodeJer: decodeSealedTag, encodeJer: encodeSealedTag };
 
 export const SealedOctets: JerType<$.SealedOctets> = { decodeJer: decodeSealedOctets, encodeJer: encodeSealedOctets };
 
 export const Shipment: JerType<$.Shipment> = { decodeJer: decodeShipment, encodeJer: encodeShipment };
+
+export const StockCard: JerType<$.StockCard> = { decodeJer: decodeStockCard, encodeJer: encodeStockCard };
+
+export const StockCard_SequenceStock: JerType<$.StockCard_SequenceStock> =
+        { decodeJer: decodeStockCard_SequenceStock, encodeJer: encodeStockCard_SequenceStock };
+
+export const StockCard_ObjectIdentifierGrower: JerType<$.StockCard_ObjectIdentifierGrower> =
+        { decodeJer: decodeStockCard_ObjectIdentifierGrower, encodeJer: encodeStockCard_ObjectIdentifierGrower };

@@ -83,6 +83,18 @@ export function checkEmptyCrates(value: $.EmptyCrates, path: string, strict: boo
 
 export const EmptyCrates: Checked<$.EmptyCrates> = { name: "EmptyCrates", check: checkEmptyCrates };
 
+export const LoosePits_CONSTRAINT: Asn1Constraint = Constraints.size(Constraints.range(0, 10));
+
+export function asn1LoosePits(value: $.LoosePits): unknown {
+    return value;
+}
+
+export function checkLoosePits(value: $.LoosePits, path: string, strict: boolean, violations: string[]): void {
+    LoosePits_CONSTRAINT.check(asn1LoosePits(value), path, strict, violations);
+}
+
+export const LoosePits: Checked<$.LoosePits> = { name: "LoosePits", check: checkLoosePits };
+
 export function asn1RipeChecks(value: $.RipeChecks): unknown {
     return value;
 }

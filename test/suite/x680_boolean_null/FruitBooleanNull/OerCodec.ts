@@ -105,6 +105,21 @@ export function encodeEmptyCrates(bits: BitBuffer, value: $.EmptyCrates): void {
     }
 }
 
+export function decodeLoosePits(bits: BitBuffer): $.LoosePits {
+    const list: null[] = [];
+    const count = OerRuntime.consumeQuantity(bits);
+    for (let i = 0; i < count; i++) {
+        list.push(null);
+    }
+    return list;
+}
+
+export function encodeLoosePits(bits: BitBuffer, value: $.LoosePits): void {
+    OerRuntime.appendQuantity(bits, value.length);
+    for (const item of value) {
+    }
+}
+
 export function decodeRipeChecks(bits: BitBuffer): $.RipeChecks {
     const list: boolean[] = [];
     const count = OerRuntime.consumeQuantity(bits);
@@ -144,6 +159,11 @@ export const BasketFlags: OerType<$.BasketFlags> = {
 export const EmptyCrates: OerType<$.EmptyCrates> = {
     decodeOer: (bits) => decodeEmptyCrates(bits),
     encodeOer: (bits, value) => encodeEmptyCrates(bits, value),
+};
+
+export const LoosePits: OerType<$.LoosePits> = {
+    decodeOer: (bits) => decodeLoosePits(bits),
+    encodeOer: (bits, value) => encodeLoosePits(bits, value),
 };
 
 export const RipeChecks: OerType<$.RipeChecks> = {

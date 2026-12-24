@@ -107,6 +107,21 @@ export function encodeEmptyCrates(bits: BitBuffer, value: $.EmptyCrates): void {
     }
 }
 
+export function decodeLoosePits(bits: BitBuffer): $.LoosePits {
+    const list: null[] = [];
+    const count = bits.consumeLong(4);
+    for (let i = 0; i < count; i++) {
+        list.push(null);
+    }
+    return list;
+}
+
+export function encodeLoosePits(bits: BitBuffer, value: $.LoosePits): void {
+    UperRuntime.appendLength(bits, value.length, BOUNDS);
+    for (const item of value) {
+    }
+}
+
 export function decodeRipeChecks(bits: BitBuffer): $.RipeChecks {
     const list: boolean[] = [];
     let count = UperRuntime.consumeFragmentedLength(bits, BOUNDS_2);
@@ -151,6 +166,11 @@ export const BasketFlags: UperType<$.BasketFlags> = {
 export const EmptyCrates: UperType<$.EmptyCrates> = {
     decodeUper: (bits) => decodeEmptyCrates(bits),
     encodeUper: (bits, value) => encodeEmptyCrates(bits, value),
+};
+
+export const LoosePits: UperType<$.LoosePits> = {
+    decodeUper: (bits) => decodeLoosePits(bits),
+    encodeUper: (bits, value) => encodeLoosePits(bits, value),
 };
 
 export const RipeChecks: UperType<$.RipeChecks> = {

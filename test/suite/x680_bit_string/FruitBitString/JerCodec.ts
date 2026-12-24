@@ -48,6 +48,14 @@ export function encodeHeat(value: $.Heat): JsonValue {
     return JerRuntime.toBitStringOfAnySize(value);
 }
 
+export function decodeAroma(json: JsonValue): $.Aroma {
+    return JerRuntime.bitStringOfAnySize(json, "Aroma");
+}
+
+export function encodeAroma(value: $.Aroma): JsonValue {
+    return JerRuntime.toBitStringOfAnySize(value);
+}
+
 export function decodeFixedFlavor(json: JsonValue): $.FixedFlavor {
     return JerRuntime.bitString(json, 8, "FixedFlavor");
 }
@@ -196,11 +204,37 @@ export function encodeFlavorCard(value: $.FlavorCard): JsonValue {
     return members;
 }
 
+export function decodeAromaCard(json: JsonValue): $.AromaCard {
+    const members = JerRuntime.obj(json, "AromaCard");
+    let aroma: $.Aroma = BitString.of(5, 4);
+    const aromaJson = JerRuntime.member(members, "aroma");
+    if (aromaJson !== undefined) {
+        aroma = JerRuntime.bitStringOfAnySize(aromaJson, "Aroma");
+    }
+    const ripeJson = JerRuntime.required(members, "ripe", "AromaCard");
+    const ripe = JerRuntime.boolean(ripeJson, "AromaCard.BooleanRipe");
+    return { aroma: aroma, ripe: ripe };
+}
+
+export function encodeAromaCard(value: $.AromaCard): JsonValue {
+    const aroma = value.aroma ?? BitString.of(5, 4);
+    const ripe = value.ripe;
+    const aromaPresent = !same(aroma, BitString.of(5, 4));
+    const members: JsonObject = new Map();
+    if (aromaPresent) {
+        members.set("aroma", JerRuntime.toBitStringOfAnySize(aroma));
+    }
+    members.set("ripe", ripe);
+    return members;
+}
+
 export const SeedMap: JerType<$.SeedMap> = { decodeJer: decodeSeedMap, encodeJer: encodeSeedMap };
 
 export const Flavor: JerType<$.Flavor> = { decodeJer: decodeFlavor, encodeJer: encodeFlavor };
 
 export const Heat: JerType<$.Heat> = { decodeJer: decodeHeat, encodeJer: encodeHeat };
+
+export const Aroma: JerType<$.Aroma> = { decodeJer: decodeAroma, encodeJer: encodeAroma };
 
 export const FixedFlavor: JerType<$.FixedFlavor> = { decodeJer: decodeFixedFlavor, encodeJer: encodeFixedFlavor };
 
@@ -227,3 +261,5 @@ export const FixedSignal: JerType<$.FixedSignal> = { decodeJer: decodeFixedSigna
 export const TwoSignals: JerType<$.TwoSignals> = { decodeJer: decodeTwoSignals, encodeJer: encodeTwoSignals };
 
 export const FlavorCard: JerType<$.FlavorCard> = { decodeJer: decodeFlavorCard, encodeJer: encodeFlavorCard };
+
+export const AromaCard: JerType<$.AromaCard> = { decodeJer: decodeAromaCard, encodeJer: encodeAromaCard };

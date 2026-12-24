@@ -167,6 +167,9 @@ TYPES.set("FruitBooleanNull.Basket-Flags", { name: "FruitBooleanNull.Basket-Flag
 TYPES.set("FruitBooleanNull.Empty-Crates", { name: "FruitBooleanNull.Empty-Crates", uper: m0_UperCodec.EmptyCrates,
         oer: m0_OerCodec.EmptyCrates, ber: m0_BerCodec.EmptyCrates, aper: m0_AperCodec.EmptyCrates,
         jer: m0_JerCodec.EmptyCrates, checked: m0_Checks.EmptyCrates });
+TYPES.set("FruitBooleanNull.Loose-Pits", { name: "FruitBooleanNull.Loose-Pits", uper: m0_UperCodec.LoosePits,
+        oer: m0_OerCodec.LoosePits, ber: m0_BerCodec.LoosePits, aper: m0_AperCodec.LoosePits,
+        jer: m0_JerCodec.LoosePits, checked: m0_Checks.LoosePits });
 TYPES.set("FruitBooleanNull.Ripe-Checks", { name: "FruitBooleanNull.Ripe-Checks", uper: m0_UperCodec.RipeChecks,
         oer: m0_OerCodec.RipeChecks, ber: m0_BerCodec.RipeChecks, aper: m0_AperCodec.RipeChecks,
         jer: m0_JerCodec.RipeChecks, checked: m0_Checks.RipeChecks });

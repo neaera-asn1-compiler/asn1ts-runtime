@@ -23,6 +23,7 @@
 export * from "./SeedMap.ts";
 export * from "./Flavor.ts";
 export * from "./Heat.ts";
+export * from "./Aroma.ts";
 export * from "./FixedFlavor.ts";
 export * from "./RangedFlavor.ts";
 export * from "./EmptyBits.ts";
@@ -35,3 +36,4 @@ export * from "./PitBitsAtLeast.ts";
 export * from "./FixedSignal.ts";
 export * from "./TwoSignals.ts";
 export * from "./FlavorCard.ts";
+export * from "./AromaCard.ts";

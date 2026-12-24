@@ -35,6 +35,14 @@ main	FruitBooleanNull	Empty-Crates	upper-bound	uper	A0	[null,null,null,null,null
 main	FruitBooleanNull	Empty-Crates	upper-bound	aper	A0	[null,null,null,null,null,null,null,null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10; X.697 26, 28
 main	FruitBooleanNull	Empty-Crates	upper-bound	oer	010A	[null,null,null,null,null,null,null,null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10; X.697 26, 28
 main	FruitBooleanNull	Empty-Crates	upper-bound	der	30140500050005000500050005000500050005000500	[null,null,null,null,null,null,null,null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10; X.697 26, 28
+main	FruitBooleanNull	Loose-Pits	empty	uper	00	[]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 30
+main	FruitBooleanNull	Loose-Pits	empty	aper	00	[]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 30
+main	FruitBooleanNull	Loose-Pits	empty	oer	0100	[]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 30
+main	FruitBooleanNull	Loose-Pits	empty	der	3100	[]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 30
+main	FruitBooleanNull	Loose-Pits	three	uper	30	[null,null,null]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 26, 30
+main	FruitBooleanNull	Loose-Pits	three	aper	30	[null,null,null]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 26, 30
+main	FruitBooleanNull	Loose-Pits	three	oer	0103	[null,null,null]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 26, 30
+main	FruitBooleanNull	Loose-Pits	three	der	3106050005000500	[null,null,null]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 26, 30
 main	FruitBooleanNull	Ripe-Checks	two	uper	0280	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10; X.697 20, 28
 main	FruitBooleanNull	Ripe-Checks	two	aper	0280	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10; X.697 20, 28
 main	FruitBooleanNull	Ripe-Checks	two	oer	0102FF00	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10; X.697 20, 28
