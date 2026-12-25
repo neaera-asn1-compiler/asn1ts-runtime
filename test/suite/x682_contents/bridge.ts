@@ -195,6 +195,15 @@ TYPES.set("FruitContents.Packed-Grade", { name: "FruitContents.Packed-Grade", up
 TYPES.set("FruitContents.Packed-Grades", { name: "FruitContents.Packed-Grades", uper: m0_UperCodec.PackedGrades,
         oer: m0_OerCodec.PackedGrades, ber: m0_BerCodec.PackedGrades, aper: m0_AperCodec.PackedGrades,
         jer: m0_JerCodec.PackedGrades, checked: m0_Checks.PackedGrades });
+TYPES.set("FruitContents.Relabeled-Box", { name: "FruitContents.Relabeled-Box", uper: m0_UperCodec.RelabeledBox,
+        oer: m0_OerCodec.RelabeledBox, ber: m0_BerCodec.RelabeledBox, aper: m0_AperCodec.RelabeledBox,
+        jer: m0_JerCodec.RelabeledBox, checked: m0_Checks.RelabeledBox });
+TYPES.set("FruitContents.Packed-Tags", { name: "FruitContents.Packed-Tags", uper: m0_UperCodec.PackedTags,
+        oer: m0_OerCodec.PackedTags, ber: m0_BerCodec.PackedTags, aper: m0_AperCodec.PackedTags,
+        jer: m0_JerCodec.PackedTags, checked: m0_Checks.PackedTags });
+TYPES.set("FruitContents.Twice-Packed", { name: "FruitContents.Twice-Packed", uper: m0_UperCodec.TwicePacked,
+        oer: m0_OerCodec.TwicePacked, ber: m0_BerCodec.TwicePacked, aper: m0_AperCodec.TwicePacked,
+        jer: m0_JerCodec.TwicePacked, checked: m0_Checks.TwicePacked });
 TYPES.set("FruitContents.Sealed-Tag", { name: "FruitContents.Sealed-Tag", uper: m0_UperCodec.SealedTag,
         oer: m0_OerCodec.SealedTag, ber: m0_BerCodec.SealedTag, aper: m0_AperCodec.SealedTag,
         jer: m0_JerCodec.SealedTag, checked: m0_Checks.SealedTag });

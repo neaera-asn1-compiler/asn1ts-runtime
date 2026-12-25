@@ -264,6 +264,92 @@ export function encodePackedGrades(bits: BitBuffer, value: $.PackedGrades, tag: 
     BerRuntime.appendConstructed(bits, tag, content);
 }
 
+export function decodeRelabeledBox(bits: BitBuffer, tag: number): $.RelabeledBox {
+    const contained = BerRuntime.enterContained(bits, tag, "RelabeledBox");
+    const content = BerRuntime.enter(contained, 16, "RelabeledBox");
+    let fruit: string | undefined = undefined;
+    const next = BerRuntime.peekTag(content);
+    if (next == (BerRuntime.CONTEXT + 0)) {
+        fruit = BerRuntime.consumeText(content, (BerRuntime.CONTEXT + 0), "PackedBox.CharacterStringFruit");
+    }
+    const count = BerRuntime.consumeInteger(content, (BerRuntime.CONTEXT + 1), "PalletCount");
+    BerRuntime.leave(content, "RelabeledBox");
+    const value = present({ fruit: fruit, count: count });
+    BerRuntime.leave(contained, "RelabeledBox");
+    return value;
+}
+
+export function encodeRelabeledBox(bits: BitBuffer, value: $.RelabeledBox, tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    const content = BerRuntime.buffer(contained);
+    const fruit = value.fruit;
+    const count = value.count;
+    const fruitPresent = fruit !== undefined;
+    if (fruitPresent) {
+        BerRuntime.appendText(content, (BerRuntime.CONTEXT + 0), fruit);
+    }
+    BerRuntime.appendInteger(content, (BerRuntime.CONTEXT + 1), count);
+    BerRuntime.appendConstructed(contained, 16, content);
+    BerRuntime.appendContained(bits, tag, contained);
+}
+
+export function decodePackedTags(bits: BitBuffer, tag: number): $.PackedTags {
+    const content = BerRuntime.enter(bits, tag, "PackedTags");
+    const list: $.PackedTags_SequenceItem[] = [];
+    while (!content.isEmpty) {
+        list.push(decodePackedTags_SequenceItem(content, 4));
+    }
+    return list;
+}
+
+export function encodePackedTags(bits: BitBuffer, value: $.PackedTags, tag: number): void {
+    const content = BerRuntime.buffer(bits);
+    for (const item of value) {
+        encodePackedTags_SequenceItem(content, item, 4);
+    }
+    BerRuntime.appendConstructed(bits, tag, content);
+}
+
+export function decodePackedTags_SequenceItem(bits: BitBuffer, tag: number): $.PackedTags_SequenceItem {
+    const contained = BerRuntime.enterContained(bits, tag, "PackedTags.SequenceItem");
+    const content = BerRuntime.enter(contained, 16, "PackedTags.SequenceItem");
+    const fruit = BerRuntime.consumeText(content, (BerRuntime.CONTEXT + 0), "PalletTag.CharacterStringFruit");
+    const count = BerRuntime.consumeInteger(content, (BerRuntime.CONTEXT + 1), "PalletCount");
+    BerRuntime.leave(content, "PackedTags.SequenceItem");
+    const value = { fruit: fruit, count: count };
+    BerRuntime.leave(contained, "PackedTags.SequenceItem");
+    return value;
+}
+
+export function encodePackedTags_SequenceItem(bits: BitBuffer, value: $.PackedTags_SequenceItem, tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    const content = BerRuntime.buffer(contained);
+    const fruit = value.fruit;
+    const count = value.count;
+    BerRuntime.appendText(content, (BerRuntime.CONTEXT + 0), fruit);
+    BerRuntime.appendInteger(content, (BerRuntime.CONTEXT + 1), count);
+    BerRuntime.appendConstructed(contained, 16, content);
+    BerRuntime.appendContained(bits, tag, contained);
+}
+
+export function decodeTwicePacked(bits: BitBuffer, tag: number): $.TwicePacked {
+    const contained = BerRuntime.enterContained(bits, tag, "TwicePacked");
+    const contained2 = BerRuntime.enterContained(contained, 4, "TwicePacked");
+    const value = BerRuntime.consumeInteger(contained2, 2, "TwicePacked");
+    BerRuntime.leave(contained2, "TwicePacked");
+    const value2 = value;
+    BerRuntime.leave(contained, "TwicePacked");
+    return value2;
+}
+
+export function encodeTwicePacked(bits: BitBuffer, value: $.TwicePacked, tag: number): void {
+    const contained = BerRuntime.buffer(bits);
+    const contained2 = BerRuntime.buffer(contained);
+    BerRuntime.appendInteger(contained2, 2, value);
+    BerRuntime.appendContained(contained, 4, contained2);
+    BerRuntime.appendContained(bits, tag, contained);
+}
+
 export function decodeSealedTag(bits: BitBuffer, tag: number): $.SealedTag {
     return BerRuntime.consumeOctetString(bits, tag, "SealedTag");
 }
@@ -433,6 +519,26 @@ export const PackedGrade: BerType<$.PackedGrade> = {
 export const PackedGrades: BerType<$.PackedGrades> = {
     decodeBer: (bits) => decodePackedGrades(bits, 16),
     encodeBer: (bits, value) => encodePackedGrades(bits, value, 16),
+};
+
+export const RelabeledBox: BerType<$.RelabeledBox> = {
+    decodeBer: (bits) => decodeRelabeledBox(bits, 4),
+    encodeBer: (bits, value) => encodeRelabeledBox(bits, value, 4),
+};
+
+export const PackedTags: BerType<$.PackedTags> = {
+    decodeBer: (bits) => decodePackedTags(bits, 16),
+    encodeBer: (bits, value) => encodePackedTags(bits, value, 16),
+};
+
+export const PackedTags_SequenceItem: BerType<$.PackedTags_SequenceItem> = {
+    decodeBer: (bits) => decodePackedTags_SequenceItem(bits, 4),
+    encodeBer: (bits, value) => encodePackedTags_SequenceItem(bits, value, 4),
+};
+
+export const TwicePacked: BerType<$.TwicePacked> = {
+    decodeBer: (bits) => decodeTwicePacked(bits, 4),
+    encodeBer: (bits, value) => encodeTwicePacked(bits, value, 4),
 };
 
 export const SealedTag: BerType<$.SealedTag> = {

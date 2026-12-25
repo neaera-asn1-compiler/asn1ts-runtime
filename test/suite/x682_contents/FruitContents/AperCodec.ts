@@ -245,6 +245,82 @@ export function encodePackedGrades(bits: BitBuffer, value: $.PackedGrades): void
     }
 }
 
+export function decodeRelabeledBox(bits: BitBuffer): $.RelabeledBox {
+    const content = AperRuntime.consumeOpenType(bits);
+    const present_ = content.consumeLong(1);
+    let fruit: string | undefined = undefined;
+    if ((present_ & 0x1) !== 0) {
+        fruit = AperRuntime.consumeKnownMultiplier(content, BOUNDS_3, 8, null);
+    }
+    const count = AperRuntime.consumeInteger(content, BOUNDS);
+    return present({ fruit: fruit, count: count });
+}
+
+export function encodeRelabeledBox(bits: BitBuffer, value: $.RelabeledBox): void {
+    const content = new BitBuffer();
+    const fruit = value.fruit;
+    const count = value.count;
+    const fruitPresent = fruit !== undefined;
+    content.append((fruitPresent ? 1 : 0), 1);
+    if (fruitPresent) {
+        AperRuntime.appendKnownMultiplier(content, fruit, BOUNDS_3, 8, ALPHABET, false,
+                "PackedBox.CharacterStringFruit");
+    }
+    AperRuntime.appendInteger(content, count, BOUNDS, "PalletCount");
+    AperRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedTags(bits: BitBuffer): $.PackedTags {
+    const list: $.PackedTags_SequenceItem[] = [];
+    let count = AperRuntime.consumeFragmentedLength(bits, BOUNDS_4);
+    let i = 0;
+    while (i < count) {
+        list.push(decodePackedTags_SequenceItem(bits));
+        i++;
+        count += AperRuntime.consumeFragment(bits, i, count);
+    }
+    return list;
+}
+
+export function encodePackedTags(bits: BitBuffer, value: $.PackedTags): void {
+    AperRuntime.appendFragmentedLength(bits, value.length, BOUNDS_4);
+    let written = 0;
+    for (const item of value) {
+        encodePackedTags_SequenceItem(bits, item);
+        AperRuntime.appendFragment(bits, ++written, value.length);
+    }
+}
+
+export function decodePackedTags_SequenceItem(bits: BitBuffer): $.PackedTags_SequenceItem {
+    const content = AperRuntime.consumeOpenType(bits);
+    const fruit = AperRuntime.consumeKnownMultiplier(content, BOUNDS_3, 8, null);
+    const count = AperRuntime.consumeInteger(content, BOUNDS);
+    return { fruit: fruit, count: count };
+}
+
+export function encodePackedTags_SequenceItem(bits: BitBuffer, value: $.PackedTags_SequenceItem): void {
+    const content = new BitBuffer();
+    const fruit = value.fruit;
+    const count = value.count;
+    AperRuntime.appendKnownMultiplier(content, fruit, BOUNDS_3, 8, ALPHABET, false, "PalletTag.CharacterStringFruit");
+    AperRuntime.appendInteger(content, count, BOUNDS, "PalletCount");
+    AperRuntime.appendOpenType(bits, content);
+}
+
+export function decodeTwicePacked(bits: BitBuffer): $.TwicePacked {
+    const content = AperRuntime.consumeOpenType(bits);
+    const content2 = AperRuntime.consumeOpenType(content);
+    return AperRuntime.consumeInteger(content2, BOUNDS);
+}
+
+export function encodeTwicePacked(bits: BitBuffer, value: $.TwicePacked): void {
+    const content = new BitBuffer();
+    const content2 = new BitBuffer();
+    AperRuntime.appendInteger(content2, value, BOUNDS, "TwicePacked");
+    AperRuntime.appendOpenType(content, content2);
+    AperRuntime.appendOpenType(bits, content);
+}
+
 export function decodeSealedTag(bits: BitBuffer): $.SealedTag {
     return AperRuntime.consumeOctetString(bits, BOUNDS_4);
 }
@@ -399,6 +475,26 @@ export const PackedGrade: AperType<$.PackedGrade> = {
 export const PackedGrades: AperType<$.PackedGrades> = {
     decodeAper: (bits) => decodePackedGrades(bits),
     encodeAper: (bits, value) => encodePackedGrades(bits, value),
+};
+
+export const RelabeledBox: AperType<$.RelabeledBox> = {
+    decodeAper: (bits) => decodeRelabeledBox(bits),
+    encodeAper: (bits, value) => encodeRelabeledBox(bits, value),
+};
+
+export const PackedTags: AperType<$.PackedTags> = {
+    decodeAper: (bits) => decodePackedTags(bits),
+    encodeAper: (bits, value) => encodePackedTags(bits, value),
+};
+
+export const PackedTags_SequenceItem: AperType<$.PackedTags_SequenceItem> = {
+    decodeAper: (bits) => decodePackedTags_SequenceItem(bits),
+    encodeAper: (bits, value) => encodePackedTags_SequenceItem(bits, value),
+};
+
+export const TwicePacked: AperType<$.TwicePacked> = {
+    decodeAper: (bits) => decodeTwicePacked(bits),
+    encodeAper: (bits, value) => encodeTwicePacked(bits, value),
 };
 
 export const SealedTag: AperType<$.SealedTag> = {

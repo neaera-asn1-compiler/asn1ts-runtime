@@ -231,6 +231,77 @@ export function encodePackedGrades(bits: BitBuffer, value: $.PackedGrades): void
     }
 }
 
+export function decodeRelabeledBox(bits: BitBuffer): $.RelabeledBox {
+    const content = OerRuntime.consumeOpenType(bits);
+    const preamble = content.consumeLong(8);
+    let fruit: string | undefined = undefined;
+    if ((preamble & 0x80) !== 0) {
+        fruit = OerRuntime.consumeIa5(content, -1);
+    }
+    const count = OerRuntime.consumeInteger(content, false, 1);
+    return present({ fruit: fruit, count: count });
+}
+
+export function encodeRelabeledBox(bits: BitBuffer, value: $.RelabeledBox): void {
+    const content = new BitBuffer();
+    const fruit = value.fruit;
+    const count = value.count;
+    const fruitPresent = fruit !== undefined;
+    content.append((fruitPresent ? 1 : 0), 1);
+    content.append(0, 7);
+    if (fruitPresent) {
+        OerRuntime.appendIa5(content, fruit, -1, "PackedBox.CharacterStringFruit");
+    }
+    OerRuntime.appendInteger(content, count, false, 1, "PalletCount");
+    OerRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedTags(bits: BitBuffer): $.PackedTags {
+    const list: $.PackedTags_SequenceItem[] = [];
+    const count = OerRuntime.consumeQuantity(bits);
+    for (let i = 0; i < count; i++) {
+        list.push(decodePackedTags_SequenceItem(bits));
+    }
+    return list;
+}
+
+export function encodePackedTags(bits: BitBuffer, value: $.PackedTags): void {
+    OerRuntime.appendQuantity(bits, value.length);
+    for (const item of value) {
+        encodePackedTags_SequenceItem(bits, item);
+    }
+}
+
+export function decodePackedTags_SequenceItem(bits: BitBuffer): $.PackedTags_SequenceItem {
+    const content = OerRuntime.consumeOpenType(bits);
+    const fruit = OerRuntime.consumeIa5(content, -1);
+    const count = OerRuntime.consumeInteger(content, false, 1);
+    return { fruit: fruit, count: count };
+}
+
+export function encodePackedTags_SequenceItem(bits: BitBuffer, value: $.PackedTags_SequenceItem): void {
+    const content = new BitBuffer();
+    const fruit = value.fruit;
+    const count = value.count;
+    OerRuntime.appendIa5(content, fruit, -1, "PalletTag.CharacterStringFruit");
+    OerRuntime.appendInteger(content, count, false, 1, "PalletCount");
+    OerRuntime.appendOpenType(bits, content);
+}
+
+export function decodeTwicePacked(bits: BitBuffer): $.TwicePacked {
+    const content = OerRuntime.consumeOpenType(bits);
+    const content2 = OerRuntime.consumeOpenType(content);
+    return OerRuntime.consumeInteger(content2, false, 1);
+}
+
+export function encodeTwicePacked(bits: BitBuffer, value: $.TwicePacked): void {
+    const content = new BitBuffer();
+    const content2 = new BitBuffer();
+    OerRuntime.appendInteger(content2, value, false, 1, "TwicePacked");
+    OerRuntime.appendOpenType(content, content2);
+    OerRuntime.appendOpenType(bits, content);
+}
+
 export function decodeSealedTag(bits: BitBuffer): $.SealedTag {
     return OerRuntime.consumeOctetString(bits, -1);
 }
@@ -387,6 +458,26 @@ export const PackedGrade: OerType<$.PackedGrade> = {
 export const PackedGrades: OerType<$.PackedGrades> = {
     decodeOer: (bits) => decodePackedGrades(bits),
     encodeOer: (bits, value) => encodePackedGrades(bits, value),
+};
+
+export const RelabeledBox: OerType<$.RelabeledBox> = {
+    decodeOer: (bits) => decodeRelabeledBox(bits),
+    encodeOer: (bits, value) => encodeRelabeledBox(bits, value),
+};
+
+export const PackedTags: OerType<$.PackedTags> = {
+    decodeOer: (bits) => decodePackedTags(bits),
+    encodeOer: (bits, value) => encodePackedTags(bits, value),
+};
+
+export const PackedTags_SequenceItem: OerType<$.PackedTags_SequenceItem> = {
+    decodeOer: (bits) => decodePackedTags_SequenceItem(bits),
+    encodeOer: (bits, value) => encodePackedTags_SequenceItem(bits, value),
+};
+
+export const TwicePacked: OerType<$.TwicePacked> = {
+    decodeOer: (bits) => decodeTwicePacked(bits),
+    encodeOer: (bits, value) => encodeTwicePacked(bits, value),
 };
 
 export const SealedTag: OerType<$.SealedTag> = {

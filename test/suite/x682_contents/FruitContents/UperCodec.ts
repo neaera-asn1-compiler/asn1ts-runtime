@@ -245,6 +245,82 @@ export function encodePackedGrades(bits: BitBuffer, value: $.PackedGrades): void
     }
 }
 
+export function decodeRelabeledBox(bits: BitBuffer): $.RelabeledBox {
+    const content = UperRuntime.consumeOpenType(bits);
+    const present_ = content.consumeLong(1);
+    let fruit: string | undefined = undefined;
+    if ((present_ & 0x1) !== 0) {
+        fruit = UperRuntime.consumeCharacters(content, (content.consumeLong(3) + 1), 7, null);
+    }
+    const count = content.consumeLong(3);
+    return present({ fruit: fruit, count: count });
+}
+
+export function encodeRelabeledBox(bits: BitBuffer, value: $.RelabeledBox): void {
+    const content = new BitBuffer();
+    const fruit = value.fruit;
+    const count = value.count;
+    const fruitPresent = fruit !== undefined;
+    content.append((fruitPresent ? 1 : 0), 1);
+    if (fruitPresent) {
+        UperRuntime.appendKnownMultiplier(content, fruit, BOUNDS_3, 7, ALPHABET, false,
+                "PackedBox.CharacterStringFruit");
+    }
+    UperRuntime.appendInteger(content, count, BOUNDS, "PalletCount");
+    UperRuntime.appendOpenType(bits, content);
+}
+
+export function decodePackedTags(bits: BitBuffer): $.PackedTags {
+    const list: $.PackedTags_SequenceItem[] = [];
+    let count = UperRuntime.consumeFragmentedLength(bits, BOUNDS_4);
+    let i = 0;
+    while (i < count) {
+        list.push(decodePackedTags_SequenceItem(bits));
+        i++;
+        count += UperRuntime.consumeFragment(bits, i, count);
+    }
+    return list;
+}
+
+export function encodePackedTags(bits: BitBuffer, value: $.PackedTags): void {
+    UperRuntime.appendFragmentedLength(bits, value.length, BOUNDS_4);
+    let written = 0;
+    for (const item of value) {
+        encodePackedTags_SequenceItem(bits, item);
+        UperRuntime.appendFragment(bits, ++written, value.length);
+    }
+}
+
+export function decodePackedTags_SequenceItem(bits: BitBuffer): $.PackedTags_SequenceItem {
+    const content = UperRuntime.consumeOpenType(bits);
+    const fruit = UperRuntime.consumeCharacters(content, (content.consumeLong(3) + 1), 7, null);
+    const count = content.consumeLong(3);
+    return { fruit: fruit, count: count };
+}
+
+export function encodePackedTags_SequenceItem(bits: BitBuffer, value: $.PackedTags_SequenceItem): void {
+    const content = new BitBuffer();
+    const fruit = value.fruit;
+    const count = value.count;
+    UperRuntime.appendKnownMultiplier(content, fruit, BOUNDS_3, 7, ALPHABET, false, "PalletTag.CharacterStringFruit");
+    UperRuntime.appendInteger(content, count, BOUNDS, "PalletCount");
+    UperRuntime.appendOpenType(bits, content);
+}
+
+export function decodeTwicePacked(bits: BitBuffer): $.TwicePacked {
+    const content = UperRuntime.consumeOpenType(bits);
+    const content2 = UperRuntime.consumeOpenType(content);
+    return content2.consumeLong(3);
+}
+
+export function encodeTwicePacked(bits: BitBuffer, value: $.TwicePacked): void {
+    const content = new BitBuffer();
+    const content2 = new BitBuffer();
+    UperRuntime.appendInteger(content2, value, BOUNDS, "TwicePacked");
+    UperRuntime.appendOpenType(content, content2);
+    UperRuntime.appendOpenType(bits, content);
+}
+
 export function decodeSealedTag(bits: BitBuffer): $.SealedTag {
     return UperRuntime.consumeOctetString(bits, BOUNDS_4);
 }
@@ -399,6 +475,26 @@ export const PackedGrade: UperType<$.PackedGrade> = {
 export const PackedGrades: UperType<$.PackedGrades> = {
     decodeUper: (bits) => decodePackedGrades(bits),
     encodeUper: (bits, value) => encodePackedGrades(bits, value),
+};
+
+export const RelabeledBox: UperType<$.RelabeledBox> = {
+    decodeUper: (bits) => decodeRelabeledBox(bits),
+    encodeUper: (bits, value) => encodeRelabeledBox(bits, value),
+};
+
+export const PackedTags: UperType<$.PackedTags> = {
+    decodeUper: (bits) => decodePackedTags(bits),
+    encodeUper: (bits, value) => encodePackedTags(bits, value),
+};
+
+export const PackedTags_SequenceItem: UperType<$.PackedTags_SequenceItem> = {
+    decodeUper: (bits) => decodePackedTags_SequenceItem(bits),
+    encodeUper: (bits, value) => encodePackedTags_SequenceItem(bits, value),
+};
+
+export const TwicePacked: UperType<$.TwicePacked> = {
+    decodeUper: (bits) => decodeTwicePacked(bits),
+    encodeUper: (bits, value) => encodeTwicePacked(bits, value),
 };
 
 export const SealedTag: UperType<$.SealedTag> = {

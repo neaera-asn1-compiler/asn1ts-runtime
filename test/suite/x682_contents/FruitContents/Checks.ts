@@ -209,6 +209,60 @@ export function checkPackedGrades(value: $.PackedGrades, path: string, strict: b
 
 export const PackedGrades: Checked<$.PackedGrades> = { name: "PackedGrades", check: checkPackedGrades };
 
+export function asn1RelabeledBox(value: $.RelabeledBox): unknown {
+    return Constraints.structure(false, () => [
+        Constraints.member("fruit", value.fruit, true),
+        Constraints.member("count", value.count),
+    ]);
+}
+
+export function checkRelabeledBox(value: $.RelabeledBox, path: string, strict: boolean, violations: string[]): void {
+    if (value.fruit !== undefined) CONSTRAINT_FRUIT.check(value.fruit, `${path}.fruit`, strict, violations);
+    checkPalletCount(value.count, `${path}.count`, strict, violations);
+}
+
+export const RelabeledBox: Checked<$.RelabeledBox> = { name: "RelabeledBox", check: checkRelabeledBox };
+
+export function asn1PackedTags(value: $.PackedTags): unknown {
+    return value.map((item) => asn1PackedTags_SequenceItem(item));
+}
+
+export function checkPackedTags(value: $.PackedTags, path: string, strict: boolean, violations: string[]): void {
+    value.forEach((item, i) => {
+        checkPackedTags_SequenceItem(item, `${path}[${i}]`, strict, violations);
+    });
+}
+
+export const PackedTags: Checked<$.PackedTags> = { name: "PackedTags", check: checkPackedTags };
+
+export function asn1PackedTags_SequenceItem(value: $.PackedTags_SequenceItem): unknown {
+    return Constraints.structure(false, () => [
+        Constraints.member("fruit", value.fruit),
+        Constraints.member("count", value.count),
+    ]);
+}
+
+export function checkPackedTags_SequenceItem(value: $.PackedTags_SequenceItem, path: string, strict: boolean,
+        violations: string[]): void {
+    CONSTRAINT_FRUIT.check(value.fruit, `${path}.fruit`, strict, violations);
+    checkPalletCount(value.count, `${path}.count`, strict, violations);
+}
+
+export const PackedTags_SequenceItem: Checked<$.PackedTags_SequenceItem> =
+        { name: "SequenceItem", check: checkPackedTags_SequenceItem };
+
+export const TwicePacked_CONSTRAINT: Asn1Constraint = Constraints.includes("PackedCount", () => PackedCount_CONSTRAINT);
+
+export function asn1TwicePacked(value: $.TwicePacked): unknown {
+    return value;
+}
+
+export function checkTwicePacked(value: $.TwicePacked, path: string, strict: boolean, violations: string[]): void {
+    TwicePacked_CONSTRAINT.check(asn1TwicePacked(value), path, strict, violations);
+}
+
+export const TwicePacked: Checked<$.TwicePacked> = { name: "TwicePacked", check: checkTwicePacked };
+
 export function asn1SealedTag(value: $.SealedTag): unknown {
     return value;
 }

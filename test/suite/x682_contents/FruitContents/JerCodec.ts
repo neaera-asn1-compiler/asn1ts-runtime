@@ -226,6 +226,76 @@ export function encodePackedGrades(value: $.PackedGrades): JsonValue {
     return array;
 }
 
+export function decodeRelabeledBox(json: JsonValue): $.RelabeledBox {
+    const content = JerRuntime.contained(json, "RelabeledBox");
+    const members = JerRuntime.obj(content, "RelabeledBox");
+    let fruit: string | undefined = undefined;
+    const fruitJson = JerRuntime.member(members, "fruit");
+    if (fruitJson !== undefined) {
+        fruit = JerRuntime.string(fruitJson, "PackedBox.CharacterStringFruit");
+    }
+    const countJson = JerRuntime.required(members, "count", "RelabeledBox");
+    const count = JerRuntime.long(countJson, "PalletCount");
+    return present({ fruit: fruit, count: count });
+}
+
+export function encodeRelabeledBox(value: $.RelabeledBox): JsonValue {
+    const fruit = value.fruit;
+    const count = value.count;
+    const fruitPresent = fruit !== undefined;
+    const members: JsonObject = new Map();
+    if (fruitPresent) {
+        members.set("fruit", fruit);
+    }
+    members.set("count", JerRuntime.number(count));
+    return jsonObject(["containing", members]);
+}
+
+export function decodePackedTags(json: JsonValue): $.PackedTags {
+    const list: $.PackedTags_SequenceItem[] = [];
+    for (const item of JerRuntime.array(json, "PackedTags")) {
+        list.push(decodePackedTags_SequenceItem(item));
+    }
+    return list;
+}
+
+export function encodePackedTags(value: $.PackedTags): JsonValue {
+    const array: JsonValue[] = [];
+    for (const item of value) {
+        array.push(encodePackedTags_SequenceItem(item));
+    }
+    return array;
+}
+
+export function decodePackedTags_SequenceItem(json: JsonValue): $.PackedTags_SequenceItem {
+    const content = JerRuntime.contained(json, "PackedTags.SequenceItem");
+    const members = JerRuntime.obj(content, "PackedTags.SequenceItem");
+    const fruitJson = JerRuntime.required(members, "fruit", "PackedTags.SequenceItem");
+    const fruit = JerRuntime.string(fruitJson, "PalletTag.CharacterStringFruit");
+    const countJson = JerRuntime.required(members, "count", "PackedTags.SequenceItem");
+    const count = JerRuntime.long(countJson, "PalletCount");
+    return { fruit: fruit, count: count };
+}
+
+export function encodePackedTags_SequenceItem(value: $.PackedTags_SequenceItem): JsonValue {
+    const fruit = value.fruit;
+    const count = value.count;
+    const members: JsonObject = new Map();
+    members.set("fruit", fruit);
+    members.set("count", JerRuntime.number(count));
+    return jsonObject(["containing", members]);
+}
+
+export function decodeTwicePacked(json: JsonValue): $.TwicePacked {
+    const content = JerRuntime.contained(json, "TwicePacked");
+    const content2 = JerRuntime.contained(content, "TwicePacked");
+    return JerRuntime.long(content2, "TwicePacked");
+}
+
+export function encodeTwicePacked(value: $.TwicePacked): JsonValue {
+    return jsonObject(["containing", jsonObject(["containing", JerRuntime.number(value)])]);
+}
+
 export function decodeSealedTag(json: JsonValue): $.SealedTag {
     return JerRuntime.octetString(json, "SealedTag");
 }
@@ -348,6 +418,15 @@ export const PackedNote: JerType<$.PackedNote> = { decodeJer: decodePackedNote, 
 export const PackedGrade: JerType<$.PackedGrade> = { decodeJer: decodePackedGrade, encodeJer: encodePackedGrade };
 
 export const PackedGrades: JerType<$.PackedGrades> = { decodeJer: decodePackedGrades, encodeJer: encodePackedGrades };
+
+export const RelabeledBox: JerType<$.RelabeledBox> = { decodeJer: decodeRelabeledBox, encodeJer: encodeRelabeledBox };
+
+export const PackedTags: JerType<$.PackedTags> = { decodeJer: decodePackedTags, encodeJer: encodePackedTags };
+
+export const PackedTags_SequenceItem: JerType<$.PackedTags_SequenceItem> =
+        { decodeJer: decodePackedTags_SequenceItem, encodeJer: encodePackedTags_SequenceItem };
+
+export const TwicePacked: JerType<$.TwicePacked> = { decodeJer: decodeTwicePacked, encodeJer: encodeTwicePacked };
 
 export const SealedTag: JerType<$.SealedTag> = { decodeJer: decodeSealedTag, encodeJer: encodeSealedTag };
 
