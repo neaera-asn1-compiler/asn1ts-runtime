@@ -222,6 +222,17 @@ export class BitBuffer {
     return toHex(this.toByteArray());
   }
 
+  /**
+   * All that is left, which has to be whole octets: the contents of a string with an open type of no known
+   * type.
+   */
+  consumeContents(): BitBuffer {
+    if ((this.length & 7) !== 0) {
+      throw new RangeError(`A string that contains an open type has ${this.length} bits, not whole octets`);
+    }
+    return this.consume(this.length);
+  }
+
   private need(numberOfBits: number): void {
     if (!(numberOfBits >= 0 && numberOfBits <= this.length)) {
       throw new RangeError(`There are ${this.length} bits and ${numberOfBits} are needed`);

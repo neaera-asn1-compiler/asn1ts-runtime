@@ -306,6 +306,33 @@ export const JerRuntime = {
     return jsonObject(["value", value.toHex()], ["length", JsonNumber.of(value.size)]);
   },
 
+  /**
+   * The octets of a string that contains an open type of no known type: an OCTET STRING as hex (X.697 25.3), or
+   * a BIT STRING as an object with the hex and the number of bits (24.3), which are whole octets.
+   */
+  contents(json: JsonValue, bits: boolean, type: string): Uint8Array {
+    if (!bits) return JerRuntime.octetString(json, type);
+    const value = JerRuntime.bitStringOfAnySize(json, type);
+    if (value.size % 8 !== 0) throw new JerException(`${type} has ${value.size} bits, not whole octets`, json);
+    return value.toByteArray();
+  },
+
+  /** As contents, or null for JSON that isn't the octets of a string, eg an object with containing. */
+  contentsOrNull(json: JsonValue, bits: boolean): Uint8Array | null {
+    const hex = !bits ? json : isJsonObject(json) && json.size === 2 && json.has("length") ? json.get("value") : null;
+    if (typeof hex !== "string") return null;
+    try {
+      const octets = JerRuntime.contents(json, bits, "");
+      return octets.length * 2 === hex.length ? octets : null;
+    } catch {
+      return null;
+    }
+  },
+
+  toContents(value: Uint8Array, bits: boolean): JsonValue {
+    return bits ? JerRuntime.toBitStringOfAnySize(new BitString(value, value.length * 8)) : toHex(value);
+  },
+
   // The JER encoding instructions (X.697 14 to 19)
 
   /** An item of an ENUMERATED by the string that a TEXT instruction gives it, the texts in the order of items (X.697 22.2) */
