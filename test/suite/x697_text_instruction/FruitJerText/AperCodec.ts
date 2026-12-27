@@ -27,9 +27,9 @@ import type * as $ from "./index.ts";
 const Ripeness_ROOT = ["unripe", "ripe", "over-ripe"] as readonly $.Ripeness[];
 const Ripeness_NUMBERS = { unripe: 0, ripe: 1, "over-ripe": 2 } as Record<$.Ripeness, number>;
 const Skin_ROOT = ["smooth", "fuzzy"] as readonly $.Skin[];
-const Skin_ADDITIONS = ["waxy"] as readonly $.Skin[];
+const Skin_ADDITIONS = ["waxy", "$unknown"] as readonly $.Skin[];
 const Skin_NUMBERS = { smooth: 0, fuzzy: 1, waxy: 0 } as Record<$.Skin, number>;
-const Skin_EXTENSIONS = { smooth: false, fuzzy: false, waxy: true } as Record<$.Skin, boolean>;
+const Skin_EXTENSIONS = { smooth: false, fuzzy: false, waxy: true, $unknown: true } as Record<$.Skin, boolean>;
 
 export function decodeRipeness(bits: BitBuffer): $.Ripeness {
     return AperRuntime.item(Ripeness_ROOT, bits.consumeLong(2), "Ripeness");
@@ -47,7 +47,7 @@ export function decodeSkin(bits: BitBuffer): $.Skin {
 export function encodeSkin(bits: BitBuffer, value: $.Skin): void {
     if (Skin_EXTENSIONS[value]) {
         bits.append(1, 1);
-        AperRuntime.appendNormallySmallWholeNumber(bits, Skin_NUMBERS[value]);
+        AperRuntime.appendNormallySmallWholeNumber(bits, Skin_NUMBERS[AperRuntime.known(value, "Skin")]);
     } else {
         bits.append(0, 1);
         bits.append(Skin_NUMBERS[value], 1);

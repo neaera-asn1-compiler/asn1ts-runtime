@@ -125,6 +125,18 @@ main	FruitEnumerated	Stall-Sign	sample-full	oer	E0020A0109	{"color":"red","grade
 main	FruitEnumerated	Stall-Sign	sample-full	der	300C80010281010A820101830109	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations; X.690 8.9.2, 8.4; X.697 27.3.2, 22.2
 decode-only	FruitEnumerated	Color	long-form	oer	8102	"red"	X.696 11.4 note 2, 31.5
 decode-only	FruitEnumerated	Color	long-form-two-octets	oer	820002	"red"	X.696 11.4 note 2, 31.5
+decode-only	FruitEnumerated	Peel	unknown-item	uper	80		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1
+decode-only	FruitEnumerated	Peel	unknown-item	aper	80		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1
+decode-only	FruitEnumerated	Peel	unknown-item	oer	02		X.680 6, 7.2, 52.1; X.696 11.3
+decode-only	FruitEnumerated	Peel	unknown-item	ber	0A0102		X.680 6, 7.2, 52.1; X.690 8.4
+decode-only	FruitEnumerated	Season	unknown-item	uper	82		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1
+decode-only	FruitEnumerated	Season	unknown-item	aper	82		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1
+decode-only	FruitEnumerated	Season	unknown-item	oer	08		X.680 6, 7.2, 52.1; X.696 11.3
+decode-only	FruitEnumerated	Season	unknown-item	ber	0A0108		X.680 6, 7.2, 52.1; X.690 8.4
+decode-only	FruitEnumerated	Stall-Sign	unknown-item	uper	1040		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1, 19
+decode-only	FruitEnumerated	Stall-Sign	unknown-item	aper	1040		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1, 19
+decode-only	FruitEnumerated	Stall-Sign	unknown-item	oer	0008		X.680 6, 7.2, 52.1; X.696 11.3, 16
+decode-only	FruitEnumerated	Stall-Sign	unknown-item	ber	3003820108		X.680 6, 7.2, 52.1; X.690 8.4, 8.9
 reject	FruitEnumerated	Color	index-3	uper	C0		X.691 14.2, 11.5.6
 reject	FruitEnumerated	Color	number-3	oer	03		X.696 11.1; X.680 20
 reject	FruitEnumerated	Color	number-3	ber	0A0103		X.690 8.4; X.680 20

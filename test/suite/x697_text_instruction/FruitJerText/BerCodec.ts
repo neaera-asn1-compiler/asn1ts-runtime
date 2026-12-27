@@ -28,7 +28,8 @@ const Ripeness_ITEMS = [{ name: "unripe", number: 0, extension: false }, { name:
         { name: "over-ripe", number: 2, extension: false }] as readonly EnumItem[];
 const Ripeness_VALUES = { unripe: 0, ripe: 1, "over-ripe": 2 } as Record<$.Ripeness, number>;
 const Skin_ITEMS = [{ name: "smooth", number: 0, extension: false }, { name: "fuzzy", number: 1, extension: false },
-        { name: "waxy", number: 2, extension: true }] as readonly EnumItem[];
+        { name: "waxy", number: 2, extension: true },
+        { name: "$unknown", number: -2147483648, extension: true }] as readonly EnumItem[];
 const Skin_VALUES = { smooth: 0, fuzzy: 1, waxy: 2 } as Record<$.Skin, number>;
 
 export function decodeRipeness(bits: BitBuffer, tag: number): $.Ripeness {
@@ -44,7 +45,7 @@ export function decodeSkin(bits: BitBuffer, tag: number): $.Skin {
 }
 
 export function encodeSkin(bits: BitBuffer, value: $.Skin, tag: number): void {
-    BerRuntime.appendEnumerated(bits, tag, Skin_VALUES[value]);
+    BerRuntime.appendEnumerated(bits, tag, Skin_VALUES[BerRuntime.known(value, "Skin")]);
 }
 
 export const Ripeness: BerType<$.Ripeness> = {

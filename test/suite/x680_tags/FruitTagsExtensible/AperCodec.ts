@@ -25,9 +25,9 @@ import type { AperType } from "@neaeraconsulting/asn1ts-runtime";
 import type * as $ from "./index.ts";
 
 const Glass_ROOT = ["clear", "amber"] as readonly $.Glass[];
-const Glass_ADDITIONS = [] as readonly $.Glass[];
+const Glass_ADDITIONS = ["$unknown"] as readonly $.Glass[];
 const Glass_NUMBERS = { clear: 0, amber: 1 } as Record<$.Glass, number>;
-const Glass_EXTENSIONS = { clear: false, amber: false } as Record<$.Glass, boolean>;
+const Glass_EXTENSIONS = { clear: false, amber: false, $unknown: true } as Record<$.Glass, boolean>;
 
 export function decodeJar(bits: BitBuffer): $.Jar {
     const extensions = bits.consumeBit();
@@ -98,7 +98,7 @@ export function decodeGlass(bits: BitBuffer): $.Glass {
 export function encodeGlass(bits: BitBuffer, value: $.Glass): void {
     if (Glass_EXTENSIONS[value]) {
         bits.append(1, 1);
-        AperRuntime.appendNormallySmallWholeNumber(bits, Glass_NUMBERS[value]);
+        AperRuntime.appendNormallySmallWholeNumber(bits, Glass_NUMBERS[AperRuntime.known(value, "Glass")]);
     } else {
         bits.append(0, 1);
         bits.append(Glass_NUMBERS[value], 1);

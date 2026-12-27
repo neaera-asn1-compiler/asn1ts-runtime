@@ -18,7 +18,7 @@
 import { BitBuffer, hexToBytes, toHex } from "./bit-buffer.ts";
 import { Asn1Real, Reals } from "./reals.ts";
 import { TimeValue } from "./times.ts";
-import { BitString, type EnumItem, ObjectIdentifiers, Octets, fromUtf8, item, safeNumber, ucsCharacter, unsupported, utf8 } from "./values.ts";
+import { BitString, type EnumItem, ObjectIdentifiers, Octets, fromUtf8, item, known, safeNumber, ucsCharacter, unknownItem, unsupported, utf8 } from "./values.ts";
 
 /** What reads and writes the values of a type in BER: the generated codec of the type. */
 export interface BerType<T> {
@@ -493,12 +493,14 @@ export const BerRuntime = {
   // X.690 8.4: the value of the item as an INTEGER
   consumeEnumerated<T extends string>(bits: BitBuffer, tag: number, items: readonly EnumItem[], type: string): T {
     const number = BerRuntime.consumeInteger(bits, tag, type);
-    const found = items.find((it) => it.number === number);
+    const found = items.find((it) => it.number === number) ?? unknownItem(items);
     if (found === undefined) {
       throw new RangeError(`${type} has no item with the value ${number}`);
     }
     return found.name as T;
   },
+
+  known,
 
   appendEnumerated(bits: BitBuffer, tag: number, number: number): void {
     BerRuntime.appendInteger(bits, tag, number);

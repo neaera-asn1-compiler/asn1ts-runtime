@@ -180,6 +180,21 @@ export interface EnumItem {
   readonly extension: boolean;
 }
 
+/** What an item that a later version added to an extensible ENUMERATED is read as.  No identifier has a $. */
+export const UNKNOWN_ITEM = "$unknown";
+
+/** The last of the items of an ENUMERATED if it is the one for an unknown item, which an extensible type has. */
+export function unknownItem(items: readonly EnumItem[]): EnumItem | undefined {
+  const last = items[items.length - 1];
+  return last?.name === UNKNOWN_ITEM ? last : undefined;
+}
+
+/** An item to write, which an unknown one can't be. */
+export function known<T extends string>(value: T, type: string): T {
+  if (value === UNKNOWN_ITEM) throw new RangeError(`An unknown item of ${type} can't be written`);
+  return value;
+}
+
 /** A number as a number, which it has to be exactly. */
 export function safeNumber(value: bigint, what: string): number {
   if (value > BigInt(Number.MAX_SAFE_INTEGER) || value < BigInt(Number.MIN_SAFE_INTEGER)) {
@@ -413,9 +428,14 @@ export function present<T extends object>(value: T): T {
   return value;
 }
 
-/** The item of a list by its number, which has to be one of its items. */
+/**
+ * The item of a list by its number, which has to be one of its items.  A number past the additions of an
+ * ENUMERATED is of an item that a later version added.
+ */
 export function item<T>(items: readonly T[], index: number, type: string): T {
   if (index < 0 || index >= items.length) {
+    const last = items[items.length - 1];
+    if (index > 0 && last === UNKNOWN_ITEM) return last;
     throw new RangeError(`${type} has no item ${index}`);
   }
   return items[index]!;

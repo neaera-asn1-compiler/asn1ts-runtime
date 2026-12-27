@@ -28,7 +28,8 @@ const Ripeness_ITEMS = [{ name: "unripe", number: 0, extension: false }, { name:
         { name: "over-ripe", number: 2, extension: false }] as readonly EnumItem[];
 const Ripeness_TEXTS = ["green", "RIPE", "OVER-RIPE"] as readonly string[];
 const Skin_ITEMS = [{ name: "smooth", number: 0, extension: false }, { name: "fuzzy", number: 1, extension: false },
-        { name: "waxy", number: 2, extension: true }] as readonly EnumItem[];
+        { name: "waxy", number: 2, extension: true },
+        { name: "$unknown", number: -2147483648, extension: true }] as readonly EnumItem[];
 const Skin_TEXTS = ["Smooth", "Fuzz", "waxy"] as readonly string[];
 
 export function decodeRipeness(json: JsonValue): $.Ripeness {
@@ -44,7 +45,7 @@ export function decodeSkin(json: JsonValue): $.Skin {
 }
 
 export function encodeSkin(value: $.Skin): JsonValue {
-    return JerRuntime.toEnumeratedText(value, Skin_ITEMS, Skin_TEXTS);
+    return JerRuntime.toEnumeratedText(JerRuntime.known(value, "Skin"), Skin_ITEMS, Skin_TEXTS);
 }
 
 export const Ripeness: JerType<$.Ripeness> = { decodeJer: decodeRipeness, encodeJer: encodeRipeness };

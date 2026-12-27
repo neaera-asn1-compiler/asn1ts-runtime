@@ -35,23 +35,24 @@ const OnlyKiwi_NUMBERS = { kiwi: 0 } as Record<$.OnlyKiwi, number>;
 const Warehouse_ROOT = ["south", "east", "west", "north"] as readonly $.Warehouse[];
 const Warehouse_NUMBERS = { north: 3, south: 0, east: 1, west: 2 } as Record<$.Warehouse, number>;
 const Peel_ROOT = ["thin", "thick"] as readonly $.Peel[];
-const Peel_ADDITIONS = [] as readonly $.Peel[];
+const Peel_ADDITIONS = ["$unknown"] as readonly $.Peel[];
 const Peel_NUMBERS = { thin: 0, thick: 1 } as Record<$.Peel, number>;
-const Peel_EXTENSIONS = { thin: false, thick: false } as Record<$.Peel, boolean>;
+const Peel_EXTENSIONS = { thin: false, thick: false, $unknown: true } as Record<$.Peel, boolean>;
 const Season_ROOT = ["spring", "summer"] as readonly $.Season[];
-const Season_ADDITIONS = ["autumn", "winter"] as readonly $.Season[];
+const Season_ADDITIONS = ["autumn", "winter", "$unknown"] as readonly $.Season[];
 const Season_NUMBERS = { spring: 0, summer: 1, autumn: 0, winter: 1 } as Record<$.Season, number>;
-const Season_EXTENSIONS = { spring: false, summer: false, autumn: true, winter: true } as Record<$.Season, boolean>;
+const Season_EXTENSIONS =
+        { spring: false, summer: false, autumn: true, winter: true, $unknown: true } as Record<$.Season, boolean>;
 const BoxSize_ROOT = ["small", "large"] as readonly $.BoxSize[];
-const BoxSize_ADDITIONS = ["medium"] as readonly $.BoxSize[];
+const BoxSize_ADDITIONS = ["medium", "$unknown"] as readonly $.BoxSize[];
 const BoxSize_NUMBERS = { small: 0, large: 1, medium: 0 } as Record<$.BoxSize, number>;
-const BoxSize_EXTENSIONS = { small: false, large: false, medium: true } as Record<$.BoxSize, boolean>;
+const BoxSize_EXTENSIONS = { small: false, large: false, medium: true, $unknown: true } as Record<$.BoxSize, boolean>;
 const Varietal_ROOT = ["v0"] as readonly $.Varietal[];
 const Varietal_ADDITIONS = ["a1", "a2", "a3", "a4", "a5", "a6", "a7", "a8", "a9", "a10", "a11", "a12", "a13", "a14",
         "a15", "a16", "a17", "a18", "a19", "a20", "a21", "a22", "a23", "a24", "a25", "a26", "a27", "a28", "a29", "a30",
         "a31", "a32", "a33", "a34", "a35", "a36", "a37", "a38", "a39", "a40", "a41", "a42", "a43", "a44", "a45", "a46",
         "a47", "a48", "a49", "a50", "a51", "a52", "a53", "a54", "a55", "a56", "a57", "a58", "a59", "a60", "a61", "a62",
-        "a63", "a64", "a65", "a66", "a67"] as readonly $.Varietal[];
+        "a63", "a64", "a65", "a66", "a67", "$unknown"] as readonly $.Varietal[];
 const Varietal_NUMBERS = { v0: 0, a1: 0, a2: 1, a3: 2, a4: 3, a5: 4, a6: 5, a7: 6, a8: 7, a9: 8, a10: 9, a11: 10,
         a12: 11, a13: 12, a14: 13, a15: 14, a16: 15, a17: 16, a18: 17, a19: 18, a20: 19, a21: 20, a22: 21, a23: 22,
         a24: 23, a25: 24, a26: 25, a27: 26, a28: 27, a29: 28, a30: 29, a31: 30, a32: 31, a33: 32, a34: 33, a35: 34,
@@ -64,8 +65,8 @@ const Varietal_EXTENSIONS = { v0: false, a1: true, a2: true, a3: true, a4: true,
         a29: true, a30: true, a31: true, a32: true, a33: true, a34: true, a35: true, a36: true, a37: true, a38: true,
         a39: true, a40: true, a41: true, a42: true, a43: true, a44: true, a45: true, a46: true, a47: true, a48: true,
         a49: true, a50: true, a51: true, a52: true, a53: true, a54: true, a55: true, a56: true, a57: true, a58: true,
-        a59: true, a60: true, a61: true, a62: true, a63: true, a64: true, a65: true, a66: true,
-        a67: true } as Record<$.Varietal, boolean>;
+        a59: true, a60: true, a61: true, a62: true, a63: true, a64: true, a65: true, a66: true, a67: true,
+        $unknown: true } as Record<$.Varietal, boolean>;
 const WarmColor_ROOT = ["green", "yellow", "red"] as readonly $.WarmColor[];
 const WarmColor_NUMBERS = { green: 0, yellow: 1, red: 2 } as Record<$.WarmColor, number>;
 
@@ -117,7 +118,7 @@ export function decodePeel(bits: BitBuffer): $.Peel {
 export function encodePeel(bits: BitBuffer, value: $.Peel): void {
     if (Peel_EXTENSIONS[value]) {
         bits.append(1, 1);
-        AperRuntime.appendNormallySmallWholeNumber(bits, Peel_NUMBERS[value]);
+        AperRuntime.appendNormallySmallWholeNumber(bits, Peel_NUMBERS[AperRuntime.known(value, "Peel")]);
     } else {
         bits.append(0, 1);
         bits.append(Peel_NUMBERS[value], 1);
@@ -132,7 +133,7 @@ export function decodeSeason(bits: BitBuffer): $.Season {
 export function encodeSeason(bits: BitBuffer, value: $.Season): void {
     if (Season_EXTENSIONS[value]) {
         bits.append(1, 1);
-        AperRuntime.appendNormallySmallWholeNumber(bits, Season_NUMBERS[value]);
+        AperRuntime.appendNormallySmallWholeNumber(bits, Season_NUMBERS[AperRuntime.known(value, "Season")]);
     } else {
         bits.append(0, 1);
         bits.append(Season_NUMBERS[value], 1);
@@ -147,7 +148,7 @@ export function decodeBoxSize(bits: BitBuffer): $.BoxSize {
 export function encodeBoxSize(bits: BitBuffer, value: $.BoxSize): void {
     if (BoxSize_EXTENSIONS[value]) {
         bits.append(1, 1);
-        AperRuntime.appendNormallySmallWholeNumber(bits, BoxSize_NUMBERS[value]);
+        AperRuntime.appendNormallySmallWholeNumber(bits, BoxSize_NUMBERS[AperRuntime.known(value, "BoxSize")]);
     } else {
         bits.append(0, 1);
         bits.append(BoxSize_NUMBERS[value], 1);
@@ -162,7 +163,7 @@ export function decodeVarietal(bits: BitBuffer): $.Varietal {
 export function encodeVarietal(bits: BitBuffer, value: $.Varietal): void {
     if (Varietal_EXTENSIONS[value]) {
         bits.append(1, 1);
-        AperRuntime.appendNormallySmallWholeNumber(bits, Varietal_NUMBERS[value]);
+        AperRuntime.appendNormallySmallWholeNumber(bits, Varietal_NUMBERS[AperRuntime.known(value, "Varietal")]);
     } else {
         bits.append(0, 1);
         bits.append(Varietal_NUMBERS[value], 0);
@@ -216,7 +217,7 @@ export function encodeStallSign(bits: BitBuffer, value: $.StallSign): void {
     }
     if (Season_EXTENSIONS[season]) {
         bits.append(1, 1);
-        AperRuntime.appendNormallySmallWholeNumber(bits, Season_NUMBERS[season]);
+        AperRuntime.appendNormallySmallWholeNumber(bits, Season_NUMBERS[AperRuntime.known(season, "Season")]);
     } else {
         bits.append(0, 1);
         bits.append(Season_NUMBERS[season], 1);
@@ -224,7 +225,7 @@ export function encodeStallSign(bits: BitBuffer, value: $.StallSign): void {
     if (sizePresent) {
         if (BoxSize_EXTENSIONS[size]) {
             bits.append(1, 1);
-            AperRuntime.appendNormallySmallWholeNumber(bits, BoxSize_NUMBERS[size]);
+            AperRuntime.appendNormallySmallWholeNumber(bits, BoxSize_NUMBERS[AperRuntime.known(size, "BoxSize")]);
         } else {
             bits.append(0, 1);
             bits.append(BoxSize_NUMBERS[size], 1);

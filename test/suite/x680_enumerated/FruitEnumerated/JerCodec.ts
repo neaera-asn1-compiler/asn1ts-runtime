@@ -36,48 +36,49 @@ const OnlyKiwi_ITEMS = [{ name: "kiwi", number: 0, extension: false }] as readon
 const Warehouse_ITEMS = [{ name: "north", number: 1000, extension: false },
         { name: "south", number: -1000, extension: false }, { name: "east", number: 127, extension: false },
         { name: "west", number: 128, extension: false }] as readonly EnumItem[];
-const Peel_ITEMS = [{ name: "thin", number: 0, extension: false },
-        { name: "thick", number: 1, extension: false }] as readonly EnumItem[];
+const Peel_ITEMS = [{ name: "thin", number: 0, extension: false }, { name: "thick", number: 1, extension: false },
+        { name: "$unknown", number: -2147483648, extension: true }] as readonly EnumItem[];
 const Season_ITEMS = [{ name: "spring", number: 0, extension: false }, { name: "summer", number: 1, extension: false },
-        { name: "autumn", number: 2, extension: true },
-        { name: "winter", number: 7, extension: true }] as readonly EnumItem[];
+        { name: "autumn", number: 2, extension: true }, { name: "winter", number: 7, extension: true },
+        { name: "$unknown", number: -2147483648, extension: true }] as readonly EnumItem[];
 const BoxSize_ITEMS = [{ name: "small", number: 1, extension: false }, { name: "large", number: 9, extension: false },
-        { name: "medium", number: 5, extension: true }] as readonly EnumItem[];
-const Varietal_ITEMS =
-        [{ name: "v0", number: 0, extension: false }, { name: "a1", number: 1, extension: true }, { name: "a2",
-        number: 2, extension: true }, { name: "a3", number: 3, extension: true }, { name: "a4", number: 4,
-        extension: true }, { name: "a5", number: 5, extension: true }, { name: "a6", number: 6,
-        extension: true }, { name: "a7", number: 7, extension: true }, { name: "a8", number: 8,
-        extension: true }, { name: "a9", number: 9, extension: true }, { name: "a10", number: 10,
-        extension: true }, { name: "a11", number: 11, extension: true }, { name: "a12", number: 12,
-        extension: true }, { name: "a13", number: 13, extension: true }, { name: "a14", number: 14,
-        extension: true }, { name: "a15", number: 15, extension: true }, { name: "a16", number: 16,
-        extension: true }, { name: "a17", number: 17, extension: true }, { name: "a18", number: 18,
-        extension: true }, { name: "a19", number: 19, extension: true }, { name: "a20", number: 20,
-        extension: true }, { name: "a21", number: 21, extension: true }, { name: "a22", number: 22,
-        extension: true }, { name: "a23", number: 23, extension: true }, { name: "a24", number: 24,
-        extension: true }, { name: "a25", number: 25, extension: true }, { name: "a26", number: 26,
-        extension: true }, { name: "a27", number: 27, extension: true }, { name: "a28", number: 28,
-        extension: true }, { name: "a29", number: 29, extension: true }, { name: "a30", number: 30,
-        extension: true }, { name: "a31", number: 31, extension: true }, { name: "a32", number: 32,
-        extension: true }, { name: "a33", number: 33, extension: true }, { name: "a34", number: 34,
-        extension: true }, { name: "a35", number: 35, extension: true }, { name: "a36", number: 36,
-        extension: true }, { name: "a37", number: 37, extension: true }, { name: "a38", number: 38,
-        extension: true }, { name: "a39", number: 39, extension: true }, { name: "a40", number: 40,
-        extension: true }, { name: "a41", number: 41, extension: true }, { name: "a42", number: 42,
-        extension: true }, { name: "a43", number: 43, extension: true }, { name: "a44", number: 44,
-        extension: true }, { name: "a45", number: 45, extension: true }, { name: "a46", number: 46,
-        extension: true }, { name: "a47", number: 47, extension: true }, { name: "a48", number: 48,
-        extension: true }, { name: "a49", number: 49, extension: true }, { name: "a50", number: 50,
-        extension: true }, { name: "a51", number: 51, extension: true }, { name: "a52", number: 52,
-        extension: true }, { name: "a53", number: 53, extension: true }, { name: "a54", number: 54,
-        extension: true }, { name: "a55", number: 55, extension: true }, { name: "a56", number: 56,
-        extension: true }, { name: "a57", number: 57, extension: true }, { name: "a58", number: 58,
-        extension: true }, { name: "a59", number: 59, extension: true }, { name: "a60", number: 60,
-        extension: true }, { name: "a61", number: 61, extension: true }, { name: "a62", number: 62,
-        extension: true }, { name: "a63", number: 63, extension: true }, { name: "a64", number: 64,
-        extension: true }, { name: "a65", number: 65, extension: true }, { name: "a66", number: 66,
-        extension: true }, { name: "a67", number: 67, extension: true }] as readonly EnumItem[];
+        { name: "medium", number: 5, extension: true },
+        { name: "$unknown", number: -2147483648, extension: true }] as readonly EnumItem[];
+const Varietal_ITEMS = [{ name: "v0", number: 0, extension: false }, { name: "a1", number: 1, extension: true },
+        { name: "a2", number: 2, extension: true }, { name: "a3", number: 3, extension: true },
+        { name: "a4", number: 4, extension: true }, { name: "a5", number: 5, extension: true },
+        { name: "a6", number: 6, extension: true }, { name: "a7", number: 7, extension: true },
+        { name: "a8", number: 8, extension: true }, { name: "a9", number: 9, extension: true },
+        { name: "a10", number: 10, extension: true }, { name: "a11", number: 11, extension: true },
+        { name: "a12", number: 12, extension: true }, { name: "a13", number: 13, extension: true },
+        { name: "a14", number: 14, extension: true }, { name: "a15", number: 15, extension: true },
+        { name: "a16", number: 16, extension: true }, { name: "a17", number: 17, extension: true },
+        { name: "a18", number: 18, extension: true }, { name: "a19", number: 19, extension: true },
+        { name: "a20", number: 20, extension: true }, { name: "a21", number: 21, extension: true },
+        { name: "a22", number: 22, extension: true }, { name: "a23", number: 23, extension: true },
+        { name: "a24", number: 24, extension: true }, { name: "a25", number: 25, extension: true },
+        { name: "a26", number: 26, extension: true }, { name: "a27", number: 27, extension: true },
+        { name: "a28", number: 28, extension: true }, { name: "a29", number: 29, extension: true },
+        { name: "a30", number: 30, extension: true }, { name: "a31", number: 31, extension: true },
+        { name: "a32", number: 32, extension: true }, { name: "a33", number: 33, extension: true },
+        { name: "a34", number: 34, extension: true }, { name: "a35", number: 35, extension: true },
+        { name: "a36", number: 36, extension: true }, { name: "a37", number: 37, extension: true },
+        { name: "a38", number: 38, extension: true }, { name: "a39", number: 39, extension: true },
+        { name: "a40", number: 40, extension: true }, { name: "a41", number: 41, extension: true },
+        { name: "a42", number: 42, extension: true }, { name: "a43", number: 43, extension: true },
+        { name: "a44", number: 44, extension: true }, { name: "a45", number: 45, extension: true },
+        { name: "a46", number: 46, extension: true }, { name: "a47", number: 47, extension: true },
+        { name: "a48", number: 48, extension: true }, { name: "a49", number: 49, extension: true },
+        { name: "a50", number: 50, extension: true }, { name: "a51", number: 51, extension: true },
+        { name: "a52", number: 52, extension: true }, { name: "a53", number: 53, extension: true },
+        { name: "a54", number: 54, extension: true }, { name: "a55", number: 55, extension: true },
+        { name: "a56", number: 56, extension: true }, { name: "a57", number: 57, extension: true },
+        { name: "a58", number: 58, extension: true }, { name: "a59", number: 59, extension: true },
+        { name: "a60", number: 60, extension: true }, { name: "a61", number: 61, extension: true },
+        { name: "a62", number: 62, extension: true }, { name: "a63", number: 63, extension: true },
+        { name: "a64", number: 64, extension: true }, { name: "a65", number: 65, extension: true },
+        { name: "a66", number: 66, extension: true }, { name: "a67", number: 67, extension: true },
+        { name: "$unknown", number: -2147483648, extension: true }] as readonly EnumItem[];
 
 export function decodeColor(json: JsonValue): $.Color {
     return JerRuntime.enumerated<$.Color>(json, Color_ITEMS, "Color");
@@ -124,7 +125,7 @@ export function decodePeel(json: JsonValue): $.Peel {
 }
 
 export function encodePeel(value: $.Peel): JsonValue {
-    return value;
+    return JerRuntime.known(value, "Peel");
 }
 
 export function decodeSeason(json: JsonValue): $.Season {
@@ -132,7 +133,7 @@ export function decodeSeason(json: JsonValue): $.Season {
 }
 
 export function encodeSeason(value: $.Season): JsonValue {
-    return value;
+    return JerRuntime.known(value, "Season");
 }
 
 export function decodeBoxSize(json: JsonValue): $.BoxSize {
@@ -140,7 +141,7 @@ export function decodeBoxSize(json: JsonValue): $.BoxSize {
 }
 
 export function encodeBoxSize(value: $.BoxSize): JsonValue {
-    return value;
+    return JerRuntime.known(value, "BoxSize");
 }
 
 export function decodeVarietal(json: JsonValue): $.Varietal {
@@ -148,7 +149,7 @@ export function decodeVarietal(json: JsonValue): $.Varietal {
 }
 
 export function encodeVarietal(value: $.Varietal): JsonValue {
-    return value;
+    return JerRuntime.known(value, "Varietal");
 }
 
 export function decodeWarmColor(json: JsonValue): $.WarmColor {
@@ -196,9 +197,9 @@ export function encodeStallSign(value: $.StallSign): JsonValue {
     if (gradePresent) {
         members.set("grade", grade);
     }
-    members.set("season", season);
+    members.set("season", JerRuntime.known(season, "Season"));
     if (sizePresent) {
-        members.set("size", size);
+        members.set("size", JerRuntime.known(size, "BoxSize"));
     }
     return members;
 }

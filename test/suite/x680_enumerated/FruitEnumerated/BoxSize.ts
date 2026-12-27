@@ -20,9 +20,11 @@
  * the License.
  *============================================================================*/
 
-export type BoxSize = "small" | "large" | "medium";
+export type BoxSize = "small" | "large" | "medium" | "$unknown";
 export const BoxSize = {
     small: "small",
     large: "large",
     medium: "medium",
+    /** An item that a later version added.  It can't be written. */
+    $unknown: "$unknown",
 } as const;

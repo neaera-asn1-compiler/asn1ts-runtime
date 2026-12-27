@@ -19,7 +19,7 @@ import { BitBuffer, hexToBytes, toHex } from "./bit-buffer.ts";
 import { Asn1Real, Reals } from "./reals.ts";
 import { TimePer } from "./times.ts";
 import { UperRuntime, appendWide, bitLength, consumeWide } from "./uper.ts";
-import { BigBounds, BitString, Bounds, ObjectIdentifiers, Octets, fromUtf8, item, safeNumber, unsupported, utf8, wholeNumber } from "./values.ts";
+import { BigBounds, BitString, Bounds, ObjectIdentifiers, Octets, fromUtf8, item, known, safeNumber, unsupported, utf8, wholeNumber } from "./values.ts";
 
 /** What reads and writes the values of a type in aligned PER: the generated codec of the type. */
 export interface AperType<T> {
@@ -482,6 +482,8 @@ export const AperRuntime = {
   },
 
   item,
+
+  known,
 
   // X.691 clause 17: an OCTET STRING of a fixed size of up to two octets is where it falls
   appendOctets(bits: BitBuffer, value: Uint8Array, size: Bounds): void {

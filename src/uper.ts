@@ -18,7 +18,7 @@
 import { BitBuffer, hexToBytes, toHex } from "./bit-buffer.ts";
 import { Asn1Real, Reals } from "./reals.ts";
 import { TimePer } from "./times.ts";
-import { BigBounds, BitString, Bounds, ObjectIdentifiers, Octets, fromUtf8, item, safeNumber, ucsCharacter, unsupported, utf8, wholeNumber } from "./values.ts";
+import { BigBounds, BitString, Bounds, ObjectIdentifiers, Octets, fromUtf8, item, known, safeNumber, ucsCharacter, unsupported, utf8, wholeNumber } from "./values.ts";
 
 /** What reads and writes the values of a type in UPER: the generated codec of the type. */
 export interface UperType<T> {
@@ -475,6 +475,8 @@ export const UperRuntime = {
   },
 
   item,
+
+  known,
 
   // X.691 clause 17
   appendOctets(bits: BitBuffer, value: Uint8Array, size: Bounds): void {

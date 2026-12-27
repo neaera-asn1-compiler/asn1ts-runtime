@@ -24,8 +24,8 @@ import { JerRuntime, jsonObject } from "@neaeraconsulting/asn1ts-runtime";
 import type { EnumItem, JerType, JsonObject, JsonValue } from "@neaeraconsulting/asn1ts-runtime";
 import type * as $ from "./index.ts";
 
-const Glass_ITEMS = [{ name: "clear", number: 0, extension: false },
-        { name: "amber", number: 1, extension: false }] as readonly EnumItem[];
+const Glass_ITEMS = [{ name: "clear", number: 0, extension: false }, { name: "amber", number: 1, extension: false },
+        { name: "$unknown", number: -2147483648, extension: true }] as readonly EnumItem[];
 
 export function decodeJar(json: JsonValue): $.Jar {
     const members = JerRuntime.obj(json, "Jar");
@@ -81,7 +81,7 @@ export function decodeGlass(json: JsonValue): $.Glass {
 }
 
 export function encodeGlass(value: $.Glass): JsonValue {
-    return value;
+    return JerRuntime.known(value, "Glass");
 }
 
 export const Jar: JerType<$.Jar> = { decodeJer: decodeJar, encodeJer: encodeJar };

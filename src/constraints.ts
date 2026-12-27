@@ -18,7 +18,7 @@
 import { toHex } from "./bit-buffer.ts";
 import { Asn1Real, Reals } from "./reals.ts";
 import { TimeValue } from "./times.ts";
-import { BitString } from "./values.ts";
+import { BitString, UNKNOWN_ITEM } from "./values.ts";
 
 /**
  * An ASN.1 subtype constraint (X.680 clause 49 to 51), built with Constraints.  It is a port of the
@@ -138,7 +138,7 @@ function valueText(value: unknown): string | null {
   if (value instanceof Ch) return "the character " + quote(String.fromCodePoint(value.codePoint));
   if (value instanceof Uint8Array) return `'${toHex(value)}'H`;
   if (value instanceof BitString) return `'${value.toBinaryString()}'B`;
-  if (value instanceof EnumValue) return value.name;
+  if (value instanceof EnumValue) return value.name === UNKNOWN_ITEM ? "an unknown item" : value.name;
   return null;
 }
 

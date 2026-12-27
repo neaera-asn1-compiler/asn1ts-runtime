@@ -24,8 +24,8 @@ import { BitBuffer, OerRuntime } from "@neaeraconsulting/asn1ts-runtime";
 import type { EnumItem, OerType } from "@neaeraconsulting/asn1ts-runtime";
 import type * as $ from "./index.ts";
 
-const Glass_ITEMS = [{ name: "clear", number: 0, extension: false },
-        { name: "amber", number: 1, extension: false }] as readonly EnumItem[];
+const Glass_ITEMS = [{ name: "clear", number: 0, extension: false }, { name: "amber", number: 1, extension: false },
+        { name: "$unknown", number: -2147483648, extension: true }] as readonly EnumItem[];
 const Glass_VALUES = { clear: 0, amber: 1 } as Record<$.Glass, number>;
 
 export function decodeJar(bits: BitBuffer): $.Jar {
@@ -84,7 +84,7 @@ export function decodeGlass(bits: BitBuffer): $.Glass {
 }
 
 export function encodeGlass(bits: BitBuffer, value: $.Glass): void {
-    OerRuntime.appendEnumerated(bits, Glass_VALUES[value]);
+    OerRuntime.appendEnumerated(bits, Glass_VALUES[OerRuntime.known(value, "Glass")]);
 }
 
 export const Jar: OerType<$.Jar> = {

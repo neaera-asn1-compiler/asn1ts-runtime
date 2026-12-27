@@ -205,6 +205,10 @@ main	FruitChoiceTags	Tagged-Spread	sample-full	uper	404A80	{"jam":42}	confirmed 
 main	FruitChoiceTags	Tagged-Spread	sample-full	aper	40012A	{"jam":42}	confirmed by independent implementations; X.691 23.5, 23.7, 13; X.697 31.3.2, 21
 main	FruitChoiceTags	Tagged-Spread	sample-full	oer	81012A	{"jam":42}	confirmed by independent implementations; X.696 20.1, 10; X.697 31.3.2, 21
 main	FruitChoiceTags	Tagged-Spread	sample-full	der	81012A	{"jam":42}	confirmed by independent implementations; X.690 8.13, 8.3.3, 8.14; X.697 31.3.2, 21
+decode-only	FruitChoice	Topping	unknown-alternative	uper	800180		X.680 6, 7.2, 52.1; X.691 23.5, 23.8, 11.2
+decode-only	FruitChoice	Topping	unknown-alternative	aper	800180		X.680 6, 7.2, 52.1; X.691 23.5, 23.8, 11.2
+decode-only	FruitChoice	Topping	unknown-alternative	oer	8201FF		X.680 6, 7.2, 52.1; X.696 20.1, 20.2, 30
+decode-only	FruitChoice	Topping	unknown-alternative	ber	8201FF		X.680 6, 7.2, 52.1; X.690 8.13
 reject	FruitChoice	Dessert	index-3	uper	C0		X.691 23.6, 13.2.5
 reject	FruitChoice	Dessert	index-3	aper	C0		X.691 23.6, 13.2.5
 reject	FruitChoice	Snack	tag-4	oer	84		X.696 20.1, 8.7

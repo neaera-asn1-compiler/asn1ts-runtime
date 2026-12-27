@@ -20,8 +20,10 @@
  * the License.
  *============================================================================*/
 
-export type Peel = "thin" | "thick";
+export type Peel = "thin" | "thick" | "$unknown";
 export const Peel = {
     thin: "thin",
     thick: "thick",
+    /** An item that a later version added.  It can't be written. */
+    $unknown: "$unknown",
 } as const;

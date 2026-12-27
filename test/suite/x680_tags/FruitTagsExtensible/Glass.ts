@@ -20,8 +20,10 @@
  * the License.
  *============================================================================*/
 
-export type Glass = "clear" | "amber";
+export type Glass = "clear" | "amber" | "$unknown";
 export const Glass = {
     clear: "clear",
     amber: "amber",
+    /** An item that a later version added.  It can't be written. */
+    $unknown: "$unknown",
 } as const;

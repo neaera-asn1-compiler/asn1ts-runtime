@@ -20,9 +20,11 @@
  * the License.
  *============================================================================*/
 
-export type Skin = "smooth" | "fuzzy" | "waxy";
+export type Skin = "smooth" | "fuzzy" | "waxy" | "$unknown";
 export const Skin = {
     smooth: "smooth",
     fuzzy: "fuzzy",
     waxy: "waxy",
+    /** An item that a later version added.  It can't be written. */
+    $unknown: "$unknown",
 } as const;

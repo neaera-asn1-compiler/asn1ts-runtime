@@ -18,7 +18,7 @@
 import { hexToBytes, toHex } from "./bit-buffer.ts";
 import { type JsonArray, JsonNumber, type JsonObject, type JsonValue, isJsonObject, jsonObject, parseJson, writeJson } from "./json.ts";
 import { Asn1Real, Reals } from "./reals.ts";
-import { BitString, type EnumItem, fromUtf8, item, objectIdentifierNumbers, safeNumber, unsupported, utf8 } from "./values.ts";
+import { BitString, type EnumItem, fromUtf8, item, known, objectIdentifierNumbers, safeNumber, unknownItem, unsupported, utf8 } from "./values.ts";
 
 /** What reads and writes the values of a type in JER: the generated codec of the type. */
 export interface JerType<T> {
@@ -278,9 +278,12 @@ export const JerRuntime = {
   /** The item of an ENUMERATED with the name. */
   enumerated<T extends string>(json: JsonValue, items: readonly EnumItem[], type: string): T {
     const name = JerRuntime.string(json, type);
-    if (!items.some((it) => it.name === name)) throw new JerException(`${type} has no item ${name}`, json);
-    return name as T;
+    const found = items.find((it) => it.name === name) ?? unknownItem(items);
+    if (found === undefined) throw new JerException(`${type} has no item ${name}`, json);
+    return found.name as T;
   },
+
+  known,
 
   /** The octets as hex, or the value that they contain, whose JER they then are (X.697 25.4) */
   octetString(json: JsonValue, type: string): Uint8Array {
@@ -339,7 +342,7 @@ export const JerRuntime = {
   enumeratedText<T extends string>(json: JsonValue, items: readonly EnumItem[], texts: readonly string[], type: string): T {
     const string = JerRuntime.string(json, type);
     const index = texts.indexOf(string);
-    const item = items[index];
+    const item = items[index] ?? unknownItem(items);
     if (item === undefined) throw new JerException(`${type} has no item ${string}`, json);
     return item.name as T;
   },

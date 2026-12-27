@@ -89,6 +89,8 @@ function check(bridge: Bridge, row: Row): string | null {
   }
   if (row.scope === "decode-only") {
     const read = decode(octets);
+    // A value with an item or an alternative of a later version is read, and has no JSON, which the bridge gives
+    if (row.jer === "" && !read.ok && /An unknown .* can't be written/.test(read.error!)) return null;
     if (!read.ok) return `decode: ${read.error}`;
     for (const canonical of ["der", "oer", "uper"]) {
       const of = (json: string): Result => call(bridge.encode(type, canonical, json, false));

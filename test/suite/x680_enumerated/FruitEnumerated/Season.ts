@@ -20,10 +20,12 @@
  * the License.
  *============================================================================*/
 
-export type Season = "spring" | "summer" | "autumn" | "winter";
+export type Season = "spring" | "summer" | "autumn" | "winter" | "$unknown";
 export const Season = {
     spring: "spring",
     summer: "summer",
     autumn: "autumn",
     winter: "winter",
+    /** An item that a later version added.  It can't be written. */
+    $unknown: "$unknown",
 } as const;

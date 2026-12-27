@@ -19,7 +19,7 @@ import { BitBuffer, hexToBytes, toHex } from "./bit-buffer.ts";
 import { Asn1Real, Reals } from "./reals.ts";
 import { type TimeDate, type TimeDuration, type TimeOfDay, TimeValue, fractionDigits } from "./times.ts";
 import { UperRuntime } from "./uper.ts";
-import { BitString, type EnumItem, ObjectIdentifiers, Octets, fromUtf8, item, safeNumber, unsupported, utf8 } from "./values.ts";
+import { BitString, type EnumItem, ObjectIdentifiers, Octets, fromUtf8, item, known, safeNumber, unknownItem, unsupported, utf8 } from "./values.ts";
 
 /** What reads and writes the values of a type in OER: the generated codec of the type. */
 export interface OerType<T> {
@@ -245,12 +245,14 @@ export const OerRuntime = {
     if (first === 0x80) throw new RangeError(`${type} has a long form of no octets`);
     const number = first < 128 ? first
       : safeNumber(Octets.signedValue(OerRuntime.consumeOctets(bits, first & 0x7f)), "An enumerated value");
-    const found = items.find((it) => it.number === number);
+    const found = items.find((it) => it.number === number) ?? unknownItem(items);
     if (found === undefined) {
       throw new RangeError(`${type} has no item with the value ${number}`);
     }
     return found.name as T;
   },
+
+  known,
 
   appendEnumerated(bits: BitBuffer, number: number): void {
     if (number >= 0 && number < 128) {
